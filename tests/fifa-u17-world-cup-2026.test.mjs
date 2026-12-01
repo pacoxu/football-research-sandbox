@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
 import { validateTeamRosters } from "../scripts/validate-data.mjs";
+import { loadDataset } from "../scripts/lib/data-loader.mjs";
 
 const archiveUrl = new URL("../data/raw/tournament-archive.json", import.meta.url);
 const focusUrl = new URL("../data/raw/tournaments.json", import.meta.url);
@@ -11,12 +12,30 @@ async function loadTournament() {
   return archive.find(({ id }) => id === "fifa-u17-world-cup-2026");
 }
 
-test("records China's first two Group H results while the 2026 U-17 World Cup is in progress", async () => {
+test("keeps the report's player leads separate from official rosters and links existing profiles", async () => {
+  const tournament = await loadTournament();
+  const watch = tournament.scouting_watch;
+  const dataset = await loadDataset();
+  const players = new Map(dataset.players.map((player) => [player.id, player]));
+  const entries = new Map(watch.players.map((entry) => [entry.name, entry]));
+
+  assert.equal(watch.players.length, 29);
+  assert.equal(entries.size, watch.players.length);
+  assert.equal(watch.source_url, "https://x.com/Ahadhaider8/status/2126982686925635779");
+  assert.deepEqual([entries.get("K. Souvlatzis").role, entries.get("K. Souvlatzis").score], ["ST", 81]);
+  assert.equal(entries.get("J. Fori").country, "Colombia");
+  assert.equal(entries.get("F. Araya").score, null);
+  assert.ok(watch.players.filter((entry) => entry.player_id).every((entry) => players.get(entry.player_id)?.country === entry.country));
+  assert.equal(entries.get("Zhao Songyuan").player_id, "cn-zhao-songyuan-2009");
+  assert.equal(entries.get("A. Erkinov").player_id, "uz-amirkhon-erkinov-2009");
+});
+
+test("records China's completed Group H campaign and Round-of-32 qualification", async () => {
   const tournament = await loadTournament();
 
   assert.ok(tournament);
   assert.equal(tournament.status, "in-progress");
-  assert.equal(tournament.china_status, "group-stage");
+  assert.equal(tournament.china_status, "round-of-32");
   assert.equal(tournament.final_draw.status, "complete");
   assert.equal(tournament.final_draw.groups.length, 12);
   assert.deepEqual(tournament.china_group_stage.teams, ["Spain", "China PR", "Fiji", "Morocco"]);
@@ -30,12 +49,45 @@ test("records China's first two Group H results while the 2026 U-17 World Cup is
     ]),
     [
       ["2026-11-20", "Spain", 0, 5, "L"],
-      ["2026-11-23", "Morocco", 2, 2, "D"]
+      ["2026-11-23", "Morocco", 2, 2, "D"],
+      ["2026-11-26", "Fiji", 8, 0, "W"]
     ]
   );
   assert.ok(tournament.china_matches.every(({ official_source }) => official_source));
+  assert.deepEqual(
+    tournament.china_group_stage.standings.find(({ team }) => team === "China PR"),
+    {
+      team: "China PR", played: 3, wins: 1, draws: 1, losses: 1,
+      goals_for: 10, goals_against: 7, goal_difference: 3, points: 4, position: 3
+    }
+  );
+  assert.deepEqual(
+    [tournament.china_knockout_match.opponent, tournament.china_knockout_match.status, tournament.china_knockout_match.kickoff_beijing],
+    ["Serbia", "scheduled", "2026-12-01 21:30"]
+  );
   assert.equal(tournament.china_participation_history.appearances_before_2026, 6);
   assert.ok(tournament.china_participation_history.finals_editions.includes("2026"));
+});
+
+test("tracks the first eight Round-of-32 results at the update cutoff", async () => {
+  const tournament = await loadTournament();
+  const results = tournament.knockout_update.round_of_32_results;
+
+  assert.equal(tournament.knockout_update.checked_at, "2026-11-30");
+  assert.equal(results.length, 8);
+  assert.deepEqual(
+    results.map(({ home, away, score, penalty_score, winner }) => [home, away, score, penalty_score ?? null, winner]),
+    [
+      ["Croatia", "Uruguay", "2-2", "6-5", "Croatia"],
+      ["Italy", "Tajikistan", "3-0", null, "Italy"],
+      ["Brazil", "Mozambique", "5-0", null, "Brazil"],
+      ["Belgium", "Saudi Arabia", "2-0", null, "Belgium"],
+      ["Republic of Ireland", "Côte d'Ivoire", "0-0", "4-2", "Republic of Ireland"],
+      ["Mexico", "Argentina", "1-4", null, "Argentina"],
+      ["Chile", "Morocco", "1-4", null, "Morocco"],
+      ["Spain", "Uzbekistan", "4-1", null, "Spain"]
+    ]
+  );
 });
 
 test("names the CAF qualifiers in place of the draw placeholders", async () => {
@@ -79,7 +131,7 @@ test("keeps China's fixtures with kick-off times in both time zones", async () =
     [
       ["China PR", "played", "5-0", "W"],
       ["Fiji", "played", "15-0", "W"],
-      ["Morocco", "scheduled", undefined, undefined]
+      ["Morocco", "played", "2-0", "W"]
     ]
   );
   assert.deepEqual(
@@ -89,7 +141,7 @@ test("keeps China's fixtures with kick-off times in both time zones", async () =
     [
       ["Fiji", "played", "6-0", "W"],
       ["China PR", "played", "2-2", "D"],
-      ["Spain", "scheduled", undefined, undefined]
+      ["Spain", "played", "0-2", "L"]
     ]
   );
   assert.equal(
@@ -100,7 +152,7 @@ test("keeps China's fixtures with kick-off times in both time zones", async () =
     [morocco.opponent, morocco.status, morocco.score, morocco.result, morocco.kickoff_beijing],
     ["Morocco", "played", "2-2", "D", "2026-11-23 23:00"]
   );
-  assert.deepEqual([fiji.status, fiji.kickoff_beijing], ["scheduled", "2026-11-26 23:00"]);
+  assert.deepEqual([fiji.status, fiji.score, fiji.kickoff_beijing], ["played", "8-0", "2026-11-26 23:00"]);
   assert.deepEqual(focus.china_group_stage.fixtures, tournament.china_group_stage.fixtures);
 });
 

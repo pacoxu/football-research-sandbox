@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-25",
+  "generated_at": "2026-11-30",
   "stats": {
     "player_count": 573,
     "country_count": 9,
@@ -19,7 +19,7 @@
       "short_name": "U17 World Cup 2026",
       "focus_level": "primary",
       "status": "in-progress",
-      "last_checked": "2026-11-25",
+      "last_checked": "2026-11-30",
       "date_range": {
         "start": "2026-11-19",
         "end": "2026-12-13"
@@ -36,7 +36,7 @@
         "Tajikistan",
         "Vietnam"
       ],
-      "headline": "中国 U17 时隔 21 年重返世少赛：H 组前两轮 0 比 5 负西班牙、2 比 2 平摩洛哥，1 平 1 负积 1 分；11 月 26 日末轮对斐济。",
+      "headline": "中国 U17 8 比 0 胜斐济，以小组第三晋级世少赛 32 强；12 月 1 日将对阵塞尔维亚。11 月 30 日首批淘汰赛中，西班牙、摩洛哥、阿根廷和比利时晋级。",
       "china_group_stage": {
         "group": "Group H",
         "teams": [
@@ -68,16 +68,28 @@
           {
             "date": "2026-11-26",
             "opponent": "Fiji",
-            "status": "scheduled",
+            "status": "played",
+            "score": "8-0",
+            "result": "W",
             "kickoff_local": "18:00",
             "kickoff_beijing": "2026-11-26 23:00"
           }
         ]
       },
+      "china_knockout_match": {
+        "date": "2026-12-01",
+        "opponent": "Serbia",
+        "stage": "Round of 32",
+        "status": "scheduled",
+        "kickoff_local": "16:30",
+        "kickoff_beijing": "2026-12-01 21:30",
+        "venue": "Aspire Zone Pitch 5 (Khaled Ballan)"
+      },
       "update_cadence": "赛期内每场赛后更新中国队赛果；小组赛结束后核对晋级和淘汰赛对阵。",
       "notes": [
         "48 队分 12 组，每组前两名和 8 个成绩最好的小组第三进入 32 强。",
-        "截至 2026-11-25，中国队 H 组前两轮 1 平 1 负积 1 分，暂列第三；11 月 26 日对斐济的末轮仍未开赛。",
+        "截至 2026-11-30，中国队以 8 比 0 战胜斐济，H 组 1 胜 1 平 1 负积 4 分、净胜球 +3，排名第三并晋级 32 强；12 月 1 日 16:30 多哈时间对阵塞尔维亚。",
+        "首批 8 场 32 强赛于 11 月 30 日结束：克罗地亚、意大利、巴西、比利时、爱尔兰、阿根廷、摩洛哥和西班牙晋级；乌拉圭、塔吉克斯坦、莫桑比克、沙特阿拉伯、科特迪瓦、墨西哥、智利和乌兹别克斯坦出局。",
         "中国足协 2026-10-28 公布第七期 25 人集训名单，集训自 2026-11-02 在上海开始；张伯霖因伤落选。25 人于 11-07 全部随队赴多哈，正式报名上限 21 人，首场开球前 24 小时内仍可按伤病规则替换。",
         "首战开球时间以中国足协赛报为准：北京时间 11 月 20 日 22:00；西班牙足协赛程表列 17:00，与多哈当地时间相符。此前将其误作西班牙时间并换算为北京时间次日 0 点，现已更正。",
         "亚洲 9 队：卡塔尔（东道主，A 组）、韩国（B）、澳大利亚（C）、沙特（D）、乌兹别克斯坦（E）、塔吉克斯坦（F）、越南（G）、中国（H）、日本（L）。CAF 1 / CAF 2 已分别为乌干达和莫桑比克。",
@@ -128,6 +140,21 @@
           "label": "CFA: China U17 draw 2-2 with Morocco",
           "publisher": "Chinese Football Association",
           "url": "https://www.thecfa.cn/xinwenu17/20261124/38502.html"
+        },
+        {
+          "label": "CFA: China U17 beat Fiji 8-0 and qualify for the Round of 32",
+          "publisher": "Chinese Football Association",
+          "url": "https://www.thecfa.cn/zhongguozhidui/20261127/38519.html"
+        },
+        {
+          "label": "FIFA: Round-of-32 fixtures and China PR v Serbia",
+          "publisher": "FIFA",
+          "url": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+        },
+        {
+          "label": "FIFA: 30 November Round-of-32 highlights",
+          "publisher": "FIFA",
+          "url": "https://www.fifa.com/fr/tournaments/mens/u17worldcup/qatar-2026/articles/resumes-temps-forts-mondial-u17-16es-qatar-2026"
         },
         {
           "label": "FIFA match report: Spain v China PR",
@@ -39324,14 +39351,211 @@
       "status": "in-progress",
       "champion": "",
       "runner_up": "",
-      "china_status": "group-stage",
-      "china_summary": "中国 U17 以 2026 U17 亚洲杯亚军晋级卡塔尔世少赛，时隔 21 年重返决赛圈。H 组前两轮先以 0 比 5 负西班牙，后以 2 比 2 平摩洛哥；截至 2026-11-25 积 1 分暂列第三，11-26 末轮对斐济待赛。中国足协 2026-10-28 公布 25 人集训名单，张伯霖因伤落选，25 人全部随队赴卡塔尔；正式报名上限 21 人，首场开球前 24 小时内仍可因伤替换。亚洲杯终报名里的三名西班牙注册球员谢晋、汪修昊和门将 Zhu Yuxuan（赫塔菲）都不在 25 人名单内，4 名海外球员分别来自塞尔维亚、克罗地亚和韩国。",
+      "china_status": "round-of-32",
+      "china_summary": "中国 U17 以 2026 U17 亚洲杯亚军晋级卡塔尔世少赛，时隔 21 年重返决赛圈。H 组末轮 8 比 0 胜斐济，以 1 胜 1 平 1 负、4 分和净胜球 +3 排名第三，作为成绩最好的 8 个小组第三之一晋级 32 强；11 月 30 日首批淘汰赛结束后，已确定 12 月 1 日对阵塞尔维亚。中国队前三场比分为 0 比 5 西班牙、2 比 2 摩洛哥、8 比 0 斐济。中国足协 2026-10-28 公布 25 人集训名单，张伯霖因伤落选，25 人全部随队赴卡塔尔；正式报名上限 21 人，首场开球前 24 小时内仍可因伤替换。亚洲杯终报名里的三名西班牙注册球员谢晋、汪修昊和门将 Zhu Yuxuan（赫塔菲）都不在 25 人名单内，4 名海外球员分别来自塞尔维亚、克罗地亚和韩国。",
       "qualification_path": {
         "route": "AFC U17 Asian Cup Saudi Arabia 2026",
         "summary": "中国 U17 通过 2026 U17 亚洲杯取得 2026 FIFA U17 世界杯资格，并在亚洲杯正赛中获得亚军。",
         "final_stage": "AFC U17 Asian Cup runners-up"
       },
       "china_detail_scope": "group-results",
+      "scouting_watch": {
+        "title": {
+          "zh": "Hidden Gems 小组赛观察",
+          "en": "Hidden Gems group-stage watch"
+        },
+        "scope_note": {
+          "zh": "Ahad Haider 的非官方小组赛球探报告；评分是作者的角色评分，并非官方统计或本站评级。姓名缩写、身份、俱乐部及参赛情况仍需独立核实；三场比赛的样本不足以预测未来表现。",
+          "en": "Ahad Haider's unofficial group-stage scouting report. Scores are the author's role scores, not official statistics or site ratings. Initials, identities, clubs and participation require independent verification; three matches cannot predict future performance."
+        },
+        "update_note": {
+          "zh": "截至 2026-11-30：乌兹别克斯坦 1 比 4 西班牙、智利 1 比 4 摩洛哥、墨西哥 1 比 4 阿根廷，Erkinov、A. Pérez 和 A. Hernández 所在队已止步 32 强；西班牙、摩洛哥、阿根廷和 Driessen 所在的比利时晋级。中国队 12 月 1 日对阵塞尔维亚。报告本身仍只统计小组赛，球员个人身份及比赛出场需继续核实。",
+          "en": "As of 30 November 2026: Uzbekistan lost 1-4 to Spain, Chile lost 1-4 to Morocco, and Mexico lost 1-4 to Argentina, eliminating the teams associated with Erkinov, A. Pérez and A. Hernández in the report. Spain, Morocco, Argentina and Driessen's Belgium advanced. China PR face Serbia on 1 December. The report remains group-stage-only; individual identities and match appearances still need verification."
+        },
+        "source_url": "https://x.com/Ahadhaider8/status/2126982686925635779",
+        "source_checked_at": "2026-11-30",
+        "players": [
+          {
+            "name": "A. Erkinov",
+            "country": "Uzbekistan",
+            "role": "CM",
+            "score": 88,
+            "player_id": "uz-amirkhon-erkinov-2009"
+          },
+          {
+            "name": "Zhao Songyuan",
+            "country": "China PR",
+            "role": "ST",
+            "score": 88,
+            "player_id": "cn-zhao-songyuan-2009"
+          },
+          {
+            "name": "A. Pérez",
+            "country": "Chile",
+            "role": "ST",
+            "score": 87
+          },
+          {
+            "name": "Guillermo Trujillano",
+            "country": "Spain",
+            "role": "ST",
+            "score": 84
+          },
+          {
+            "name": "J. Owino",
+            "country": "Uganda",
+            "role": "CM",
+            "score": 84
+          },
+          {
+            "name": "I. Chole",
+            "country": "Tanzania",
+            "role": "CM",
+            "score": 84
+          },
+          {
+            "name": "B. Kutleshi",
+            "country": "Australia",
+            "role": "CM",
+            "score": 82,
+            "player_id": "au-besian-kutleshi-2009"
+          },
+          {
+            "name": "A. Murillo",
+            "country": "Colombia",
+            "role": "FB",
+            "score": 82
+          },
+          {
+            "name": "A. Cardozo",
+            "country": "Argentina",
+            "role": "FB",
+            "score": 82
+          },
+          {
+            "name": "P. Ivanović",
+            "country": "Montenegro",
+            "role": "FB",
+            "score": 82
+          },
+          {
+            "name": "A. Hernández",
+            "country": "Mexico",
+            "role": "FB",
+            "score": 81
+          },
+          {
+            "name": "K. Souvlatzis",
+            "country": "Greece",
+            "role": "ST",
+            "score": 81
+          },
+          {
+            "name": "S. Angulo",
+            "country": "Venezuela",
+            "role": "GK",
+            "score": 78
+          },
+          {
+            "name": "A. Lukyamuzi",
+            "country": "Uganda",
+            "role": "GK",
+            "score": 78
+          },
+          {
+            "name": "F. Araya",
+            "country": "Costa Rica",
+            "role": "GK",
+            "score": null
+          },
+          {
+            "name": "C. Thior",
+            "country": "Senegal",
+            "role": "CB",
+            "score": 76
+          },
+          {
+            "name": "J. Fori",
+            "country": "Colombia",
+            "role": "CB",
+            "score": 76
+          },
+          {
+            "name": "E. Brito",
+            "country": "Venezuela",
+            "role": "CB",
+            "score": 75
+          },
+          {
+            "name": "R. Corduneanu",
+            "country": "Romania",
+            "role": "CB",
+            "score": 73
+          },
+          {
+            "name": "M. Joseph",
+            "country": "Haiti",
+            "role": "CM",
+            "score": 79
+          },
+          {
+            "name": "A. Akon",
+            "country": "Australia",
+            "role": "W",
+            "score": 78,
+            "player_id": "au-akol-akon-2009"
+          },
+          {
+            "name": "D. Koïta",
+            "country": "Mali",
+            "role": "W",
+            "score": 78
+          },
+          {
+            "name": "J. Ofoyrwoth",
+            "country": "Uganda",
+            "role": "AM",
+            "score": 78
+          },
+          {
+            "name": "I. Koné",
+            "country": "Mali",
+            "role": "W",
+            "score": 78
+          },
+          {
+            "name": "N. Chaldezos",
+            "country": "Greece",
+            "role": "AM/W",
+            "score": 77
+          },
+          {
+            "name": "J. Driessen",
+            "country": "Belgium",
+            "role": "AM",
+            "score": 76
+          },
+          {
+            "name": "An Sun-Hyun",
+            "country": "Korea Republic",
+            "role": "AM",
+            "score": null,
+            "player_id": "kr-ahn-sunhyun-2009"
+          },
+          {
+            "name": "S. Mbodji",
+            "country": "Senegal",
+            "role": "ST",
+            "score": 79
+          },
+          {
+            "name": "N. Tiehi",
+            "country": "France",
+            "role": "ST",
+            "score": 76
+          }
+        ]
+      },
       "competition_lineage": [
         {
           "years": "1985-1991",
@@ -39371,11 +39595,116 @@
           "source_tier": "official-result",
           "official_source": "https://www.thecfa.cn/xinwenu17/20261124/38502.html",
           "event_source": "https://www.fifa.com/en/match-centre/match/102/292937/292938/400022628"
+        },
+        {
+          "date": "2026-11-26",
+          "stage": "Group H",
+          "opponent": "Fiji",
+          "score_for": 8,
+          "score_against": 0,
+          "result": "W",
+          "source_tier": "official-result",
+          "official_source": "https://www.thecfa.cn/zhongguozhidui/20261127/38519.html"
         }
       ],
+      "china_knockout_match": {
+        "date": "2026-12-01",
+        "stage": "Round of 32",
+        "opponent": "Serbia",
+        "status": "scheduled",
+        "kickoff_local": "16:30",
+        "kickoff_beijing": "2026-12-01 21:30",
+        "venue": "Aspire Zone Pitch 5 (Khaled Ballan)",
+        "source_url": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+      },
+      "knockout_update": {
+        "checked_at": "2026-11-30",
+        "scope_note": {
+          "zh": "截至 2026 年 11 月 30 日已结束的首批 8 场 32 强赛；点球比分单独标注。其余 32 强比赛尚未开赛。",
+          "en": "The first eight Round-of-32 matches completed by 30 November 2026. Penalty shoot-out scores are shown separately; the remaining Round-of-32 matches have not started."
+        },
+        "round_of_32_results": [
+          {
+            "date": "2026-11-30",
+            "home": "Croatia",
+            "away": "Uruguay",
+            "score": "2-2",
+            "penalty_score": "6-5",
+            "winner": "Croatia"
+          },
+          {
+            "date": "2026-11-30",
+            "home": "Italy",
+            "away": "Tajikistan",
+            "score": "3-0",
+            "winner": "Italy"
+          },
+          {
+            "date": "2026-11-30",
+            "home": "Brazil",
+            "away": "Mozambique",
+            "score": "5-0",
+            "winner": "Brazil"
+          },
+          {
+            "date": "2026-11-30",
+            "home": "Belgium",
+            "away": "Saudi Arabia",
+            "score": "2-0",
+            "winner": "Belgium"
+          },
+          {
+            "date": "2026-11-30",
+            "home": "Republic of Ireland",
+            "away": "Côte d'Ivoire",
+            "score": "0-0",
+            "penalty_score": "4-2",
+            "winner": "Republic of Ireland"
+          },
+          {
+            "date": "2026-11-30",
+            "home": "Mexico",
+            "away": "Argentina",
+            "score": "1-4",
+            "winner": "Argentina"
+          },
+          {
+            "date": "2026-11-30",
+            "home": "Chile",
+            "away": "Morocco",
+            "score": "1-4",
+            "winner": "Morocco"
+          },
+          {
+            "date": "2026-11-30",
+            "home": "Spain",
+            "away": "Uzbekistan",
+            "score": "4-1",
+            "winner": "Spain"
+          }
+        ],
+        "sources": [
+          {
+            "label": "FIFA: Round-of-32 fixtures and China PR v Serbia",
+            "url": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+          },
+          {
+            "label": "FIFA: 30 November Round-of-32 highlights",
+            "url": "https://www.fifa.com/fr/tournaments/mens/u17worldcup/qatar-2026/articles/resumes-temps-forts-mondial-u17-16es-qatar-2026"
+          },
+          {
+            "label": "ESPN: 30 November results and penalty shoot-outs",
+            "url": "https://www.espn.com/soccer/scoreboard/_/league/fifa.world.u17/wk-o17"
+          },
+          {
+            "label": "AFC: Saudi Arabia, Tajikistan and Uzbekistan eliminated",
+            "url": "https://www.the-afc.com/en/national/fifa_u-17_world_cup.html/news/saudi-arabia-tajikistan-uzbekistan-go-down-fighting"
+          }
+        ]
+      },
       "china_key_players": [],
       "china_participation_history": {
-        "source_checked_at": "2026-11-25",
+        "source_checked_at": "2026-11-30",
         "appearances_before_2026": 6,
         "qualified_edition_count_including_2026": 7,
         "first_appearance": "1985",
@@ -39394,7 +39723,7 @@
           "2026"
         ],
         "qualified_future_editions": [],
-        "note": "1985、1989、1991、1993、2003、2005 均有结构化 archive row；2026 为第七次参赛，赛事进行中，已记录前两场小组赛。逐人 minutes 仍按各参赛档案 minute_status 继续抽取。",
+        "note": "1985、1989、1991、1993、2003、2005 均有结构化 archive row；2026 为第七次参赛，已记录完整小组赛并晋级 32 强。逐人 minutes 仍按各参赛档案 minute_status 继续抽取。",
         "archive_rows": [
           "fifa-u16-world-championship-1985",
           "fifa-u16-world-championship-1989",
@@ -39406,8 +39735,8 @@
       },
       "regional_history": {
         "scope_note": {
-          "zh": "按男足 1985 至 2026 各届 FIFA U-16 World Championship、FIFA U-17 World Championship / World Cup 决赛圈整理；2026 中国队赛果更新至 11 月 23 日，赛事仍在进行。",
-          "en": "Compiled edition by edition across the men's finals from the 1985 FIFA U-16 World Championship through the 2026 FIFA U-17 World Cup; China's 2026 results are current through 23 November while the tournament is ongoing."
+          "zh": "按男足 1985 至 2026 各届 FIFA U-16 World Championship、FIFA U-17 World Championship / World Cup 决赛圈整理；2026 中国队小组赛已完成并晋级 32 强，赛事仍在进行。",
+          "en": "Compiled edition by edition across the men's finals from the 1985 FIFA U-16 World Championship through the 2026 FIFA U-17 World Cup; China PR have completed the group stage and advanced to the Round of 32."
         },
         "format_note": {
           "zh": "这里的“韩国”按 Korea Republic / 韩国统计，不含朝鲜。2025 年起赛事扩军到 48 队并改为年度赛制，因此出现 32 强赛阶段。",
@@ -39982,20 +40311,20 @@
           {
             "edition": "2026",
             "host": "Qatar",
-            "china_pr": "Group stage (in progress)",
+            "china_pr": "Round of 32",
             "japan": "Qualified",
             "korea_republic": "Qualified",
             "team_records": {
               "china_pr": {
-                "stage": "Group stage (in progress)",
+                "stage": "Round of 32",
                 "qualified": true,
                 "played": true,
                 "group": "Group H",
-                "matches": 2,
-                "wins": 0,
+                "matches": 3,
+                "wins": 1,
                 "draws": 1,
                 "losses": 1,
-                "goals_for": 2,
+                "goals_for": 10,
                 "goals_against": 7
               },
               "japan": {
@@ -40110,8 +40439,8 @@
           "url": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M15-ESP-V-CHN.pdf"
         }
       ],
-      "source_checked_at": "2026-11-25",
-      "source_conflict_note": "FIFA's 2026-05-21 draw is primary for the 12 groups. The CAF 1 / CAF 2 placeholders are resolved: SBS (2026-11-02, from the KFA announcement) gives Korea Republic's Group B opener as Uganda on 19 November, which leaves Mozambique, the other CAF qualifier, in Group C. China match results through 2026-11-23 are based on CFA reports; the FIFA match report corroborates the Spain result and lineup. Spain and Morocco Group H results through 23 November are recorded from FIFA's match-report hub.",
+      "source_checked_at": "2026-11-30",
+      "source_conflict_note": "FIFA's 2026-05-21 draw is primary for the 12 groups. The CAF 1 / CAF 2 placeholders are resolved: SBS (2026-11-02, from the KFA announcement) gives Korea Republic's Group B opener as Uganda on 19 November, which leaves Mozambique, the other CAF qualifier, in Group C. China group results and progression through the Round of 32 are sourced to CFA reports; round-of-32 pairings and results are checked against FIFA, AFC and ESPN's tournament scoreboard.",
       "source_version": [
         {
           "type": "fifa-report",
@@ -40191,6 +40520,33 @@
           "url": "https://www.fifatrainingcentre.com/en/game/tournaments/fu17wc/2026/match-report-hub-2026.php",
           "fields": [
             "team_rosters"
+          ]
+        },
+        {
+          "type": "official-match-report",
+          "label": "CFA: China U17 beat Fiji 8-0 and qualify for the Round of 32",
+          "url": "https://www.thecfa.cn/zhongguozhidui/20261127/38519.html",
+          "fields": [
+            "china_status",
+            "china_summary",
+            "china_matches",
+            "china_group_stage"
+          ]
+        },
+        {
+          "type": "fifa-report",
+          "label": "FIFA: Round-of-32 fixtures and China PR v Serbia",
+          "url": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed",
+          "fields": [
+            "china_knockout_match"
+          ]
+        },
+        {
+          "type": "fifa-report",
+          "label": "FIFA: 30 November Round-of-32 highlights",
+          "url": "https://www.fifa.com/fr/tournaments/mens/u17worldcup/qatar-2026/articles/resumes-temps-forts-mondial-u17-16es-qatar-2026",
+          "fields": [
+            "knockout_update"
           ]
         },
         {
@@ -40354,9 +40710,61 @@
           {
             "date": "2026-11-26",
             "opponent": "Fiji",
-            "status": "scheduled",
+            "status": "played",
+            "score": "8-0",
+            "result": "W",
             "kickoff_local": "18:00",
             "kickoff_beijing": "2026-11-26 23:00"
+          }
+        ],
+        "standings": [
+          {
+            "team": "Spain",
+            "played": 3,
+            "wins": 3,
+            "draws": 0,
+            "losses": 0,
+            "goals_for": 22,
+            "goals_against": 0,
+            "goal_difference": 22,
+            "points": 9,
+            "position": 1
+          },
+          {
+            "team": "Morocco",
+            "played": 3,
+            "wins": 1,
+            "draws": 1,
+            "losses": 1,
+            "goals_for": 8,
+            "goals_against": 4,
+            "goal_difference": 4,
+            "points": 4,
+            "position": 2
+          },
+          {
+            "team": "China PR",
+            "played": 3,
+            "wins": 1,
+            "draws": 1,
+            "losses": 1,
+            "goals_for": 10,
+            "goals_against": 7,
+            "goal_difference": 3,
+            "points": 4,
+            "position": 3
+          },
+          {
+            "team": "Fiji",
+            "played": 3,
+            "wins": 0,
+            "draws": 0,
+            "losses": 3,
+            "goals_for": 0,
+            "goals_against": 29,
+            "goal_difference": -29,
+            "points": 0,
+            "position": 4
           }
         ]
       },
@@ -40794,6 +41202,9 @@
             {
               "date": "2026-11-20",
               "opponent": "Spain",
+              "status": "played",
+              "score": "0-5",
+              "result": "L",
               "kickoff_local": "17:00",
               "kickoff_beijing": "2026-11-20 22:00",
               "venue": "Aspire Zone Pitch 7"
@@ -40801,12 +41212,18 @@
             {
               "date": "2026-11-23",
               "opponent": "Morocco",
+              "status": "played",
+              "score": "2-2",
+              "result": "D",
               "kickoff_local": "18:00",
               "kickoff_beijing": "2026-11-23 23:00"
             },
             {
               "date": "2026-11-26",
               "opponent": "Fiji",
+              "status": "played",
+              "score": "8-0",
+              "result": "W",
               "kickoff_local": "18:00",
               "kickoff_beijing": "2026-11-26 23:00"
             }
@@ -42186,14 +42603,16 @@
             {
               "date": "2026-11-26",
               "opponent": "Morocco",
-              "status": "scheduled",
+              "status": "played",
+              "score": "2-0",
+              "result": "W",
               "kickoff_local": "15:00",
               "venue": "Aspire Zone Pitch 2"
             }
           ],
           "note": {
-            "zh": "西班牙足协 11 月 5 日公布 21 人，另有 4 人随队备战；巴萨 7 人最多。名单主体是 2009 年龄段。西班牙在 1991、2003、2007、2017 年四次获得世少赛亚军，尚未夺冠。2026 年前两轮先 5-0 胜中国、再 15-0 胜斐济；11 月 26 日 15:00 多哈时间对摩洛哥。FIFA 赛果见官方比赛报告汇总。",
-            "en": "The RFEF named 21 on 5 November, plus four players for preparation only; Barcelona supply seven. The squad is mostly the 2009 age group. Spain have finished runners-up four times (1991, 2003, 2007 and 2017) without winning the title. In 2026 they opened with 5-0 over China PR and followed with a 15-0 win over Fiji; Morocco are next on 26 November at 15:00 Doha time. Results are from FIFA's match-report hub."
+            "zh": "西班牙足协 11 月 5 日公布 21 人，另有 4 人随队备战；巴萨 7 人最多。名单主体是 2009 年龄段。西班牙在 1991、2003、2007、2017 年四次获得世少赛亚军，尚未夺冠。2026 年小组赛 5-0 胜中国、15-0 胜斐济、2-0 胜摩洛哥；11 月 30 日 32 强赛 4-1 淘汰乌兹别克斯坦，晋级 16 强。",
+            "en": "The RFEF named 21 on 5 November, plus four players for preparation only; Barcelona supply seven. The squad is mostly the 2009 age group. Spain have finished runners-up four times (1991, 2003, 2007 and 2017) without winning the title. In 2026 they beat China PR 5-0, Fiji 15-0 and Morocco 2-0 in the group stage, then eliminated Uzbekistan 4-1 in the Round of 32 on 30 November to advance to the last 16."
           },
           "groups": [
             {
@@ -42361,14 +42780,16 @@
             {
               "date": "2026-11-26",
               "opponent": "Spain",
-              "status": "scheduled",
+              "status": "played",
+              "score": "0-2",
+              "result": "L",
               "kickoff_local": "15:00",
               "venue": "Aspire Zone Pitch 2"
             }
           ],
           "note": {
-            "zh": "主帅艾哈迈德·坎塔里 11 月 3 日公布 21 人（3 门将、7 后卫、5 中场、6 前锋）。2026 非洲 U17 国家杯八强取得世界杯资格；2025 年世少赛八强。2026 年首战 6-0 胜斐济，次战 2-2 平中国；齐亚德·巴哈曾在 2025 年赛事打入 4 球，是本届值得关注的前锋之一。11 月 26 日 15:00 多哈时间对西班牙。",
-            "en": "Head coach Ahmed Kantari named 21 on 3 November (3 goalkeepers, 7 defenders, 5 midfielders and 6 forwards). Morocco qualified via the 2026 U-17 Africa Cup of Nations quarter-finals and reached the 2025 U-17 World Cup quarter-finals. They opened 2026 with a 6-0 win over Fiji and drew 2-2 with China PR; forward Ziyad Baha, who scored four goals in 2025, is a player to watch. Spain are next on 26 November at 15:00 Doha time."
+            "zh": "主帅艾哈迈德·坎塔里 11 月 3 日公布 21 人（3 门将、7 后卫、5 中场、6 前锋）。2026 非洲 U17 国家杯八强取得世界杯资格；2025 年世少赛八强。摩洛哥小组赛 6-0 胜斐济、2-2 平中国、0-2 负西班牙；11 月 30 日 32 强赛 4-1 淘汰智利，晋级 16 强。",
+            "en": "Head coach Ahmed Kantari named 21 on 3 November (3 goalkeepers, 7 defenders, 5 midfielders and 6 forwards). Morocco qualified via the 2026 U-17 Africa Cup of Nations quarter-finals and reached the 2025 U-17 World Cup quarter-finals. They beat Fiji 6-0, drew 2-2 with China PR and lost 0-2 to Spain in the group stage, then eliminated Chile 4-1 in the Round of 32 on 30 November to advance to the last 16."
           },
           "groups": [
             {
@@ -42499,18 +42920,25 @@
             {
               "date": "2026-11-23",
               "opponent": "Spain",
+              "status": "played",
+              "score": "0-15",
+              "result": "L",
               "kickoff_local": "15:30",
               "venue": "Aspire Zone Pitch 4"
             },
             {
               "date": "2026-11-26",
               "opponent": "China PR",
-              "kickoff_local": "18:00"
+              "status": "played",
+              "score": "0-8",
+              "result": "L",
+              "kickoff_local": "18:00",
+              "kickoff_beijing": "2026-11-26 23:00"
             }
           ],
           "note": {
-            "zh": "斐济连续第二年参加世少赛；本届名单尚未找到。",
-            "en": "Fiji are at their second straight U-17 World Cup; this year's squad has not been found yet."
+            "zh": "斐济连续第二年参加世少赛；本届名单尚未找到。H 组三战全负，先后 0-6 负摩洛哥、0-15 负西班牙、0-8 负中国。",
+            "en": "Fiji are at their second straight U-17 World Cup; this year's squad has not been found yet. They lost all three Group H matches: 0-6 to Morocco, 0-15 to Spain and 0-8 to China PR."
           },
           "groups": [],
           "sources": [

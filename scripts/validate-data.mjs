@@ -4234,6 +4234,18 @@ export async function validateData(
     }
     validateTournamentArchiveVersioning(tournament);
     validateTournamentField(tournament);
+    if (tournament.scouting_watch) {
+      const seen = new Set();
+      for (const entry of tournament.scouting_watch.players) {
+        const key = `${entry.country}|${entry.name}`;
+        assert(!seen.has(key), `Duplicate tournament scouting entry: ${key}`);
+        seen.add(key);
+        if (entry.player_id) {
+          const player = dataset.players.find((item) => item.id === entry.player_id);
+          assert(player && player.country === entry.country, `Invalid tournament scouting player reference: ${entry.player_id}`);
+        }
+      }
+    }
     if (tournament.id === "fifa-world-cup-2030") {
       validateWorldCup2030(tournament);
     }
