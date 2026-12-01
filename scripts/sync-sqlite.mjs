@@ -366,6 +366,35 @@ export async function syncSqlite() {
       china_key_players_json TEXT NOT NULL
     );
 
+    CREATE TABLE tournament_scouting_watch (
+      tournament_id TEXT NOT NULL,
+      name TEXT NOT NULL,
+      country TEXT NOT NULL,
+      role TEXT NOT NULL,
+      score INTEGER,
+      player_id TEXT,
+      source_url TEXT NOT NULL,
+      source_checked_at TEXT NOT NULL,
+      PRIMARY KEY (tournament_id, name, country),
+      FOREIGN KEY (tournament_id) REFERENCES tournament_archive(id),
+      FOREIGN KEY (player_id) REFERENCES players(id)
+    );
+
+    CREATE TABLE tournament_knockout_matches (
+      tournament_id TEXT NOT NULL,
+      match_date TEXT NOT NULL,
+      round TEXT NOT NULL,
+      home TEXT NOT NULL,
+      away TEXT NOT NULL,
+      status TEXT NOT NULL,
+      score TEXT,
+      penalty_score TEXT,
+      winner TEXT,
+      source_url TEXT NOT NULL,
+      PRIMARY KEY (tournament_id, match_date, home, away),
+      FOREIGN KEY (tournament_id) REFERENCES tournament_archive(id)
+    );
+
     CREATE TABLE youth_development_systems (
       id TEXT PRIMARY KEY,
       country TEXT NOT NULL,
@@ -566,6 +595,17 @@ export async function syncSqlite() {
       participants_json, final_draw_json, qualifiers_json,
       source_links_json, china_matches_json, china_key_players_json
     ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+  `);
+  const insertTournamentScoutingWatch = db.prepare(`
+    INSERT INTO tournament_scouting_watch
+      (tournament_id, name, country, role, score, player_id, source_url, source_checked_at)
+    VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+  `);
+  const insertTournamentKnockoutMatch = db.prepare(`
+    INSERT INTO tournament_knockout_matches (
+      tournament_id, match_date, round, home, away, status,
+      score, penalty_score, winner, source_url
+    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
   `);
   const insertYouthDevelopmentSystem = db.prepare(`
     INSERT INTO youth_development_systems (
@@ -943,6 +983,27 @@ export async function syncSqlite() {
       toJson(tournament.china_matches),
       toJson(tournament.china_key_players)
     );
+    for (const entry of tournament.scouting_watch?.players ?? []) {
+      insertTournamentScoutingWatch.run(
+        tournament.id, entry.name, entry.country, entry.role, entry.score,
+        entry.player_id ?? null, tournament.scouting_watch.source_url,
+        tournament.scouting_watch.source_checked_at
+      );
+    }
+    for (const match of tournament.knockout_update?.round_of_32_results ?? []) {
+      insertTournamentKnockoutMatch.run(
+        tournament.id, match.date, "Round of 32", match.home, match.away,
+        "completed", match.score, match.penalty_score ?? null, match.winner,
+        tournament.knockout_update.sources.find(({ label }) => label.startsWith("FIFA: 30 November"))?.url
+      );
+    }
+    const chinaMatch = tournament.china_knockout_match;
+    if (chinaMatch) {
+      insertTournamentKnockoutMatch.run(
+        tournament.id, chinaMatch.date, chinaMatch.stage, "China PR", chinaMatch.opponent,
+        chinaMatch.status, null, null, null, chinaMatch.source_url
+      );
+    }
   }
 
   for (const system of dataset.youthDevelopmentSystems.systems) {

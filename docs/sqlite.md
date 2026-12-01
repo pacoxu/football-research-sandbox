@@ -276,6 +276,8 @@ erDiagram
 | `scouting_source_audits` | `scouting-watchlist.json.source_audits[]` | Eyeball 等登录型球探来源的公开访问审计。 |
 | `scouting_asia_linked_leads` | `source_audits[].asia_linked_leads[]` | 与 AFC 联赛/俱乐部有关、但不计入 AFC 国籍球员的具名公开线索。 |
 | `tournament_archive` | `data/raw/tournament-archive.json` | 历史赛事归档和中国队相关结果。 |
+| `tournament_scouting_watch` | `tournament_archive[].scouting_watch` | 非官方赛事球探观察线索及报告角色评分；可选关联球员主档，不代表正式报名或官方统计。 |
+| `tournament_knockout_matches` | `tournament_archive[].knockout_update`、`china_knockout_match` | 淘汰赛已完赛比分、点球决胜和中国队下一场赛程；赛果与赛程分开标注。 |
 | `youth_development_systems` | `data/raw/youth-development-systems.json` | 中国、日韩与北欧体系稳定结构、年度快照、竞赛 ID 和官方来源。 |
 
 ## JSON 字段

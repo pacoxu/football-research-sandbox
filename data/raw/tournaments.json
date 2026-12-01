@@ -5,7 +5,7 @@
     "short_name": "U17 World Cup 2026",
     "focus_level": "primary",
     "status": "in-progress",
-    "last_checked": "2026-11-25",
+    "last_checked": "2026-11-30",
     "date_range": {
       "start": "2026-11-19",
       "end": "2026-12-13"
@@ -22,7 +22,7 @@
       "Tajikistan",
       "Vietnam"
     ],
-    "headline": "中国 U17 时隔 21 年重返世少赛：H 组前两轮 0 比 5 负西班牙、2 比 2 平摩洛哥，1 平 1 负积 1 分；11 月 26 日末轮对斐济。",
+    "headline": "中国 U17 8 比 0 胜斐济，以小组第三晋级世少赛 32 强；12 月 1 日将对阵塞尔维亚。11 月 30 日首批淘汰赛中，西班牙、摩洛哥、阿根廷和比利时晋级。",
     "china_group_stage": {
       "group": "Group H",
       "teams": [
@@ -54,16 +54,28 @@
         {
           "date": "2026-11-26",
           "opponent": "Fiji",
-          "status": "scheduled",
+          "status": "played",
+          "score": "8-0",
+          "result": "W",
           "kickoff_local": "18:00",
           "kickoff_beijing": "2026-11-26 23:00"
         }
       ]
     },
+    "china_knockout_match": {
+      "date": "2026-12-01",
+      "opponent": "Serbia",
+      "stage": "Round of 32",
+      "status": "scheduled",
+      "kickoff_local": "16:30",
+      "kickoff_beijing": "2026-12-01 21:30",
+      "venue": "Aspire Zone Pitch 5 (Khaled Ballan)"
+    },
     "update_cadence": "赛期内每场赛后更新中国队赛果；小组赛结束后核对晋级和淘汰赛对阵。",
     "notes": [
       "48 队分 12 组，每组前两名和 8 个成绩最好的小组第三进入 32 强。",
-      "截至 2026-11-25，中国队 H 组前两轮 1 平 1 负积 1 分，暂列第三；11 月 26 日对斐济的末轮仍未开赛。",
+      "截至 2026-11-30，中国队以 8 比 0 战胜斐济，H 组 1 胜 1 平 1 负积 4 分、净胜球 +3，排名第三并晋级 32 强；12 月 1 日 16:30 多哈时间对阵塞尔维亚。",
+      "首批 8 场 32 强赛于 11 月 30 日结束：克罗地亚、意大利、巴西、比利时、爱尔兰、阿根廷、摩洛哥和西班牙晋级；乌拉圭、塔吉克斯坦、莫桑比克、沙特阿拉伯、科特迪瓦、墨西哥、智利和乌兹别克斯坦出局。",
       "中国足协 2026-10-28 公布第七期 25 人集训名单，集训自 2026-11-02 在上海开始；张伯霖因伤落选。25 人于 11-07 全部随队赴多哈，正式报名上限 21 人，首场开球前 24 小时内仍可按伤病规则替换。",
       "首战开球时间以中国足协赛报为准：北京时间 11 月 20 日 22:00；西班牙足协赛程表列 17:00，与多哈当地时间相符。此前将其误作西班牙时间并换算为北京时间次日 0 点，现已更正。",
       "亚洲 9 队：卡塔尔（东道主，A 组）、韩国（B）、澳大利亚（C）、沙特（D）、乌兹别克斯坦（E）、塔吉克斯坦（F）、越南（G）、中国（H）、日本（L）。CAF 1 / CAF 2 已分别为乌干达和莫桑比克。",
@@ -114,6 +126,21 @@
         "label": "CFA: China U17 draw 2-2 with Morocco",
         "publisher": "Chinese Football Association",
         "url": "https://www.thecfa.cn/xinwenu17/20261124/38502.html"
+      },
+      {
+        "label": "CFA: China U17 beat Fiji 8-0 and qualify for the Round of 32",
+        "publisher": "Chinese Football Association",
+        "url": "https://www.thecfa.cn/zhongguozhidui/20261127/38519.html"
+      },
+      {
+        "label": "FIFA: Round-of-32 fixtures and China PR v Serbia",
+        "publisher": "FIFA",
+        "url": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+      },
+      {
+        "label": "FIFA: 30 November Round-of-32 highlights",
+        "publisher": "FIFA",
+        "url": "https://www.fifa.com/fr/tournaments/mens/u17worldcup/qatar-2026/articles/resumes-temps-forts-mondial-u17-16es-qatar-2026"
       },
       {
         "label": "FIFA match report: Spain v China PR",

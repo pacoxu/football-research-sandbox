@@ -2913,6 +2913,7 @@ const STATUS_LABELS = {
 
 const CHINA_STATUS_LABELS = {
   "group-stage": { zh: "小组赛", en: "Group stage" },
+  "round-of-32": { zh: "三十二强", en: "Round of 32" },
   "round-of-16": { zh: "十六强", en: "Round of 16" },
   "quarter-final": { zh: "八强", en: "Quarter-final" },
   "semi-final": { zh: "四强", en: "Semi-final" },
@@ -7896,6 +7897,53 @@ function renderTournamentDetailPage() {
     }
     regionalWatchScope.textContent = "";
     regionalWatchGrid.innerHTML = "";
+  }
+
+  const scoutingSection = document.querySelector("#tournamentDetailScoutingSection");
+  const scoutingWatch = archiveTournament?.scouting_watch;
+  if (scoutingSection) {
+    scoutingSection.hidden = !scoutingWatch;
+    if (scoutingWatch) {
+      document.querySelector("#tournamentDetailScoutingTitle").textContent = localizeText(scoutingWatch.title);
+      document.querySelector("#tournamentDetailScoutingScope").textContent = localizeText(scoutingWatch.scope_note);
+      const source = document.querySelector("#tournamentDetailScoutingSource");
+      source.href = scoutingWatch.source_url;
+      source.textContent = localizeText({ zh: "原始报告", en: "Original report" });
+      document.querySelector("#tournamentDetailScoutingPlayers").innerHTML = scoutingWatch.players.map((entry) => {
+        const player = getPlayerById(entry.player_id);
+        const name = player ? renderPlayerLink(player) : escapeHtml(entry.name);
+        const reportName = player && entry.name !== getPlayerPrimaryName(player)
+          ? ` <span class="small-note">(${escapeHtml(entry.name)})</span>` : "";
+        const score = entry.score == null ? "" : ` · ${escapeHtml(localizeText({ zh: "角色评分", en: "Role score" }))}: ${entry.score}`;
+        return `<article class="stack-card"><h3>${name}${reportName}</h3><p>${escapeHtml(formatCountryName(entry.country))} · ${escapeHtml(entry.role)}${score}</p></article>`;
+      }).join("");
+    }
+  }
+
+  const knockoutSection = document.querySelector("#tournamentDetailKnockoutSection");
+  const knockoutUpdate = archiveTournament?.knockout_update;
+  if (knockoutSection) {
+    knockoutSection.hidden = !knockoutUpdate;
+    if (knockoutUpdate) {
+      document.querySelector("#tournamentDetailKnockoutEyebrow").textContent =
+        localizeText({ zh: "淘汰赛", en: "Knockout stage" });
+      document.querySelector("#tournamentDetailKnockoutTitle").textContent =
+        localizeText({ zh: "32 强赛最新战况", en: "Round-of-32 latest" });
+      document.querySelector("#tournamentDetailKnockoutScope").textContent =
+        localizeText(knockoutUpdate.scope_note);
+      const chinaMatch = archiveTournament.china_knockout_match;
+      const chinaCard = chinaMatch
+        ? `<article class="stack-card"><h3>${escapeHtml(localizeText({ zh: "中国队下一场", en: "China PR next match" }))}</h3><p>${escapeHtml(formatDate(chinaMatch.date))} · ${escapeHtml(localizeText({ zh: "三十二强赛", en: chinaMatch.stage }))}</p><p>${escapeHtml(formatCountryName("China PR"))} vs ${escapeHtml(formatCountryName(chinaMatch.opponent))}</p><p class="small-note">${escapeHtml(formatFixtureKickoffs(chinaMatch))}</p></article>`
+        : "";
+      const resultCards = knockoutUpdate.round_of_32_results.map((match) => {
+        const penalty = match.penalty_score
+          ? ` · ${escapeHtml(localizeText({ zh: "点球", en: "pens" }))} ${escapeHtml(match.penalty_score)}`
+          : "";
+        return `<article class="stack-card"><p class="eyebrow">${escapeHtml(localizeText({ zh: "32 强 · 11 月 30 日", en: "Round of 32 · 30 Nov" }))}</p><h3>${escapeHtml(formatCountryName(match.home))} ${escapeHtml(match.score)} ${escapeHtml(formatCountryName(match.away))}${penalty}</h3><p class="small-note">${escapeHtml(localizeText({ zh: "晋级", en: "Advanced" }))}：${escapeHtml(formatCountryName(match.winner))}</p></article>`;
+      }).join("");
+      document.querySelector("#tournamentDetailKnockoutResults").innerHTML =
+        `${chinaCard}${resultCards}`;
+    }
   }
 
   const displayMatches = getDisplayChinaMatches(archiveTournament?.china_matches);
