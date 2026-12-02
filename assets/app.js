@@ -96,6 +96,8 @@ const UI_COPY = {
     "page.youth-league.description": "欧洲青年冠军联赛近三个赛季的资格、赛制、淘汰赛与中日韩球员专题。",
     "page.tournament-detail.title": "赛事详情 | 青训球员追踪站",
     "page.tournament-detail.description": "查看单项赛事的时间范围、中国战绩、比赛明细、关键球员与来源链接。",
+    "page.u17-world-cup.title": "卡塔尔 U17 世界杯 | 青训球员追踪站",
+    "page.u17-world-cup.description": "卡塔尔 U17 世界杯中国队战况、32强赛果、16强对阵与晋级队。",
     "page.overseas.title": "留洋专页 | 青训球员追踪站",
     "page.overseas.description": "查看中日韩当前留洋样本、联赛层级对比与历史记录。",
     "page.pathways.title": "青训体系与项目 | 青训球员追踪站",
@@ -1292,6 +1294,8 @@ const UI_COPY = {
     "page.youth-league.description": "Qualification, formats, knockouts and China-Japan-Korea player research across the latest three UEFA Youth League seasons.",
     "page.tournament-detail.title": "Tournament Detail | Youth Player Tracking Desk",
     "page.tournament-detail.description": "View one tournament at a time with date range, China results, match detail, key players, and source links.",
+    "page.u17-world-cup.title": "U-17 World Cup Qatar | Youth Player Tracking Desk",
+    "page.u17-world-cup.description": "China PR matches, Round-of-32 results, Round-of-16 fixtures and qualifiers.",
     "page.overseas.title": "Overseas Tracker | Youth Player Tracking Desk",
     "page.overseas.description": "Compare current overseas samples and historical records for China, Japan, and South Korea.",
     "page.pathways.title": "Youth Systems and Programmes | Youth Player Tracking Desk",
@@ -2770,6 +2774,10 @@ const PAGE_METADATA = {
     title: "page.tournament-detail.title",
     description: "page.tournament-detail.description"
   },
+  "u17-world-cup": {
+    title: "page.u17-world-cup.title",
+    description: "page.u17-world-cup.description"
+  },
   overseas: { title: "page.overseas.title", description: "page.overseas.description" },
   pathways: { title: "page.pathways.title", description: "page.pathways.description" },
   "spain-system": { title: "page.spain-system.title", description: "page.spain-system.description" },
@@ -3331,6 +3339,11 @@ async function boot() {
       return;
     }
 
+    if (page === "u17-world-cup") {
+      renderU17WorldCupPage();
+      return;
+    }
+
     if (page === "tournaments") {
       initializeTournamentFilters();
       renderTournamentsPage();
@@ -3452,6 +3465,7 @@ function setActiveNavigation() {
       (page === "player-detail" && link.dataset.nav === "players") ||
       (page === "story-detail" && link.dataset.nav === "stories") ||
       (page === "tournament-detail" && link.dataset.nav === "tournaments") ||
+      (page === "u17-world-cup" && link.dataset.nav === "tournaments") ||
       (page === "youth-league" && link.dataset.nav === "tournaments") ||
       (page === "spain-system" && link.dataset.nav === "pathways") ||
       (page === "big-five" && link.dataset.nav === "overseas") ||
@@ -7698,6 +7712,57 @@ function renderTournamentTicketing(ticketing, section, container) {
   `;
 }
 
+function renderU17WorldCupPage() {
+  const tournament = getArchiveTournamentById("fifa-u17-world-cup-2026");
+  if (!tournament) return;
+
+  document.querySelector("#u17Hero").innerHTML = `
+    <div class="hero-copy">
+      <p class="eyebrow">FIFA U-17 World Cup Qatar 2026</p>
+      <h1>卡塔尔 U17 世界杯专题</h1>
+      <p class="hero-text">${escapeHtml(tournament.china_summary)}</p>
+    </div>
+  `;
+
+  const knockouts = tournament.knockout_update;
+  document.querySelector("#u17KnockoutScope").textContent = localizeText(knockouts.scope_note);
+  document.querySelector("#u17RoundOf32").innerHTML = knockouts.round_of_32_results.map((match) => {
+    const penalty = match.penalty_score
+      ? ` · 点球 ${escapeHtml(match.penalty_score)}`
+      : "";
+    return `
+      <article class="stack-card">
+        <p class="eyebrow">${escapeHtml(formatDate(match.date))}</p>
+        <h3>${escapeHtml(formatCountryName(match.home))} ${escapeHtml(match.score)} ${escapeHtml(formatCountryName(match.away))}${penalty}</h3>
+        <p class="small-note">晋级：${escapeHtml(formatCountryName(match.winner))}</p>
+      </article>
+    `;
+  }).join("");
+
+  document.querySelector("#u17RoundOf16").innerHTML = knockouts.round_of_16_matches.map((match) => `
+    <article class="stack-card">
+      <p class="eyebrow">${escapeHtml(formatDate(match.date))} · 十六强赛</p>
+      <h3>${escapeHtml(formatCountryName(match.home))} vs ${escapeHtml(formatCountryName(match.away))}</h3>
+      <p class="small-note">状态：待赛</p>
+    </article>
+  `).join("");
+
+  const chinaMatch = tournament.china_knockout_match;
+  document.querySelector("#u17ChinaMatches").innerHTML = tournament.china_matches.map((match) => `
+    <article class="stack-card">
+      <p class="eyebrow">${escapeHtml(formatDate(match.date))} · ${escapeHtml(match.stage)}</p>
+      <h3>${escapeHtml(formatCountryName("China PR"))} ${match.score_for}-${match.score_against} ${escapeHtml(formatCountryName(match.opponent))}</h3>
+      <p class="small-note">${match.result === "W" ? "胜" : match.result === "D" ? "平" : "负"}</p>
+    </article>
+  `).join("");
+
+  document.querySelector("#u17Sources").innerHTML = `
+    <div class="source-link-grid">
+      ${tournament.knockout_update.sources.map((source) => `<a href="${escapeHtml(source.url)}" target="_blank" rel="noreferrer"><span>${escapeHtml(source.label)}</span><strong>↗</strong></a>`).join("")}
+    </div>
+  `;
+}
+
 function renderTournamentDetailPage() {
   const hero = document.querySelector("#tournamentDetailHero");
   const body = document.querySelector("#tournamentDetailBody");
@@ -7933,16 +7998,21 @@ function renderTournamentDetailPage() {
         localizeText(knockoutUpdate.scope_note);
       const chinaMatch = archiveTournament.china_knockout_match;
       const chinaCard = chinaMatch
-        ? `<article class="stack-card"><h3>${escapeHtml(localizeText({ zh: "中国队下一场", en: "China PR next match" }))}</h3><p>${escapeHtml(formatDate(chinaMatch.date))} · ${escapeHtml(localizeText({ zh: "三十二强赛", en: chinaMatch.stage }))}</p><p>${escapeHtml(formatCountryName("China PR"))} vs ${escapeHtml(formatCountryName(chinaMatch.opponent))}</p><p class="small-note">${escapeHtml(formatFixtureKickoffs(chinaMatch))}</p></article>`
+        ? chinaMatch.status === "played"
+          ? `<article class="stack-card"><h3>${escapeHtml(localizeText({ zh: "中国队 32 强赛", en: "China PR Round of 32" }))}</h3><p>${escapeHtml(formatDate(chinaMatch.date))} · ${escapeHtml(formatCountryName("China PR"))} ${escapeHtml(chinaMatch.score)} ${escapeHtml(formatCountryName(chinaMatch.opponent))}</p><p class="small-note">${escapeHtml(localizeText({ zh: "止步 32 强", en: "Eliminated in the Round of 32" }))}</p></article>`
+          : `<article class="stack-card"><h3>${escapeHtml(localizeText({ zh: "中国队下一场", en: "China PR next match" }))}</h3><p>${escapeHtml(formatDate(chinaMatch.date))} · ${escapeHtml(localizeText({ zh: "三十二强赛", en: chinaMatch.stage }))}</p><p>${escapeHtml(formatCountryName("China PR"))} vs ${escapeHtml(formatCountryName(chinaMatch.opponent))}</p><p class="small-note">${escapeHtml(formatFixtureKickoffs(chinaMatch))}</p></article>`
         : "";
       const resultCards = knockoutUpdate.round_of_32_results.map((match) => {
         const penalty = match.penalty_score
           ? ` · ${escapeHtml(localizeText({ zh: "点球", en: "pens" }))} ${escapeHtml(match.penalty_score)}`
           : "";
-        return `<article class="stack-card"><p class="eyebrow">${escapeHtml(localizeText({ zh: "32 强 · 11 月 30 日", en: "Round of 32 · 30 Nov" }))}</p><h3>${escapeHtml(formatCountryName(match.home))} ${escapeHtml(match.score)} ${escapeHtml(formatCountryName(match.away))}${penalty}</h3><p class="small-note">${escapeHtml(localizeText({ zh: "晋级", en: "Advanced" }))}：${escapeHtml(formatCountryName(match.winner))}</p></article>`;
+        return `<article class="stack-card"><p class="eyebrow">${escapeHtml(formatDate(match.date))} · ${escapeHtml(localizeText({ zh: "32 强", en: "Round of 32" }))}</p><h3>${escapeHtml(formatCountryName(match.home))} ${escapeHtml(match.score)} ${escapeHtml(formatCountryName(match.away))}${penalty}</h3><p class="small-note">${escapeHtml(localizeText({ zh: "晋级", en: "Advanced" }))}：${escapeHtml(formatCountryName(match.winner))}</p></article>`;
       }).join("");
+      const roundOf16Cards = (knockoutUpdate.round_of_16_matches ?? []).map((match) =>
+        `<article class="stack-card"><p class="eyebrow">${escapeHtml(formatDate(match.date))} · ${escapeHtml(localizeText({ zh: "16 强对阵", en: "Round of 16" }))}</p><h3>${escapeHtml(formatCountryName(match.home))} vs ${escapeHtml(formatCountryName(match.away))}</h3></article>`
+      ).join("");
       document.querySelector("#tournamentDetailKnockoutResults").innerHTML =
-        `${chinaCard}${resultCards}`;
+        `${chinaCard}${roundOf16Cards}${resultCards}`;
     }
   }
 

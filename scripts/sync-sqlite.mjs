@@ -991,17 +991,37 @@ export async function syncSqlite() {
       );
     }
     for (const match of tournament.knockout_update?.round_of_32_results ?? []) {
+      if (match.date === tournament.china_knockout_match?.date &&
+          match.home === tournament.china_knockout_match.opponent &&
+          match.away === "China PR") {
+        continue;
+      }
       insertTournamentKnockoutMatch.run(
         tournament.id, match.date, "Round of 32", match.home, match.away,
         "completed", match.score, match.penalty_score ?? null, match.winner,
-        tournament.knockout_update.sources.find(({ label }) => label.startsWith("FIFA: 30 November"))?.url
+        tournament.knockout_update.sources.find(({ label }) =>
+          match.date === "2026-12-01"
+            ? label.startsWith("FIFA: 1 December")
+            : label.startsWith("FIFA: 30 November")
+        )?.url
       );
     }
     const chinaMatch = tournament.china_knockout_match;
     if (chinaMatch) {
       insertTournamentKnockoutMatch.run(
         tournament.id, chinaMatch.date, chinaMatch.stage, "China PR", chinaMatch.opponent,
-        chinaMatch.status, null, null, null, chinaMatch.source_url
+        chinaMatch.status,
+        chinaMatch.score ?? null,
+        chinaMatch.penalty_score ?? null,
+        chinaMatch.status === "played" ? chinaMatch.opponent : null,
+        chinaMatch.source_url
+      );
+    }
+    for (const match of tournament.knockout_update?.round_of_16_matches ?? []) {
+      insertTournamentKnockoutMatch.run(
+        tournament.id, match.date, "Round of 16", match.home, match.away,
+        match.status, match.score ?? null, null, match.winner ?? null,
+        tournament.knockout_update.sources.find(({ label }) => label.startsWith("FIFA:"))?.url
       );
     }
   }

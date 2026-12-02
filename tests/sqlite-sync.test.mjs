@@ -51,7 +51,7 @@ test("SQLite sync preserves optional China fields as null", async () => {
       WHERE tournament_id = 'fifa-u17-world-cup-2026'
       ORDER BY match_date, home
     `).all();
-    assert.equal(knockout.length, 9);
+    assert.equal(knockout.length, 24);
     assert.deepEqual({ ...knockout.find((row) => row.home === "Croatia") }, {
       match_date: "2026-11-30",
       home: "Croatia",
@@ -65,10 +65,10 @@ test("SQLite sync preserves optional China fields as null", async () => {
       match_date: "2026-12-01",
       home: "China PR",
       away: "Serbia",
-      status: "scheduled",
-      score: null,
+      status: "played",
+      score: "2-4",
       penalty_score: null,
-      winner: null
+      winner: "Serbia"
     });
   } finally {
     db.close();
