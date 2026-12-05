@@ -11,6 +11,15 @@ const targetIds = [
 
 const dossiers = JSON.parse(await fs.readFile(new URL("../data/raw/dossiers.json", import.meta.url), "utf8"));
 
+test("records the girls' Surf Cup report without treating it as a verified roster", () => {
+  const dossier = dossiers.find(({ id }) => id === "donglu-football-boys");
+  const event = dossier.timeline.find(({ date }) => date === "2026-11-29");
+  assert.match(event.detail, /1 比 1.*点球 5 比 3/);
+  assert.match(event.detail, /并非中国国家队/);
+  assert.match(event.detail, /官方技术报告.*待核对/);
+  assert.ok(dossier.supporting_documents.some(({ path }) => path === "https://news.qq.com/rain/a/20261202A0C2HQ00"));
+});
+
 test("eight youth project dossiers use normalized people and roster memberships", () => {
   for (const id of targetIds) {
     const dossier = dossiers.find((item) => item.id === id);
