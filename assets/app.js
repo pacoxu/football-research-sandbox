@@ -7720,6 +7720,33 @@ function renderKnockoutFixtureCard(match, round) {
   return `<article class="stack-card"><p class="eyebrow">${escapeHtml(formatDate(match.date))} · ${escapeHtml(round)}</p><h3>${escapeHtml(formatCountryName(match.home))}${score}${escapeHtml(formatCountryName(match.away))}</h3><p class="small-note">${escapeHtml(detail)}</p></article>`;
 }
 
+function renderCfiScoutingMap(report) {
+  const section = document.querySelector("#cfiScoutingMap");
+  section.hidden = !report;
+  if (!report) return;
+
+  const topThree = report.author_top_three.map((player_id) => renderPlayerReference({ player_id }));
+  const rows = report.players.map((entry) => `
+    <tr>
+      <td>${escapeHtml(entry.role)}</td><th scope="row">${escapeHtml(entry.name)}</th>
+      <td>${entry.score}</td><td>${entry.age}</td><td>${entry.minutes ?? "—"}</td>
+    </tr>
+  `).join("");
+  section.innerHTML = `
+    <div class="section-head"><div><p class="eyebrow">CFI Scouting Map</p>
+      <h2>${localizeText({ zh: "中国 U17 球探评分", en: "China U17 scouting ratings" })}</h2></div></div>
+    <p>${escapeHtml(localizeText(report.scope_note))}</p>
+    <p><strong>${localizeText({ zh: "作者点名的三人（按原帖顺序）：", en: "Author's Top 3 (in post order): " })}</strong>${topThree.join(" · ")}</p>
+    <div class="table-shell"><table class="data-table">
+      <thead><tr>${[
+        { zh: "位置", en: "Position" }, { zh: "图中姓名", en: "Map label" }, "CFI Index 2.0",
+        { zh: "年龄", en: "Age" }, { zh: "分钟（— 为未列出）", en: "Minutes (— not shown)" }
+      ].map((label) => `<th scope="col">${localizeText(label)}</th>`).join("")}</tr></thead>
+      <tbody>${rows}</tbody></table></div>
+    <p><a class="inline-link" href="${escapeHtml(report.source_url)}" target="_blank" rel="noreferrer">${localizeText({ zh: "查看 Capitán Andrés GR 原帖", en: "View the original post by Capitán Andrés GR" })} ↗</a></p>
+  `;
+}
+
 function renderU17WorldCupPage() {
   const tournament = getArchiveTournamentById("fifa-u17-world-cup-2026");
   if (!tournament) return;
@@ -7754,7 +7781,7 @@ function renderU17WorldCupPage() {
     renderKnockoutFixtureCard(match, localizeText({ zh: "八强赛", en: "Quarter-final" }))
   ).join("");
 
-  const chinaMatch = tournament.china_knockout_match;
+  renderCfiScoutingMap(tournament.cfi_scouting_map);
   document.querySelector("#u17ChinaMatches").innerHTML = tournament.china_matches.map((match) => `
     <article class="stack-card">
       <p class="eyebrow">${escapeHtml(formatDate(match.date))} · ${escapeHtml(match.stage)}</p>
@@ -7971,6 +7998,7 @@ function renderTournamentDetailPage() {
     regionalWatchGrid.innerHTML = "";
   }
 
+  renderCfiScoutingMap(archiveTournament?.cfi_scouting_map);
   const scoutingSection = document.querySelector("#tournamentDetailScoutingSection");
   const scoutingWatch = archiveTournament?.scouting_watch;
   if (scoutingSection) {
