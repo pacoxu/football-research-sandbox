@@ -36,9 +36,9 @@
       },
       "record_count": 573,
       "quality": {
-        "complete": 68,
+        "complete": 92,
         "mixed": 1,
-        "partial": 55,
+        "partial": 31,
         "needs-review": 312,
         "stale": 137,
         "excluded": 0
@@ -54,13 +54,13 @@
       },
       "checked_at": {
         "oldest": "2026-05-22",
-        "newest": "2026-11-13"
+        "newest": "2026-12-05"
       },
       "overdue_records": 137,
       "missing_fields": [
         {
           "field": "names.native_verified",
-          "count": 209
+          "count": 185
         },
         {
           "field": "source_layers",
