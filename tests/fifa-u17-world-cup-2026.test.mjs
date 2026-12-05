@@ -6,6 +6,7 @@ import { loadDataset } from "../scripts/lib/data-loader.mjs";
 
 const archiveUrl = new URL("../data/raw/tournament-archive.json", import.meta.url);
 const focusUrl = new URL("../data/raw/tournaments.json", import.meta.url);
+const marketValuesUrl = new URL("../data/raw/player-market-values.json", import.meta.url);
 
 async function loadTournament() {
   const archive = JSON.parse(await readFile(archiveUrl, "utf8"));
@@ -271,6 +272,66 @@ test("covers the official 21-player squads for Asian qualifiers and China's grou
   const japanLinked = byCountry.get("Japan").groups.flatMap((group) => group.entries).filter((entry) => entry.player_id);
   assert.ok(japanLinked.every((entry) => entry.player_id.startsWith("jp-")));
   assert.ok(japanLinked.some((entry) => entry.player_id === "jp-maki-kitahara-2009"));
+});
+
+test("resolves Hangul names for all 23 Korea AFC U17 registrations", async () => {
+  const { players } = await loadDataset();
+  const koreaPlayers = players.filter((player) => player.id.startsWith("kr-") && player.focus_tags?.includes("asia-u17-2026"));
+
+  assert.equal(koreaPlayers.length, 23);
+  for (const player of koreaPlayers) {
+    assert.match(player.local_name, /^[\uac00-\ud7af]+$/u, player.id);
+    assert.equal(player.names.native, player.local_name, player.id);
+    assert.equal(player.names.ko, player.local_name, player.id);
+    assert.equal(player.name_verification.status, "verified", player.id);
+  }
+  assert.equal(koreaPlayers.find((player) => player.id === "kr-kim-jiho-2009").birth_date, "2009-04-18");
+});
+
+test("records individual Transfermarkt searches for Japan and Korea U17 players", async () => {
+  const { players } = await loadDataset();
+  const snapshot = JSON.parse(await readFile(marketValuesUrl, "utf8"));
+  const u17Players = players.filter((player) =>
+    ["Japan", "Korea Republic"].includes(player.country) && player.focus_tags?.includes("asia-u17-2026")
+  );
+
+  assert.equal(u17Players.length, 46);
+  for (const player of u17Players) {
+    const record = snapshot.players[player.id];
+    assert.ok(record, player.id);
+    assert.equal(record.lookup.method, "manual-profile-search", player.id);
+    if (player.id === "kr-lee-inwoo-2009") {
+      assert.equal(record.lookup.status, "not-found");
+      assert.equal(record.status, "profile-not-found");
+      assert.equal(record.source.profile_url, "");
+      assert.equal(record.lookup.candidate_urls.length, 2);
+    } else {
+      assert.equal(record.lookup.status, "confirmed", player.id);
+      assert.equal(record.status, "no-market-value", player.id);
+      assert.match(record.source.profile_url, /^https:\/\/www\.transfermarkt\.com\/.+\/profil\/spieler\/\d+$/u);
+      assert.deepEqual(record.lookup.candidate_urls, [record.source.profile_url]);
+    }
+  }
+});
+
+test("checks Japan and Korea U23 rosters against AFC final registration sources", async () => {
+  for (const country of ["japan", "korea-republic"]) {
+    const players = JSON.parse(await readFile(new URL(`../data/raw/players/${country}-u23-2026.json`, import.meta.url), "utf8"));
+
+    assert.equal(players.length, 23, country);
+    for (const player of players) {
+      assert.ok(
+        player.tournament_participation.some(
+          (entry) => entry.competition_id === "afc-u23-2026" && entry.squad_status === "registered"
+        ),
+        player.id
+      );
+      assert.ok(
+        player.source_layers.some((source) => source.url.includes("AFC-U23-Asian-Cup-2026-Final-Registration.pdf")),
+        player.id
+      );
+    }
+  }
 });
 
 test("rejects a team roster whose fixture opponent is outside its group", async () => {

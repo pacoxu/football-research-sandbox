@@ -1,7 +1,7 @@
 {
   "meta": {
     "provider": "Transfermarkt",
-    "checked_at": "2026-09-02",
+    "checked_at": "2026-12-05",
     "api_template": "https://tmapi-alpha.transfermarkt.technology/player/{id}/market-value-history?_x_preferred_context=com",
     "coverage": {
       "total": 573,
@@ -9,8 +9,8 @@
         "available": 118,
         "fetch-error": 22,
         "ambiguous-profile": 3,
-        "no-market-value": 43,
-        "profile-not-found": 385,
+        "no-market-value": 88,
+        "profile-not-found": 340,
         "team-page-only": 2
       },
       "by_country": {
@@ -31,14 +31,15 @@
         },
         "Japan": {
           "total": 52,
-          "profile-not-found": 23,
+          "profile-not-found": 0,
           "available": 23,
-          "no-market-value": 6
+          "no-market-value": 29
         },
         "Korea Republic": {
           "total": 50,
-          "profile-not-found": 25,
+          "profile-not-found": 3,
           "available": 24,
+          "no-market-value": 22,
           "ambiguous-profile": 1
         },
         "Uzbekistan": {
@@ -22821,19 +22822,20 @@
       "last_success_at": "2026-09-02"
     },
     "jp-kosei-oshita-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/kosei-oshita/profil/spieler/1265605",
+        "market_value_url": "https://www.transfermarkt.com/kosei-oshita/marktwertverlauf/spieler/1265605",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1265605/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/kosei-oshita/profil/spieler/1265605"]
       },
       "history": [],
       "history_points": 0,
@@ -22843,19 +22845,20 @@
       "alternatives": []
     },
     "jp-yuto-iwashita-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/yuto-iwashita/profil/spieler/1548157",
+        "market_value_url": "https://www.transfermarkt.com/yuto-iwashita/marktwertverlauf/spieler/1548157",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1548157/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/yuto-iwashita/profil/spieler/1548157"]
       },
       "history": [],
       "history_points": 0,
@@ -22865,19 +22868,20 @@
       "alternatives": []
     },
     "jp-anthony-udemba-motosuna-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/anthony-motosuna/profil/spieler/1233867",
+        "market_value_url": "https://www.transfermarkt.com/anthony-motosuna/marktwertverlauf/spieler/1233867",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1233867/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/anthony-motosuna/profil/spieler/1233867"]
       },
       "history": [],
       "history_points": 0,
@@ -22887,19 +22891,20 @@
       "alternatives": []
     },
     "jp-yuzo-takeuchi-2010": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/yuzo-takeuchi/profil/spieler/1372126",
+        "market_value_url": "https://www.transfermarkt.com/yuzo-takeuchi/marktwertverlauf/spieler/1372126",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1372126/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/yuzo-takeuchi/profil/spieler/1372126"]
       },
       "history": [],
       "history_points": 0,
@@ -22909,19 +22914,20 @@
       "alternatives": []
     },
     "jp-sosuke-hoshi-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/sosuke-hoshi/profil/spieler/1528817",
+        "market_value_url": "https://www.transfermarkt.com/sosuke-hoshi/marktwertverlauf/spieler/1528817",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1528817/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/sosuke-hoshi/profil/spieler/1528817"]
       },
       "history": [],
       "history_points": 0,
@@ -22931,19 +22937,20 @@
       "alternatives": []
     },
     "jp-sora-iwatsuchi-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/sora-iwatsuchi/profil/spieler/1397718",
+        "market_value_url": "https://www.transfermarkt.com/sora-iwatsuchi/marktwertverlauf/spieler/1397718",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1397718/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/sora-iwatsuchi/profil/spieler/1397718"]
       },
       "history": [],
       "history_points": 0,
@@ -22953,19 +22960,20 @@
       "alternatives": []
     },
     "jp-kaiji-chonan-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/kaiji-chonan/profil/spieler/1265616",
+        "market_value_url": "https://www.transfermarkt.com/kaiji-chonan/marktwertverlauf/spieler/1265616",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1265616/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/kaiji-chonan/profil/spieler/1265616"]
       },
       "history": [],
       "history_points": 0,
@@ -22975,19 +22983,20 @@
       "alternatives": []
     },
     "jp-takeshi-wada-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/takeshi-wada/profil/spieler/1265619",
+        "market_value_url": "https://www.transfermarkt.com/takeshi-wada/marktwertverlauf/spieler/1265619",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1265619/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/takeshi-wada/profil/spieler/1265619"]
       },
       "history": [],
       "history_points": 0,
@@ -22997,19 +23006,20 @@
       "alternatives": []
     },
     "jp-eito-takaki-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/eito-takaki/profil/spieler/1265626",
+        "market_value_url": "https://www.transfermarkt.com/eito-takaki/marktwertverlauf/spieler/1265626",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1265626/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/eito-takaki/profil/spieler/1265626"]
       },
       "history": [],
       "history_points": 0,
@@ -23019,19 +23029,20 @@
       "alternatives": []
     },
     "jp-maki-kitahara-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/maki-kitahara/profil/spieler/1262805",
+        "market_value_url": "https://www.transfermarkt.com/maki-kitahara/marktwertverlauf/spieler/1262805",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1262805/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/maki-kitahara/profil/spieler/1262805"]
       },
       "history": [],
       "history_points": 0,
@@ -23041,19 +23052,20 @@
       "alternatives": []
     },
     "jp-kakeru-saito-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/kakeru-saito/profil/spieler/1399083",
+        "market_value_url": "https://www.transfermarkt.com/kakeru-saito/marktwertverlauf/spieler/1399083",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1399083/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/kakeru-saito/profil/spieler/1399083"]
       },
       "history": [],
       "history_points": 0,
@@ -23063,19 +23075,20 @@
       "alternatives": []
     },
     "jp-rento-kida-2010": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/rento-kida/profil/spieler/1478593",
+        "market_value_url": "https://www.transfermarkt.com/rento-kida/marktwertverlauf/spieler/1478593",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1478593/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/rento-kida/profil/spieler/1478593"]
       },
       "history": [],
       "history_points": 0,
@@ -23085,19 +23098,20 @@
       "alternatives": []
     },
     "jp-chimezie-ezemuokwe-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/chimezie-kai-ezemuokwe/profil/spieler/1265607",
+        "market_value_url": "https://www.transfermarkt.com/chimezie-kai-ezemuokwe/marktwertverlauf/spieler/1265607",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1265607/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/chimezie-kai-ezemuokwe/profil/spieler/1265607"]
       },
       "history": [],
       "history_points": 0,
@@ -23107,19 +23121,20 @@
       "alternatives": []
     },
     "jp-tafuku-satomi-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/tafuku-satomi/profil/spieler/1135987",
+        "market_value_url": "https://www.transfermarkt.com/tafuku-satomi/marktwertverlauf/spieler/1135987",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1135987/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/tafuku-satomi/profil/spieler/1135987"]
       },
       "history": [],
       "history_points": 0,
@@ -23129,19 +23144,20 @@
       "alternatives": []
     },
     "jp-ryoma-tsuneyoshi-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/ryoma-tsuneyoshi/profil/spieler/1307023",
+        "market_value_url": "https://www.transfermarkt.com/ryoma-tsuneyoshi/marktwertverlauf/spieler/1307023",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1307023/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/ryoma-tsuneyoshi/profil/spieler/1307023"]
       },
       "history": [],
       "history_points": 0,
@@ -23151,19 +23167,20 @@
       "alternatives": []
     },
     "jp-kazato-kimura-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/kazato-kimura/profil/spieler/1402612",
+        "market_value_url": "https://www.transfermarkt.com/kazato-kimura/marktwertverlauf/spieler/1402612",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1402612/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/kazato-kimura/profil/spieler/1402612"]
       },
       "history": [],
       "history_points": 0,
@@ -23173,19 +23190,20 @@
       "alternatives": []
     },
     "jp-yoshiki-fujimoto-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/yoshiki-fujimoto/profil/spieler/1398486",
+        "market_value_url": "https://www.transfermarkt.com/yoshiki-fujimoto/marktwertverlauf/spieler/1398486",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1398486/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/yoshiki-fujimoto/profil/spieler/1398486"]
       },
       "history": [],
       "history_points": 0,
@@ -23195,19 +23213,20 @@
       "alternatives": []
     },
     "jp-rekuto-shiraogawa-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/rekuto-shiraogawa/profil/spieler/1135989",
+        "market_value_url": "https://www.transfermarkt.com/rekuto-shiraogawa/marktwertverlauf/spieler/1135989",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1135989/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/rekuto-shiraogawa/profil/spieler/1135989"]
       },
       "history": [],
       "history_points": 0,
@@ -23217,19 +23236,20 @@
       "alternatives": []
     },
     "jp-shun-tatemi-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/shun-tatemi/profil/spieler/1529415",
+        "market_value_url": "https://www.transfermarkt.com/shun-tatemi/marktwertverlauf/spieler/1529415",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1529415/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/shun-tatemi/profil/spieler/1529415"]
       },
       "history": [],
       "history_points": 0,
@@ -23239,19 +23259,20 @@
       "alternatives": []
     },
     "jp-yoshito-kumada-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/yoshito-kumada/profil/spieler/1233861",
+        "market_value_url": "https://www.transfermarkt.com/yoshito-kumada/marktwertverlauf/spieler/1233861",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1233861/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/yoshito-kumada/profil/spieler/1233861"]
       },
       "history": [],
       "history_points": 0,
@@ -23261,19 +23282,20 @@
       "alternatives": []
     },
     "jp-arata-okamoto-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/arata-okamoto/profil/spieler/1397715",
+        "market_value_url": "https://www.transfermarkt.com/arata-okamoto/marktwertverlauf/spieler/1397715",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1397715/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/arata-okamoto/profil/spieler/1397715"]
       },
       "history": [],
       "history_points": 0,
@@ -23283,19 +23305,20 @@
       "alternatives": []
     },
     "jp-koki-kurahashi-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/koki-kurahashi/profil/spieler/1265611",
+        "market_value_url": "https://www.transfermarkt.com/koki-kurahashi/marktwertverlauf/spieler/1265611",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1265611/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/koki-kurahashi/profil/spieler/1265611"]
       },
       "history": [],
       "history_points": 0,
@@ -23305,19 +23328,20 @@
       "alternatives": []
     },
     "jp-koki-takahashi-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/koki-takahashi/profil/spieler/1548158",
+        "market_value_url": "https://www.transfermarkt.com/koki-takahashi/marktwertverlauf/spieler/1548158",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1548158/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/koki-takahashi/profil/spieler/1548158"]
       },
       "history": [],
       "history_points": 0,
@@ -23327,19 +23351,20 @@
       "alternatives": []
     },
     "kr-jang-junyeong-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/jun-yeong-jang/profil/spieler/1417348",
+        "market_value_url": "https://www.transfermarkt.com/jun-yeong-jang/marktwertverlauf/spieler/1417348",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1417348/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/jun-yeong-jang/profil/spieler/1417348"]
       },
       "history": [],
       "history_points": 0,
@@ -23349,19 +23374,20 @@
       "alternatives": []
     },
     "kr-park-jihu-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/ji-hu-park/profil/spieler/1401042",
+        "market_value_url": "https://www.transfermarkt.com/ji-hu-park/marktwertverlauf/spieler/1401042",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1401042/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/ji-hu-park/profil/spieler/1401042"]
       },
       "history": [],
       "history_points": 0,
@@ -23371,19 +23397,20 @@
       "alternatives": []
     },
     "kr-choi-jaehyeok-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/jae-hyuck-choi/profil/spieler/1255108",
+        "market_value_url": "https://www.transfermarkt.com/jae-hyuck-choi/marktwertverlauf/spieler/1255108",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1255108/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/jae-hyuck-choi/profil/spieler/1255108"]
       },
       "history": [],
       "history_points": 0,
@@ -23393,19 +23420,20 @@
       "alternatives": []
     },
     "kr-seong-minsu-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/min-su-seong/profil/spieler/1282381",
+        "market_value_url": "https://www.transfermarkt.com/min-su-seong/marktwertverlauf/spieler/1282381",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1282381/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/min-su-seong/profil/spieler/1282381"]
       },
       "history": [],
       "history_points": 0,
@@ -23415,19 +23443,20 @@
       "alternatives": []
     },
     "kr-choi-geonmin-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/geon-min-choi/profil/spieler/1260409",
+        "market_value_url": "https://www.transfermarkt.com/geon-min-choi/marktwertverlauf/spieler/1260409",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1260409/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/geon-min-choi/profil/spieler/1260409"]
       },
       "history": [],
       "history_points": 0,
@@ -23437,19 +23466,20 @@
       "alternatives": []
     },
     "kr-jung-hawon-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/ha-won-jung/profil/spieler/1401043",
+        "market_value_url": "https://www.transfermarkt.com/ha-won-jung/marktwertverlauf/spieler/1401043",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1401043/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/ha-won-jung/profil/spieler/1401043"]
       },
       "history": [],
       "history_points": 0,
@@ -23459,19 +23489,20 @@
       "alternatives": []
     },
     "kr-ann-juwan-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/joo-wan-an/profil/spieler/1255117",
+        "market_value_url": "https://www.transfermarkt.com/joo-wan-an/marktwertverlauf/spieler/1255117",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1255117/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/joo-wan-an/profil/spieler/1255117"]
       },
       "history": [],
       "history_points": 0,
@@ -23481,19 +23512,20 @@
       "alternatives": []
     },
     "kr-han-seungmin-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/seung-min-han/profil/spieler/1427481",
+        "market_value_url": "https://www.transfermarkt.com/seung-min-han/marktwertverlauf/spieler/1427481",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1427481/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/seung-min-han/profil/spieler/1427481"]
       },
       "history": [],
       "history_points": 0,
@@ -23503,19 +23535,20 @@
       "alternatives": []
     },
     "kr-nam-ian-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/ian-nam/profil/spieler/1401040",
+        "market_value_url": "https://www.transfermarkt.com/ian-nam/marktwertverlauf/spieler/1401040",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1401040/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/ian-nam/profil/spieler/1401040"]
       },
       "history": [],
       "history_points": 0,
@@ -23525,19 +23558,20 @@
       "alternatives": []
     },
     "kr-kim-jiwoo-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/ji-woo-kim/profil/spieler/1255120",
+        "market_value_url": "https://www.transfermarkt.com/ji-woo-kim/marktwertverlauf/spieler/1255120",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1255120/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/ji-woo-kim/profil/spieler/1255120"]
       },
       "history": [],
       "history_points": 0,
@@ -23547,19 +23581,20 @@
       "alternatives": []
     },
     "kr-kim-jiho-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/ji-ho-kim/profil/spieler/1282374",
+        "market_value_url": "https://www.transfermarkt.com/ji-ho-kim/marktwertverlauf/spieler/1282374",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1282374/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/ji-ho-kim/profil/spieler/1282374"]
       },
       "history": [],
       "history_points": 0,
@@ -23569,19 +23604,20 @@
       "alternatives": []
     },
     "kr-lee-seunghwa-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/sung-hwa-lee/profil/spieler/1282375",
+        "market_value_url": "https://www.transfermarkt.com/sung-hwa-lee/marktwertverlauf/spieler/1282375",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1282375/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/sung-hwa-lee/profil/spieler/1282375"]
       },
       "history": [],
       "history_points": 0,
@@ -23591,19 +23627,20 @@
       "alternatives": []
     },
     "kr-lim-yunho-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/yun-ho-im/profil/spieler/1340973",
+        "market_value_url": "https://www.transfermarkt.com/yun-ho-im/marktwertverlauf/spieler/1340973",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1340973/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/yun-ho-im/profil/spieler/1340973"]
       },
       "history": [],
       "history_points": 0,
@@ -23613,19 +23650,20 @@
       "alternatives": []
     },
     "kr-ahn-sunhyun-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/sun-hyun-an/profil/spieler/1255115",
+        "market_value_url": "https://www.transfermarkt.com/sun-hyun-an/marktwertverlauf/spieler/1255115",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1255115/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/sun-hyun-an/profil/spieler/1255115"]
       },
       "history": [],
       "history_points": 0,
@@ -23635,19 +23673,20 @@
       "alternatives": []
     },
     "kr-namkoong-jun-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/jun-namkoong/profil/spieler/1255107",
+        "market_value_url": "https://www.transfermarkt.com/jun-namkoong/marktwertverlauf/spieler/1255107",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1255107/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/jun-namkoong/profil/spieler/1255107"]
       },
       "history": [],
       "history_points": 0,
@@ -23657,19 +23696,20 @@
       "alternatives": []
     },
     "kr-moon-jihwan-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/ji-hwan-moon/profil/spieler/1255110",
+        "market_value_url": "https://www.transfermarkt.com/ji-hwan-moon/marktwertverlauf/spieler/1255110",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1255110/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/ji-hwan-moon/profil/spieler/1255110"]
       },
       "history": [],
       "history_points": 0,
@@ -23679,19 +23719,20 @@
       "alternatives": []
     },
     "kr-koo-hunmin-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/hun-min-koo/profil/spieler/1340977",
+        "market_value_url": "https://www.transfermarkt.com/hun-min-koo/marktwertverlauf/spieler/1340977",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1340977/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/hun-min-koo/profil/spieler/1340977"]
       },
       "history": [],
       "history_points": 0,
@@ -23701,19 +23742,20 @@
       "alternatives": []
     },
     "kr-park-kyunghoon-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/kyung-hoon-park/profil/spieler/1410025",
+        "market_value_url": "https://www.transfermarkt.com/kyung-hoon-park/marktwertverlauf/spieler/1410025",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1410025/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/kyung-hoon-park/profil/spieler/1410025"]
       },
       "history": [],
       "history_points": 0,
@@ -23723,19 +23765,20 @@
       "alternatives": []
     },
     "kr-kang-musung-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/mu-sung-kang/profil/spieler/1255103",
+        "market_value_url": "https://www.transfermarkt.com/mu-sung-kang/marktwertverlauf/spieler/1255103",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1255103/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/mu-sung-kang/profil/spieler/1255103"]
       },
       "history": [],
       "history_points": 0,
@@ -23745,19 +23788,20 @@
       "alternatives": []
     },
     "kr-choi-minjun-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/min-jun-choi/profil/spieler/1255104",
+        "market_value_url": "https://www.transfermarkt.com/min-jun-choi/marktwertverlauf/spieler/1255104",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1255104/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/min-jun-choi/profil/spieler/1255104"]
       },
       "history": [],
       "history_points": 0,
@@ -23767,19 +23811,20 @@
       "alternatives": []
     },
     "kr-moon-yuno-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/yuno-moon/profil/spieler/1401036",
+        "market_value_url": "https://www.transfermarkt.com/yuno-moon/marktwertverlauf/spieler/1401036",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1401036/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/yuno-moon/profil/spieler/1401036"]
       },
       "history": [],
       "history_points": 0,
@@ -23789,7 +23834,7 @@
       "alternatives": []
     },
     "kr-lee-inwoo-2009": {
-      "checked_at": "2026-11-13",
+      "checked_at": "2026-12-05",
       "status": "profile-not-found",
       "source": {
         "provider": "Transfermarkt",
@@ -23798,10 +23843,13 @@
         "api_url": null
       },
       "lookup": {
-        "checked_at": "2026-11-13",
+        "checked_at": "2026-12-05",
         "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "method": "manual-profile-search",
+        "candidate_urls": [
+          "https://www.transfermarkt.com/suwon-samsung-bluewings-u18/startseite/verein/88032",
+          "https://www.transfermarkt.com/sudkorea-u17/kader/verein/25511"
+        ]
       },
       "history": [],
       "history_points": 0,
@@ -23811,19 +23859,20 @@
       "alternatives": []
     },
     "kr-kim-taeho-2009": {
-      "checked_at": "2026-11-13",
-      "status": "profile-not-found",
+      "checked_at": "2026-12-05",
+      "status": "no-market-value",
       "source": {
         "provider": "Transfermarkt",
-        "profile_url": "",
-        "market_value_url": "",
-        "api_url": null
+        "profile_url": "https://www.transfermarkt.com/tae-ho-kim/profil/spieler/1417353",
+        "market_value_url": "https://www.transfermarkt.com/tae-ho-kim/marktwertverlauf/spieler/1417353",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/1417353/market-value-history?_x_preferred_context=com"
       },
       "lookup": {
-        "checked_at": "2026-11-13",
-        "status": "not-found",
-        "method": "not-searched-by-profile",
-        "candidate_urls": []
+        "checked_at": "2026-12-05",
+        "status": "confirmed",
+        "method": "manual-profile-search",
+        "matched_fields": ["name", "birth_date", "nationality", "club"],
+        "candidate_urls": ["https://www.transfermarkt.com/tae-ho-kim/profil/spieler/1417353"]
       },
       "history": [],
       "history_points": 0,
