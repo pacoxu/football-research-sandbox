@@ -1,11 +1,15 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { DatabaseSync } from "node:sqlite";
+import { mkdtemp, rm } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import path from "node:path";
 
 import { syncSqlite } from "../scripts/sync-sqlite.mjs";
 
 test("SQLite sync preserves optional China fields as null", async () => {
-  const databasePath = await syncSqlite();
+  const directory = await mkdtemp(path.join(tmpdir(), "football-sqlite-test-"));
+  const databasePath = await syncSqlite({ databasePath: path.join(directory, "test.sqlite") });
   const db = new DatabaseSync(databasePath, { readOnly: true });
 
   try {
@@ -51,7 +55,7 @@ test("SQLite sync preserves optional China fields as null", async () => {
       WHERE tournament_id = 'fifa-u17-world-cup-2026'
       ORDER BY match_date, home
     `).all();
-    assert.equal(knockout.length, 24);
+    assert.equal(knockout.length, 28);
     assert.deepEqual({ ...knockout.find((row) => row.home === "Croatia") }, {
       match_date: "2026-11-30",
       home: "Croatia",
@@ -70,7 +74,17 @@ test("SQLite sync preserves optional China fields as null", async () => {
       penalty_score: null,
       winner: "Serbia"
     });
+    assert.deepEqual({ ...knockout.find((row) => row.match_date === "2026-12-03" && row.home === "Italy") }, {
+      match_date: "2026-12-03", home: "Italy", away: "Belgium", status: "played",
+      score: "2-0", penalty_score: null, winner: "Italy"
+    });
+    assert.equal(knockout.find((row) => row.match_date === "2026-12-07" && row.home === "Spain").away, "Argentina");
+    assert.deepEqual({ ...knockout.find((row) => row.match_date === "2026-12-04" && row.home === "Japan") }, {
+      match_date: "2026-12-04", home: "Japan", away: "Colombia", status: "played",
+      score: "2-1", penalty_score: null, winner: "Japan"
+    });
   } finally {
     db.close();
+    await rm(directory, { recursive: true, force: true });
   }
 });

@@ -7,11 +7,10 @@ function toJson(value) {
   return JSON.stringify(value);
 }
 
-export async function syncSqlite() {
+export async function syncSqlite({ databasePath = path.join(paths.storage, "youth-football.sqlite") } = {}) {
   const dataset = await loadDataset();
-  const databasePath = path.join(paths.storage, "youth-football.sqlite");
 
-  await ensureDirectory(paths.storage);
+  await ensureDirectory(path.dirname(databasePath));
   await fs.rm(databasePath, { force: true });
 
   const db = new DatabaseSync(databasePath);
@@ -1021,7 +1020,18 @@ export async function syncSqlite() {
       insertTournamentKnockoutMatch.run(
         tournament.id, match.date, "Round of 16", match.home, match.away,
         match.status, match.score ?? null, null, match.winner ?? null,
-        tournament.knockout_update.sources.find(({ label }) => label.startsWith("FIFA:"))?.url
+        tournament.knockout_update.sources.find(({ label }) =>
+          label.startsWith(match.date === "2026-12-04" ? "FIFA: 4 December" : "FIFA: 3 December")
+        )?.url
+      );
+    }
+    for (const match of tournament.knockout_update?.quarter_final_matches ?? []) {
+      insertTournamentKnockoutMatch.run(
+        tournament.id, match.date, "Quarter-final", match.home, match.away,
+        match.status, match.score ?? null, null, match.winner ?? null,
+        tournament.knockout_update.sources.find(({ label }) =>
+          label === (match.home === "Japan" ? "Olympics: Japan results and quarter-final" : match.home === "Mali" ? "FIFA: 4 December Round-of-16 results" : "Olympics: quarter-final fixtures")
+        )?.url
       );
     }
   }

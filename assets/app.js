@@ -7712,6 +7712,14 @@ function renderTournamentTicketing(ticketing, section, container) {
   `;
 }
 
+function renderKnockoutFixtureCard(match, round) {
+  const score = match.score ? ` ${escapeHtml(match.score)} ` : " vs ";
+  const detail = match.winner
+    ? `${localizeText({ zh: "晋级", en: "Advanced" })}：${formatCountryName(match.winner)}`
+    : localizeText({ zh: "待赛", en: "Scheduled" });
+  return `<article class="stack-card"><p class="eyebrow">${escapeHtml(formatDate(match.date))} · ${escapeHtml(round)}</p><h3>${escapeHtml(formatCountryName(match.home))}${score}${escapeHtml(formatCountryName(match.away))}</h3><p class="small-note">${escapeHtml(detail)}</p></article>`;
+}
+
 function renderU17WorldCupPage() {
   const tournament = getArchiveTournamentById("fifa-u17-world-cup-2026");
   if (!tournament) return;
@@ -7739,13 +7747,12 @@ function renderU17WorldCupPage() {
     `;
   }).join("");
 
-  document.querySelector("#u17RoundOf16").innerHTML = knockouts.round_of_16_matches.map((match) => `
-    <article class="stack-card">
-      <p class="eyebrow">${escapeHtml(formatDate(match.date))} · 十六强赛</p>
-      <h3>${escapeHtml(formatCountryName(match.home))} vs ${escapeHtml(formatCountryName(match.away))}</h3>
-      <p class="small-note">状态：待赛</p>
-    </article>
-  `).join("");
+  document.querySelector("#u17RoundOf16").innerHTML = knockouts.round_of_16_matches.map((match) =>
+    renderKnockoutFixtureCard(match, localizeText({ zh: "十六强赛", en: "Round of 16" }))
+  ).join("");
+  document.querySelector("#u17QuarterFinals").innerHTML = (knockouts.quarter_final_matches ?? []).map((match) =>
+    renderKnockoutFixtureCard(match, localizeText({ zh: "八强赛", en: "Quarter-final" }))
+  ).join("");
 
   const chinaMatch = tournament.china_knockout_match;
   document.querySelector("#u17ChinaMatches").innerHTML = tournament.china_matches.map((match) => `
@@ -7993,7 +8000,7 @@ function renderTournamentDetailPage() {
       document.querySelector("#tournamentDetailKnockoutEyebrow").textContent =
         localizeText({ zh: "淘汰赛", en: "Knockout stage" });
       document.querySelector("#tournamentDetailKnockoutTitle").textContent =
-        localizeText({ zh: "32 强赛最新战况", en: "Round-of-32 latest" });
+        localizeText({ zh: "淘汰赛最新战况", en: "Knockout stage latest" });
       document.querySelector("#tournamentDetailKnockoutScope").textContent =
         localizeText(knockoutUpdate.scope_note);
       const chinaMatch = archiveTournament.china_knockout_match;
@@ -8009,10 +8016,13 @@ function renderTournamentDetailPage() {
         return `<article class="stack-card"><p class="eyebrow">${escapeHtml(formatDate(match.date))} · ${escapeHtml(localizeText({ zh: "32 强", en: "Round of 32" }))}</p><h3>${escapeHtml(formatCountryName(match.home))} ${escapeHtml(match.score)} ${escapeHtml(formatCountryName(match.away))}${penalty}</h3><p class="small-note">${escapeHtml(localizeText({ zh: "晋级", en: "Advanced" }))}：${escapeHtml(formatCountryName(match.winner))}</p></article>`;
       }).join("");
       const roundOf16Cards = (knockoutUpdate.round_of_16_matches ?? []).map((match) =>
-        `<article class="stack-card"><p class="eyebrow">${escapeHtml(formatDate(match.date))} · ${escapeHtml(localizeText({ zh: "16 强对阵", en: "Round of 16" }))}</p><h3>${escapeHtml(formatCountryName(match.home))} vs ${escapeHtml(formatCountryName(match.away))}</h3></article>`
+        renderKnockoutFixtureCard(match, localizeText({ zh: "16 强", en: "Round of 16" }))
+      ).join("");
+      const quarterFinalCards = (knockoutUpdate.quarter_final_matches ?? []).map((match) =>
+        renderKnockoutFixtureCard(match, localizeText({ zh: "八强", en: "Quarter-final" }))
       ).join("");
       document.querySelector("#tournamentDetailKnockoutResults").innerHTML =
-        `${chinaCard}${roundOf16Cards}${resultCards}`;
+        `${chinaCard}${quarterFinalCards}${roundOf16Cards}${resultCards}`;
     }
   }
 
