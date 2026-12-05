@@ -226,26 +226,23 @@ test("keeps China's fixtures with kick-off times in both time zones", async () =
   );
   assert.deepEqual(
     [morocco.opponent, morocco.status, morocco.score, morocco.result, morocco.kickoff_beijing],
-    ["Morocco", "played", "2-2", "D", "2026-11-23 23:00"]
+    ["Morocco", "played", "2-2", "D", "2026-11-23 20:00"]
   );
-  assert.deepEqual([fiji.status, fiji.score, fiji.kickoff_beijing], ["played", "8-0", "2026-11-26 23:00"]);
+  assert.deepEqual([fiji.status, fiji.score, fiji.kickoff_beijing], ["played", "8-0", "2026-11-26 20:00"]);
   assert.deepEqual(focus.china_group_stage.fixtures, tournament.china_group_stage.fixtures);
 });
 
-test("lists China's 25-player camp list and leaves the Spain-registered players out", async () => {
+test("lists China's 21-player FIFA final squad with shirt numbers", async () => {
   const tournament = await loadTournament();
   const view = tournament.latest_public_roster_view;
   const entries = view.groups.flatMap((group) => group.entries);
 
-  assert.equal(entries.length, 25);
-  assert.equal(entries.filter((entry) => entry.player_id).length, 18);
-  for (const missing of ["cn-xie-jin-2009", "cn-wang-xiuhao-2009", "cn-zhu-yuxuan-2009", "cn-zhang-bolin-2009"]) {
-    assert.ok(!entries.some((entry) => entry.player_id === missing), missing);
-  }
-  assert.match(view.note.zh, /谢晋、汪修昊和门将 Zhu Yuxuan/);
+  assert.equal(entries.length, 21);
+  assert.deepEqual(entries.map((entry) => entry.squad_number).sort((a, b) => a - b), Array.from({ length: 21 }, (_, index) => index + 1));
+  assert.match(view.note.zh, /国际足联 11 月 11 日公布的 21 人正式名单/);
 });
 
-test("covers all nine Asian teams and China's three group opponents", async () => {
+test("covers the official 21-player squads for Asian qualifiers and China's group opponents", async () => {
   const tournament = await loadTournament();
   const rosters = tournament.team_rosters;
   const byCountry = new Map(rosters.map((team) => [team.country, team]));
@@ -260,14 +257,17 @@ test("covers all nine Asian teams and China's three group opponents", async () =
   }
 
   const count = (country) => byCountry.get(country).groups.flatMap((group) => group.entries).length;
-  assert.equal(byCountry.get("Japan").squad_status, "announced-21");
-  assert.equal(count("Japan"), 19);
-  assert.equal(count("Qatar"), 21);
-  assert.equal(count("Spain"), 21);
-  for (const country of ["Australia", "Uzbekistan", "Saudi Arabia", "Tajikistan", "Vietnam"]) {
-    assert.equal(byCountry.get(country).squad_status, "afc-base");
-    assert.equal(count(country), 23, country);
+  for (const country of [
+    "China PR", "Japan", "Korea Republic", "Qatar", "Australia", "Uzbekistan",
+    "Saudi Arabia", "Tajikistan", "Vietnam", "Morocco", "Fiji"
+  ]) {
+    assert.equal(byCountry.get(country).squad_status, "announced-21", country);
+    assert.equal(count(country), 21, country);
   }
+  assert.deepEqual(
+    byCountry.get("Korea Republic").groups.map(({ label, entries }) => [label.en, entries.length]),
+    [["Goalkeepers", 3], ["Defenders", 7], ["Midfielders", 9], ["Forwards", 2]]
+  );
   const japanLinked = byCountry.get("Japan").groups.flatMap((group) => group.entries).filter((entry) => entry.player_id);
   assert.ok(japanLinked.every((entry) => entry.player_id.startsWith("jp-")));
   assert.ok(japanLinked.some((entry) => entry.player_id === "jp-maki-kitahara-2009"));
