@@ -362,7 +362,8 @@ export async function syncSqlite({ databasePath = path.join(paths.storage, "yout
       qualifiers_json TEXT NOT NULL,
       source_links_json TEXT NOT NULL,
       china_matches_json TEXT NOT NULL,
-      china_key_players_json TEXT NOT NULL
+      china_key_players_json TEXT NOT NULL,
+      cfi_scouting_map_json TEXT
     );
 
     CREATE TABLE tournament_scouting_watch (
@@ -592,8 +593,8 @@ export async function syncSqlite({ databasePath = path.join(paths.storage, "yout
       host, start_date, end_date, date_precision,
       status, champion, runner_up, china_status, china_summary, china_detail_scope, china_squad_json,
       participants_json, final_draw_json, qualifiers_json,
-      source_links_json, china_matches_json, china_key_players_json
-    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+      source_links_json, china_matches_json, china_key_players_json, cfi_scouting_map_json
+    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
   `);
   const insertTournamentScoutingWatch = db.prepare(`
     INSERT INTO tournament_scouting_watch
@@ -980,7 +981,8 @@ export async function syncSqlite({ databasePath = path.join(paths.storage, "yout
       toJson(tournament.qualifiers ?? []),
       toJson(tournament.source_links),
       toJson(tournament.china_matches),
-      toJson(tournament.china_key_players)
+      toJson(tournament.china_key_players),
+      tournament.cfi_scouting_map ? toJson(tournament.cfi_scouting_map) : null
     );
     for (const entry of tournament.scouting_watch?.players ?? []) {
       insertTournamentScoutingWatch.run(

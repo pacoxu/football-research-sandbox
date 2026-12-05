@@ -13952,6 +13952,36 @@
         { "name": "N. Tiehi", "country": "France", "role": "ST", "score": 76 }
       ]
     },
+    "cfi_scouting_map": {
+      "source_url": "https://x.com/CapitanAndresGR/status/2129202172017402321",
+      "source_checked_at": "2026-12-05",
+      "scope_note": {
+        "zh": "Capitán Andrés GR 评估了中国队从小组赛到 32 强赛四场比赛中出场的 19 人。下表保留截图中的位置代号，同位置按 CFI Index 2.0 从高到低排列。评分、年龄和分钟均为作者图表口径，不是 FIFA 官方统计或本站评级。原帖提到的 Capitan FI 2027 尚属预告。",
+        "en": "Capitán Andrés GR assessed the 19 players who featured in China's four matches from the group stage through the Round of 32. The table keeps the map's position codes and orders players within each position by CFI Index 2.0. Scores, ages and minutes are from the author's map, not FIFA statistics or site ratings. The post previews Capitan FI 2027."
+      },
+      "author_top_three": ["cn-zhao-songyuan-2009", "cn-wan-xiang-2009", "cn-kuang-zhaolei-2009"],
+      "players": [
+        { "role": "POR", "name": "Y. Jiang", "age": 16, "score": 22.55 },
+        { "role": "LI", "name": "X. Zhang", "age": 17, "score": 58.5 },
+        { "role": "CI", "name": "Z. Nan", "age": 17, "score": 51.5 },
+        { "role": "CI", "name": "Z. Liu", "age": 17, "score": 33.61 },
+        { "role": "CD", "name": "L. Junpeng", "age": 17, "score": 45.53 },
+        { "role": "LD", "name": "Z. Junhao", "age": 17, "score": 48.98 },
+        { "role": "LD", "name": "Jin Yu-Cheng", "age": 17, "score": 45.02 },
+        { "role": "MCDI", "name": "Y. Zhou", "age": 17, "score": 47.99 },
+        { "role": "MCDI", "name": "J. Jin", "age": 16, "score": 45.69 },
+        { "role": "MCDD", "name": "P. Chaowei", "age": 16, "score": 57.08 },
+        { "role": "MCDD", "name": "Z. Xu", "age": 17, "score": 34.8 },
+        { "role": "VOI", "name": "Z. Kuang", "age": 17, "score": 65.68, "player_id": "cn-kuang-zhaolei-2009" },
+        { "role": "VOI", "name": "W. Shuai", "age": 17, "score": 55 },
+        { "role": "MCO", "name": "X. Wan", "age": 17, "score": 63.78, "player_id": "cn-wan-xiang-2009" },
+        { "role": "VOD", "name": "S. He", "age": 17, "score": 35.39 },
+        { "role": "EI", "name": "S. Liang", "age": 17, "score": 53.48 },
+        { "role": "ED", "name": "J. Li", "age": 17, "score": 15.78 },
+        { "role": "DC", "name": "Z. Songyuan", "age": 17, "score": 65.27, "minutes": 337, "player_id": "cn-zhao-songyuan-2009" },
+        { "role": "DC", "name": "G. Jin", "age": 17, "score": 22.19, "minutes": 55 }
+      ]
+    },
     "competition_lineage": [
       {
         "years": "1985-1991",

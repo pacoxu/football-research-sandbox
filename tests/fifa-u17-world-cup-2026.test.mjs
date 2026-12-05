@@ -30,6 +30,28 @@ test("keeps the report's player leads separate from official rosters and links e
   assert.equal(entries.get("A. Erkinov").player_id, "uz-amirkhon-erkinov-2009");
 });
 
+test("keeps the CFI author's picks distinct from positional scores and preserves unreported minutes", async () => {
+  const { cfi_scouting_map: report } = await loadTournament();
+  const { players } = await loadDataset();
+  assert.equal(report.source_url, "https://x.com/CapitanAndresGR/status/2129202172017402321");
+  assert.equal(new Set(report.players.map(({ name }) => name)).size, 19);
+  const picks = report.author_top_three.map((id) => {
+    assert.ok(players.some((player) => player.id === id && player.country === "China PR"));
+    return report.players.find((entry) => entry.player_id === id);
+  });
+  assert.deepEqual(picks.map(({ name, role, score }) => [name, role, score]), [
+    ["Z. Songyuan", "DC", 65.27], ["X. Wan", "MCO", 63.78], ["Z. Kuang", "VOI", 65.68]
+  ]);
+  const groups = Object.groupBy(report.players, ({ role }) => role);
+  assert.equal(Object.keys(groups).length, 13);
+  for (const group of Object.values(groups)) {
+    assert.deepEqual(group, group.toSorted((a, b) => b.score - a.score));
+  }
+  assert.deepEqual(report.players.filter((entry) => "minutes" in entry).map(({ name, minutes }) => [name, minutes]), [
+    ["Z. Songyuan", 337], ["G. Jin", 55]
+  ]);
+});
+
 test("records China's completed Group H campaign and Round-of-32 qualification", async () => {
   const tournament = await loadTournament();
 

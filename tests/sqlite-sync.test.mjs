@@ -49,6 +49,11 @@ test("SQLite sync preserves optional China fields as null", async () => {
       source_url: "https://x.com/Ahadhaider8/status/2126982686925635779"
     });
     assert.equal(watch.find((row) => row.name === "F. Araya").score, null);
+    const cfi = JSON.parse(db.prepare(`
+      SELECT cfi_scouting_map_json FROM tournament_archive WHERE id = 'fifa-u17-world-cup-2026'
+    `).get().cfi_scouting_map_json);
+    assert.equal(cfi.players.length, 19);
+    assert.equal(cfi.players.find(({ player_id }) => player_id === cfi.author_top_three[0]).score, 65.27);
     const knockout = db.prepare(`
       SELECT match_date, home, away, status, score, penalty_score, winner
       FROM tournament_knockout_matches

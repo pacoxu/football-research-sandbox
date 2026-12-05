@@ -275,6 +275,7 @@ loader 在内存数据中保留 `name_verification` 供质量统计使用，并�
 | `qualifiers[]` | 可选资格赛层，包含阶段、日期、赛制说明、赛区主办地与资格赛分组，不得混入决赛圈 `participants`。 |
 | `source_checked_at` | 本届信息的最近核查日期。2027 未来赛事的当前截点为 `2026-07-12`。 |
 | `source_version` | 字段级来源版本，说明哪些来源支撑主办、日期、赛果、参赛队和抽签。 |
+| `cfi_scouting_map` | 2026 世少赛中国队四场比赛的非官方球探图。`author_top_three` 按作者在原帖中点名的顺序保存球员 ID，不按分数重排。`players` 保留图中原名、位置代号、年龄和 CFI Index 2.0；仅截图显示分钟时记录 `minutes`，缺省不代表零。与小组赛 `scouting_watch` 的角色评分不可混用。 |
 
 `china_status` 允许 `qualification-cancelled`，用于资格路径或赛事因取消而中止的届次。旧届官方资料不足时，可用 RSSSF、赛事技术报告或 Wikipedia 作二级交叉来源，但需保留来源类型和核查日期。
 
