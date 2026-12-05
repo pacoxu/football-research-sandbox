@@ -1696,11 +1696,24 @@
   },
   "cn-zhu-yuxuan-2009": {
     "zh": "朱玉轩",
+    "native": "朱玉轩",
     "native_verification": {
-      "status": "unresolved",
-      "language_tag": null,
-      "checked_at": "2026-07-19",
-      "sources": [],
+      "status": "verified",
+      "language_tag": "zh-Hans",
+      "checked_at": "2026-12-05",
+      "sources": [
+        {
+          "type": "national-fa-profile",
+          "label": "CFA U17 training-camp notice",
+          "url": "https://www.thecfa.cn/wqmdu17/20260627/37817.html",
+          "checked_at": "2026-12-05",
+          "confidence": "high",
+          "fields": [
+            "names.native"
+          ],
+          "claim": "The Chinese FA's 2026-06-27 U17 training-camp notice lists Zhu Yuxuan as 朱玉轩."
+        }
+      ],
       "attempts": [
         {
           "label": "Chinese Football Association national-team and registration archives",
@@ -1708,7 +1721,7 @@
           "checked_at": "2026-07-19"
         }
       ],
-      "notes": "No independent official source captured an unambiguous local spelling for this player. The registered Latin name remains in use; no transliteration is inferred."
+      "notes": "The CFA's 2026-06-27 U17 training-camp notice lists the Getafe player as 朱玉轩."
     }
   },
   "jp-anrie-chase-2004": {
