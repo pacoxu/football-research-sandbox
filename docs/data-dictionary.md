@@ -21,7 +21,7 @@
 | `data/raw/youth-training-disputes.json` | 国内青少年培训协议、自由身、违约金与培训补偿公开案例。 | 是 |
 | `data/raw/player-name-overrides.json` | 球员姓名覆盖和展示修正。 | 是 |
 | `data/raw/tournament-name-overrides.json` | 赛事中文展示名，按赛事 `id` 映射 `zh` / `short_zh`；英文 canonical 名仍写在 `tournaments.json` 与 `tournament-archive.json`。 | 是 |
-| `data/raw/player-market-values.json` | 全量球员 Transfermarkt 覆盖状态、完整历史和独立替代来源序列。 | 是，通常由脚本辅助刷新 |
+| `data/raw/player-market-values.json` | 全量球员 Transfermarkt 覆盖状态、完整历史、独立替代来源序列及带来源说明的手工修正。 | 是，通常由脚本辅助刷新 |
 | `data/raw/youth-development-systems.json` | 中国、日韩与北欧青训体系、项目、竞赛关系和年度快照。 | 是 |
 | `data/raw/spain-football-system.json` | 西班牙成年职业联赛金字塔、U19/U16 青年联赛金字塔，以及本站中国球员在这些层级的落点。 | 是 |
 | `data/raw/women-football.json` | 女足专题：U17 女足世界杯届次、2026 中国队已赛场次、女子五大联赛和旅欧样本。 | 是 |

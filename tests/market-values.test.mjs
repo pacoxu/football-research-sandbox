@@ -175,3 +175,14 @@ test("current and peak market value rankings display player positions", async ()
   const rankingSource = appSource.slice(rankingStart, rankingEnd);
   assert.match(rankingSource, /formatPosition\(player\.primary_position\)/);
 });
+
+test("player market history discloses manually supplied value updates", async () => {
+  const appSource = await fs.readFile(new URL("../assets/app.js", import.meta.url), "utf8");
+  const historyStart = appSource.indexOf("function renderPlayerMarketValueHistory");
+  const historyEnd = appSource.indexOf("function formatMarketValueAmount", historyStart);
+  assert(historyStart >= 0 && historyEnd > historyStart);
+
+  const historySource = appSource.slice(historyStart, historyEnd);
+  assert.match(historySource, /manual_value_update/);
+  assert.match(historySource, /playerDetail\.marketHistory\.manualUpdate/);
+});

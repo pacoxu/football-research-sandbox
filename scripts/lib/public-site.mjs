@@ -30,11 +30,13 @@ const PUBLIC_MARKET_VALUE_FIELDS = [
   "peak",
   "history",
   "source",
+  "manual_value_update",
   "alternatives"
 ];
 
 const PUBLIC_MARKET_VALUE_POINT_FIELDS = ["eur", "currency", "display", "date", "age"];
 const PUBLIC_MARKET_VALUE_SOURCE_FIELDS = ["provider", "profile_url", "market_value_url"];
+const PUBLIC_MARKET_VALUE_MANUAL_UPDATE_FIELDS = ["checked_at", "source_note"];
 
 function pickDefined(source, fields) {
   const allowed = new Set(fields);
@@ -71,6 +73,12 @@ function sanitizeMarketValue(record) {
     publicRecord.history = publicRecord.history.map(sanitizeMarketValuePoint);
   }
   if (publicRecord.source) publicRecord.source = sanitizeMarketValueSource(publicRecord.source);
+  if (publicRecord.manual_value_update) {
+    publicRecord.manual_value_update = pickDefined(
+      publicRecord.manual_value_update,
+      PUBLIC_MARKET_VALUE_MANUAL_UPDATE_FIELDS
+    );
+  }
   if (Array.isArray(publicRecord.alternatives)) {
     publicRecord.alternatives = publicRecord.alternatives.map(sanitizeMarketValueAlternative);
   }
@@ -89,5 +97,6 @@ export const publicPlayerContract = Object.freeze({
   topLevelFields: Object.freeze([...PUBLIC_PLAYER_FIELDS]),
   marketValueFields: Object.freeze([...PUBLIC_MARKET_VALUE_FIELDS]),
   marketValuePointFields: Object.freeze([...PUBLIC_MARKET_VALUE_POINT_FIELDS]),
-  marketValueSourceFields: Object.freeze([...PUBLIC_MARKET_VALUE_SOURCE_FIELDS])
+  marketValueSourceFields: Object.freeze([...PUBLIC_MARKET_VALUE_SOURCE_FIELDS]),
+  marketValueManualUpdateFields: Object.freeze([...PUBLIC_MARKET_VALUE_MANUAL_UPDATE_FIELDS])
 });

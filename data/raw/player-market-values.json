@@ -4,9 +4,9 @@
     "checked_at": "2026-09-02",
     "api_template": "https://tmapi-alpha.transfermarkt.technology/player/{id}/market-value-history?_x_preferred_context=com",
     "coverage": {
-      "total": 573,
+      "total": 574,
       "statuses": {
-        "available": 118,
+        "available": 119,
         "fetch-error": 22,
         "ambiguous-profile": 3,
         "no-market-value": 43,
@@ -22,8 +22,8 @@
           "no-market-value": 1
         },
         "China PR": {
-          "total": 110,
-          "available": 46,
+          "total": 111,
+          "available": 47,
           "profile-not-found": 39,
           "no-market-value": 22,
           "ambiguous-profile": 1,
@@ -3868,7 +3868,7 @@
       "last_success_at": "2026-07-12"
     },
     "cn-hu-hetao-2003": {
-      "checked_at": "2026-07-12",
+      "checked_at": "2026-12-09",
       "status": "available",
       "history": [
         {
@@ -3951,25 +3951,28 @@
           "club_id": "65791",
           "season_id": 2025,
           "age": 22
+        },
+        {
+          "eur": 1000000,
+          "currency": "EUR",
+          "display": "€1.00m",
+          "date": "2026-12-09"
         }
       ],
-      "history_points": 9,
+      "history_points": 10,
       "current": {
-        "eur": 900000,
+        "eur": 1000000,
         "currency": "EUR",
-        "display": "€900k",
-        "date": "2026-06-08"
+        "display": "€1.00m",
+        "date": "2026-12-09"
       },
       "peak": {
-        "eur": 900000,
+        "eur": 1000000,
         "currency": "EUR",
-        "display": "€900k",
-        "date": "2026-06-08",
-        "club_id": "65791",
-        "season_id": 2025,
-        "age": 22
+        "display": "€1.00m",
+        "date": "2026-12-09"
       },
-      "last_change_date": "2026-06-08",
+      "last_change_date": "2026-12-09",
       "source": {
         "provider": "Transfermarkt",
         "profile_url": "https://www.transfermarkt.com/hetao-hu/profil/spieler/1014230",
@@ -3991,7 +3994,11 @@
         ]
       },
       "alternatives": [],
-      "last_success_at": "2026-07-12"
+      "last_success_at": "2026-07-12",
+      "manual_value_update": {
+        "checked_at": "2026-12-09",
+        "source_note": "用户提供的中国足球圈截图；数值未独立复核"
+      }
     },
     "cn-huo-shenping-2003": {
       "checked_at": "2026-07-12",
@@ -4360,7 +4367,7 @@
       "last_success_at": "2026-07-12"
     },
     "cn-li-hao-2004": {
-      "checked_at": "2026-07-12",
+      "checked_at": "2026-12-09",
       "status": "available",
       "history": [
         {
@@ -4461,25 +4468,28 @@
           "club_id": "70662",
           "season_id": 2025,
           "age": 22
+        },
+        {
+          "eur": 1200000,
+          "currency": "EUR",
+          "display": "€1.20m",
+          "date": "2026-12-09"
         }
       ],
-      "history_points": 11,
+      "history_points": 12,
       "current": {
-        "eur": 750000,
+        "eur": 1200000,
         "currency": "EUR",
-        "display": "€750k",
-        "date": "2026-06-08"
+        "display": "€1.20m",
+        "date": "2026-12-09"
       },
       "peak": {
-        "eur": 750000,
+        "eur": 1200000,
         "currency": "EUR",
-        "display": "€750k",
-        "date": "2026-06-08",
-        "club_id": "70662",
-        "season_id": 2025,
-        "age": 22
+        "display": "€1.20m",
+        "date": "2026-12-09"
       },
-      "last_change_date": "2026-06-08",
+      "last_change_date": "2026-12-09",
       "source": {
         "provider": "Transfermarkt",
         "profile_url": "https://www.transfermarkt.com/hao-li/profil/spieler/788152",
@@ -4501,7 +4511,11 @@
         ]
       },
       "alternatives": [],
-      "last_success_at": "2026-07-12"
+      "last_success_at": "2026-07-12",
+      "manual_value_update": {
+        "checked_at": "2026-12-09",
+        "source_note": "用户提供的中国足球圈截图；数值未独立复核"
+      }
     },
     "cn-li-junpeng-2009": {
       "checked_at": "2026-07-12",
@@ -6460,7 +6474,7 @@
       "last_success_at": "2026-07-12"
     },
     "cn-wang-yudong-2006": {
-      "checked_at": "2026-07-12",
+      "checked_at": "2026-12-09",
       "status": "available",
       "history": [
         {
@@ -6516,25 +6530,28 @@
           "club_id": "17276",
           "season_id": 2025,
           "age": 19
+        },
+        {
+          "eur": 2400000,
+          "currency": "EUR",
+          "display": "€2.40m",
+          "date": "2026-12-09"
         }
       ],
-      "history_points": 6,
+      "history_points": 7,
       "current": {
-        "eur": 1800000,
+        "eur": 2400000,
         "currency": "EUR",
-        "display": "€1.80m",
-        "date": "2026-06-08"
+        "display": "€2.40m",
+        "date": "2026-12-09"
       },
       "peak": {
-        "eur": 1800000,
+        "eur": 2400000,
         "currency": "EUR",
-        "display": "€1.80m",
-        "date": "2026-06-08",
-        "club_id": "17276",
-        "season_id": 2025,
-        "age": 19
+        "display": "€2.40m",
+        "date": "2026-12-09"
       },
-      "last_change_date": "2026-06-08",
+      "last_change_date": "2026-12-09",
       "source": {
         "provider": "Transfermarkt",
         "profile_url": "https://www.transfermarkt.com/yudong-wang/profil/spieler/1125720",
@@ -6556,7 +6573,11 @@
         ]
       },
       "alternatives": [],
-      "last_success_at": "2026-07-12"
+      "last_success_at": "2026-07-12",
+      "manual_value_update": {
+        "checked_at": "2026-12-09",
+        "source_note": "用户提供的中国足球圈截图；数值未独立复核"
+      }
     },
     "cn-wei-xiangxin-2008": {
       "checked_at": "2026-08-02",
@@ -7184,7 +7205,7 @@
       "last_success_at": "2026-07-12"
     },
     "cn-yang-alex-2005": {
-      "checked_at": "2026-07-12",
+      "checked_at": "2026-12-09",
       "status": "available",
       "history": [
         {
@@ -7213,25 +7234,28 @@
           "club_id": "27190",
           "season_id": 2025,
           "age": 20
+        },
+        {
+          "eur": 1500000,
+          "currency": "EUR",
+          "display": "€1.50m",
+          "date": "2026-12-09"
         }
       ],
-      "history_points": 3,
+      "history_points": 4,
       "current": {
-        "eur": 500000,
+        "eur": 1500000,
         "currency": "EUR",
-        "display": "€500k",
-        "date": "2026-06-08"
+        "display": "€1.50m",
+        "date": "2026-12-09"
       },
       "peak": {
-        "eur": 500000,
+        "eur": 1500000,
         "currency": "EUR",
-        "display": "€500k",
-        "date": "2026-06-08",
-        "club_id": "27190",
-        "season_id": 2025,
-        "age": 20
+        "display": "€1.50m",
+        "date": "2026-12-09"
       },
-      "last_change_date": "2026-06-08",
+      "last_change_date": "2026-12-09",
       "source": {
         "provider": "Transfermarkt",
         "profile_url": "https://www.transfermarkt.com/alex-yang/profil/spieler/1012988",
@@ -7252,7 +7276,11 @@
         ]
       },
       "alternatives": [],
-      "last_success_at": "2026-07-12"
+      "last_success_at": "2026-07-12",
+      "manual_value_update": {
+        "checked_at": "2026-12-09",
+        "source_note": "用户提供的中国足球圈截图；数值未独立复核"
+      }
     },
     "cn-yang-haoyu-2006": {
       "checked_at": "2026-07-12",
@@ -22533,7 +22561,7 @@
       "last_success_at": "2026-09-02"
     },
     "cn-zhang-yuning-1997": {
-      "checked_at": "2026-09-02",
+      "checked_at": "2026-12-09",
       "status": "available",
       "history": [
         {
@@ -22778,14 +22806,20 @@
           "club_id": "3176",
           "season_id": 2025,
           "age": 29
+        },
+        {
+          "eur": 850000,
+          "currency": "EUR",
+          "display": "€850k",
+          "date": "2026-12-09"
         }
       ],
-      "history_points": 27,
+      "history_points": 28,
       "current": {
-        "eur": 700000,
+        "eur": 850000,
         "currency": "EUR",
-        "display": "€700k",
-        "date": "2026-06-08"
+        "display": "€850k",
+        "date": "2026-12-09"
       },
       "peak": {
         "eur": 2000000,
@@ -22796,7 +22830,7 @@
         "season_id": 2017,
         "age": 20
       },
-      "last_change_date": "2026-06-08",
+      "last_change_date": "2026-12-09",
       "source": {
         "provider": "Transfermarkt",
         "profile_url": "https://www.transfermarkt.com/yuning-zhang/profil/spieler/264429",
@@ -22818,7 +22852,11 @@
         ]
       },
       "alternatives": [],
-      "last_success_at": "2026-09-02"
+      "last_success_at": "2026-09-02",
+      "manual_value_update": {
+        "checked_at": "2026-12-09",
+        "source_note": "用户提供的中国足球圈截图；数值未独立复核"
+      }
     },
     "jp-kosei-oshita-2009": {
       "checked_at": "2026-11-13",
@@ -23831,6 +23869,52 @@
       "peak": null,
       "last_change_date": null,
       "alternatives": []
+    },
+    "cn-wei-shihao-1995": {
+      "checked_at": "2026-12-09",
+      "status": "available",
+      "history": [
+        {
+          "eur": 600000,
+          "currency": "EUR",
+          "display": "€600k",
+          "date": "2026-12-09"
+        }
+      ],
+      "history_points": 1,
+      "current": {
+        "eur": 600000,
+        "currency": "EUR",
+        "display": "€600k",
+        "date": "2026-12-09"
+      },
+      "peak": null,
+      "last_change_date": "2026-12-09",
+      "source": {
+        "provider": "Transfermarkt",
+        "profile_url": "https://www.transfermarkt.com/shihao-wei/profil/spieler/267556",
+        "market_value_url": "https://www.transfermarkt.com/shihao-wei/marktwertverlauf/spieler/267556",
+        "api_url": "https://tmapi-alpha.transfermarkt.technology/player/267556/market-value-history?_x_preferred_context=com"
+      },
+      "lookup": {
+        "checked_at": "2026-12-09",
+        "status": "confirmed",
+        "method": "existing-link",
+        "matched_fields": [
+          "birth_date",
+          "nationality",
+          "name",
+          "position"
+        ],
+        "candidate_urls": [
+          "https://www.transfermarkt.com/shihao-wei/profil/spieler/267556"
+        ]
+      },
+      "alternatives": [],
+      "manual_value_update": {
+        "checked_at": "2026-12-09",
+        "source_note": "用户提供的中国足球圈截图；数值未独立核实"
+      }
     }
   }
 }
