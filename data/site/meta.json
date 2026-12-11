@@ -1,7 +1,7 @@
 {
   "$schema": "../schema/site-meta.schema.json",
   "schema_version": 1,
-  "generated_at": "2026-12-05",
+  "generated_at": "2026-12-09",
   "build": {
     "status": "unstamped",
     "commit": null,
@@ -13,17 +13,17 @@
   },
   "coverage_summary": {
     "dataset_count": 10,
-    "record_count": 986,
+    "record_count": 987,
     "stale_records": 172,
     "needs_review_records": 348
   },
   "freshness": {
-    "as_of": "2026-12-05",
-    "audited_records": 1291,
-    "overdue": 701,
+    "as_of": "2026-12-09",
+    "audited_records": 1293,
+    "overdue": 696,
     "by_window": {
       "30": 130,
-      "90": 544,
+      "90": 539,
       "180": 27
     }
   },
@@ -34,11 +34,11 @@
         "zh": "球员",
         "en": "Players"
       },
-      "record_count": 573,
+      "record_count": 574,
       "quality": {
         "complete": 68,
         "mixed": 1,
-        "partial": 55,
+        "partial": 56,
         "needs-review": 312,
         "stale": 137,
         "excluded": 0
@@ -47,24 +47,24 @@
         "1": 546,
         "2": 3,
         "3": 1,
-        "4": 0,
+        "4": 1,
         "5": 2,
         "6": 0,
         "unclassified": 21
       },
       "checked_at": {
         "oldest": "2026-05-22",
-        "newest": "2026-11-13"
+        "newest": "2026-12-09"
       },
       "overdue_records": 137,
       "missing_fields": [
         {
           "field": "names.native_verified",
-          "count": 209
+          "count": 210
         },
         {
           "field": "source_layers",
-          "count": 53
+          "count": 54
         }
       ]
     },

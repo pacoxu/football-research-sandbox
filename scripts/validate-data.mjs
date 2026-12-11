@@ -3815,7 +3815,7 @@ export async function validateData(
     playerIds.add(player.id);
   }
 
-  assert(nativeNameAuditCount === 293, `Expected 293 audited CJK/Uzbek players, found ${nativeNameAuditCount}`);
+  assert(nativeNameAuditCount === 294, `Expected 294 audited CJK/Uzbek players, found ${nativeNameAuditCount}`);
 
   const chinaOverseasStatusCounts = countOverseasStatuses(dataset.players);
   const chinaForeignRegistrationCount = dataset.players.filter(

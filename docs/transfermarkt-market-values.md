@@ -48,6 +48,7 @@ npm run build-data
 每个球员快照包含：
 
 - `checked_at`：刷新日期，来自脚本运行日期。
+- `manual_value_update`（可选）：记录用户提供的身价修正及来源说明；这不代表 API 已重新抓取或独立核实。
 - `status`：
   - `available`：有 current 或 peak 身价。
   - `no-market-value`：API 可用但没有身价点。

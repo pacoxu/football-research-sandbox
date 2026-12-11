@@ -50,6 +50,26 @@ test("public player projection removes audit-only fields", async () => {
   }
 });
 
+test("public market-value data keeps the manual-update source note but excludes other audit data", () => {
+  const player = toPublicPlayer({
+    id: "cn-sample-player",
+    market_value: {
+      manual_value_update: {
+        checked_at: "2026-12-09",
+        source_note: "User-provided screenshot",
+        private_note: "Do not publish"
+      },
+      lookup: { status: "confirmed" }
+    }
+  });
+
+  assert.deepEqual(player.market_value.manual_value_update, {
+    checked_at: "2026-12-09",
+    source_note: "User-provided screenshot"
+  });
+  assert.equal(Object.hasOwn(player.market_value, "lookup"), false);
+});
+
 test("Pages artifact publishes site JSON but not raw data or schemas", async () => {
   const temporaryDirectory = await fs.mkdtemp(path.join(os.tmpdir(), "football-pages-test-"));
   const outputDirectory = path.join(temporaryDirectory, "artifact");

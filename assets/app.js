@@ -973,6 +973,7 @@ const UI_COPY = {
     "playerDetail.marketHistory.title": "身价历史",
     "playerDetail.marketHistory.source": "来源：{provider}",
     "playerDetail.marketHistory.updated": "最后检查：{date}",
+    "playerDetail.marketHistory.manualUpdate": "该身价根据用户提供的截图手工更新，尚未独立核实。",
     "playerDetail.marketHistory.empty": "已完成公开来源检索，但暂未找到可展示的身价历史。",
     "playerDetail.marketHistory.date": "日期",
     "playerDetail.marketHistory.value": "估值",
@@ -2171,6 +2172,7 @@ const UI_COPY = {
     "playerDetail.marketHistory.title": "Market value history",
     "playerDetail.marketHistory.source": "Source: {provider}",
     "playerDetail.marketHistory.updated": "Last checked: {date}",
+    "playerDetail.marketHistory.manualUpdate": "Market value manually updated from a user-provided screenshot; not independently verified.",
     "playerDetail.marketHistory.empty": "Public sources were checked, but no market-value history is available yet.",
     "playerDetail.marketHistory.date": "Date",
     "playerDetail.marketHistory.value": "Value",
@@ -8180,6 +8182,7 @@ function renderPlayerMarketValueHistory(player) {
   if (!series) {
     return `<div class="empty-inline">${escapeHtml(t("playerDetail.marketHistory.empty"))}</div>`;
   }
+  const manualValueUpdate = getPlayerMarketValueRecord(player)?.manual_value_update;
 
   const width = 720;
   const height = 260;
@@ -8196,6 +8199,7 @@ function renderPlayerMarketValueHistory(player) {
       ${providerMarkup}
       <span>${escapeHtml(t("playerDetail.marketHistory.updated", { date: formatDate(series.checkedAt) }))}</span>
     </div>
+    ${manualValueUpdate ? `<p class="small-note">${escapeHtml(t("playerDetail.marketHistory.manualUpdate"))}</p>` : ""}
     <div class="market-history-chart-wrap">
       <svg class="market-history-chart" viewBox="0 0 ${width} ${height}" role="img" aria-label="${escapeHtml(t("playerDetail.marketHistory.title"))}">
         <line class="market-history-axis" x1="${padding}" y1="${height - padding}" x2="${width - padding}" y2="${height - padding}"></line>

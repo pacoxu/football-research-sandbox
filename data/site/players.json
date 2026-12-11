@@ -7100,6 +7100,91 @@
     }
   },
   {
+    "id": "cn-wei-shihao-1995",
+    "name": "Shihao Wei",
+    "local_name": "韦世豪",
+    "country": "China PR",
+    "birth_date": "1995-04-08",
+    "age_band": "senior",
+    "primary_position": "Left Winger",
+    "height_cm": 178,
+    "birth_place": "Bengbu, Anhui, China",
+    "registration_club": {
+      "name": "Chengdu Rongcheng FC",
+      "country": "China",
+      "organization_type": "professional-club-unspecified",
+      "status": "tournament-snapshot",
+      "as_of": "2026-03-04"
+    },
+    "training_pathway": [
+      {
+        "stage_label": "2026 赛季一线队名单",
+        "organization": "Chengdu Rongcheng FC",
+        "country": "China",
+        "organization_type": "professional-club-unspecified",
+        "note": "雷速体育转述俱乐部公布的 2026 赛季一线队名单，列韦世豪为 7 号前锋；仅记录赛季名单快照，不推断当前注册合同。"
+      }
+    ],
+    "focus_tags": [
+      "china-senior"
+    ],
+    "tournament_participation": [],
+    "external_links": [
+      {
+        "type": "news",
+        "label": "雷速体育：成都蓉城 2026 赛季一线队名单",
+        "url": "https://www.leisu.com/news/view-558410"
+      },
+      {
+        "type": "transfermarkt",
+        "label": "Transfermarkt player profile",
+        "url": "https://www.transfermarkt.com/shihao-wei/profil/spieler/267556"
+      }
+    ],
+    "verification": {
+      "status": "mixed-source",
+      "last_checked": "2026-12-09",
+      "notes": "生日、位置、身高和个人页身份参考 Transfermarkt；2026 赛季成都蓉城名单由雷速体育转述俱乐部公布名单，仅作为赛季快照。用户截图给出 €600k，未标注来源日期且尚未独立核实；Transfermarkt 页面检索结果显示的最近身价为 €750k（2026-06-08）。"
+    },
+    "names": {
+      "zh": "韦世豪",
+      "en": "Shihao Wei",
+      "native": "Shihao Wei",
+      "ja": "",
+      "ko": ""
+    },
+    "source_layers": [],
+    "market_value": {
+      "checked_at": "2026-12-09",
+      "status": "available",
+      "history": [
+        {
+          "eur": 600000,
+          "currency": "EUR",
+          "display": "€600k",
+          "date": "2026-12-09"
+        }
+      ],
+      "current": {
+        "eur": 600000,
+        "currency": "EUR",
+        "display": "€600k",
+        "date": "2026-12-09"
+      },
+      "peak": null,
+      "source": {
+        "provider": "Transfermarkt",
+        "profile_url": "https://www.transfermarkt.com/shihao-wei/profil/spieler/267556",
+        "market_value_url": "https://www.transfermarkt.com/shihao-wei/marktwertverlauf/spieler/267556"
+      },
+      "alternatives": [],
+      "manual_value_update": {
+        "checked_at": "2026-12-09",
+        "source_note": "用户提供的中国足球圈截图；数值未独立核实"
+      }
+    }
+  },
+  {
     "id": "cn-zhang-yuning-1997",
     "name": "Zhang Yuning",
     "local_name": "张玉宁",
@@ -7190,7 +7275,7 @@
       }
     ],
     "market_value": {
-      "checked_at": "2026-09-02",
+      "checked_at": "2026-12-09",
       "status": "available",
       "history": [
         {
@@ -7381,13 +7466,19 @@
           "display": "€700k",
           "date": "2026-06-08",
           "age": 29
+        },
+        {
+          "eur": 850000,
+          "currency": "EUR",
+          "display": "€850k",
+          "date": "2026-12-09"
         }
       ],
       "current": {
-        "eur": 700000,
+        "eur": 850000,
         "currency": "EUR",
-        "display": "€700k",
-        "date": "2026-06-08"
+        "display": "€850k",
+        "date": "2026-12-09"
       },
       "peak": {
         "eur": 2000000,
@@ -7401,7 +7492,11 @@
         "profile_url": "https://www.transfermarkt.com/yuning-zhang/profil/spieler/264429",
         "market_value_url": "https://www.transfermarkt.com/yuning-zhang/marktwertverlauf/spieler/264429"
       },
-      "alternatives": []
+      "alternatives": [],
+      "manual_value_update": {
+        "checked_at": "2026-12-09",
+        "source_note": "用户提供的中国足球圈截图；数值未独立复核"
+      }
     }
   },
   {
@@ -8299,7 +8394,7 @@
       }
     ],
     "market_value": {
-      "checked_at": "2026-07-12",
+      "checked_at": "2026-12-09",
       "status": "available",
       "history": [
         {
@@ -8364,27 +8459,36 @@
           "display": "€900k",
           "date": "2026-06-08",
           "age": 22
+        },
+        {
+          "eur": 1000000,
+          "currency": "EUR",
+          "display": "€1.00m",
+          "date": "2026-12-09"
         }
       ],
       "current": {
-        "eur": 900000,
+        "eur": 1000000,
         "currency": "EUR",
-        "display": "€900k",
-        "date": "2026-06-08"
+        "display": "€1.00m",
+        "date": "2026-12-09"
       },
       "peak": {
-        "eur": 900000,
+        "eur": 1000000,
         "currency": "EUR",
-        "display": "€900k",
-        "date": "2026-06-08",
-        "age": 22
+        "display": "€1.00m",
+        "date": "2026-12-09"
       },
       "source": {
         "provider": "Transfermarkt",
         "profile_url": "https://www.transfermarkt.com/hetao-hu/profil/spieler/1014230",
         "market_value_url": "https://www.transfermarkt.com/hetao-hu/marktwertverlauf/spieler/1014230"
       },
-      "alternatives": []
+      "alternatives": [],
+      "manual_value_update": {
+        "checked_at": "2026-12-09",
+        "source_note": "用户提供的中国足球圈截图；数值未独立复核"
+      }
     }
   },
   {
@@ -9697,7 +9801,7 @@
       }
     ],
     "market_value": {
-      "checked_at": "2026-07-12",
+      "checked_at": "2026-12-09",
       "status": "available",
       "history": [
         {
@@ -9776,27 +9880,36 @@
           "display": "€750k",
           "date": "2026-06-08",
           "age": 22
+        },
+        {
+          "eur": 1200000,
+          "currency": "EUR",
+          "display": "€1.20m",
+          "date": "2026-12-09"
         }
       ],
       "current": {
-        "eur": 750000,
+        "eur": 1200000,
         "currency": "EUR",
-        "display": "€750k",
-        "date": "2026-06-08"
+        "display": "€1.20m",
+        "date": "2026-12-09"
       },
       "peak": {
-        "eur": 750000,
+        "eur": 1200000,
         "currency": "EUR",
-        "display": "€750k",
-        "date": "2026-06-08",
-        "age": 22
+        "display": "€1.20m",
+        "date": "2026-12-09"
       },
       "source": {
         "provider": "Transfermarkt",
         "profile_url": "https://www.transfermarkt.com/hao-li/profil/spieler/788152",
         "market_value_url": "https://www.transfermarkt.com/hao-li/marktwertverlauf/spieler/788152"
       },
-      "alternatives": []
+      "alternatives": [],
+      "manual_value_update": {
+        "checked_at": "2026-12-09",
+        "source_note": "用户提供的中国足球圈截图；数值未独立复核"
+      }
     }
   },
   {
@@ -12399,7 +12512,7 @@
       }
     ],
     "market_value": {
-      "checked_at": "2026-07-12",
+      "checked_at": "2026-12-09",
       "status": "available",
       "history": [
         {
@@ -12422,27 +12535,36 @@
           "display": "€500k",
           "date": "2026-06-08",
           "age": 20
+        },
+        {
+          "eur": 1500000,
+          "currency": "EUR",
+          "display": "€1.50m",
+          "date": "2026-12-09"
         }
       ],
       "current": {
-        "eur": 500000,
+        "eur": 1500000,
         "currency": "EUR",
-        "display": "€500k",
-        "date": "2026-06-08"
+        "display": "€1.50m",
+        "date": "2026-12-09"
       },
       "peak": {
-        "eur": 500000,
+        "eur": 1500000,
         "currency": "EUR",
-        "display": "€500k",
-        "date": "2026-06-08",
-        "age": 20
+        "display": "€1.50m",
+        "date": "2026-12-09"
       },
       "source": {
         "provider": "Transfermarkt",
         "profile_url": "https://www.transfermarkt.com/alex-yang/profil/spieler/1012988",
         "market_value_url": "https://www.transfermarkt.com/alex-yang/marktwertverlauf/spieler/1012988"
       },
-      "alternatives": []
+      "alternatives": [],
+      "manual_value_update": {
+        "checked_at": "2026-12-09",
+        "source_note": "用户提供的中国足球圈截图；数值未独立复核"
+      }
     }
   },
   {
@@ -15636,7 +15758,7 @@
       }
     ],
     "market_value": {
-      "checked_at": "2026-07-12",
+      "checked_at": "2026-12-09",
       "status": "available",
       "history": [
         {
@@ -15680,27 +15802,36 @@
           "display": "€1.80m",
           "date": "2026-06-08",
           "age": 19
+        },
+        {
+          "eur": 2400000,
+          "currency": "EUR",
+          "display": "€2.40m",
+          "date": "2026-12-09"
         }
       ],
       "current": {
-        "eur": 1800000,
+        "eur": 2400000,
         "currency": "EUR",
-        "display": "€1.80m",
-        "date": "2026-06-08"
+        "display": "€2.40m",
+        "date": "2026-12-09"
       },
       "peak": {
-        "eur": 1800000,
+        "eur": 2400000,
         "currency": "EUR",
-        "display": "€1.80m",
-        "date": "2026-06-08",
-        "age": 19
+        "display": "€2.40m",
+        "date": "2026-12-09"
       },
       "source": {
         "provider": "Transfermarkt",
         "profile_url": "https://www.transfermarkt.com/yudong-wang/profil/spieler/1125720",
         "market_value_url": "https://www.transfermarkt.com/yudong-wang/marktwertverlauf/spieler/1125720"
       },
-      "alternatives": []
+      "alternatives": [],
+      "manual_value_update": {
+        "checked_at": "2026-12-09",
+        "source_note": "用户提供的中国足球圈截图；数值未独立复核"
+      }
     }
   },
   {
