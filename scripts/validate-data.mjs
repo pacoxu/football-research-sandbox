@@ -1853,6 +1853,56 @@ function validateEuropeTopLeaguesJapanKorea(snapshot) {
   }
 }
 
+const OVERSEAS_INTERNAL_TEXT_PATTERN =
+  /这条记录|featured record|checklist|local_name|history_year_range|后续再补|完成本轮核对|本条(?:只|仅)?保留为|历史快照/i;
+const CLUB_NAME_STOP_WORDS = new Set(["fc", "as", "krc", "sc", "osc", "de", "cf", "afc", "kvc", "ac", "tsg"]);
+
+function normalizeClubForComparison(club) {
+  return String(club ?? "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, " ")
+    .split(" ")
+    .filter((token) => token && !CLUB_NAME_STOP_WORDS.has(token))
+    .join(" ");
+}
+
+function validateActiveOverseasRecords(overseasHistory, japanKoreaDataset) {
+  const activeByIdentity = new Map();
+  for (const country of overseasHistory.countries) {
+    for (const record of country.featured_records ?? []) {
+      if (record.active_abroad !== true) {
+        continue;
+      }
+      const identity = `${country.country}::${record.local_name || record.name}`;
+      assert(
+        !activeByIdentity.has(identity),
+        `Player has more than one active overseas record: ${activeByIdentity.get(identity)} and ${record.id}`
+      );
+      activeByIdentity.set(identity, record.id);
+    }
+  }
+
+  const datasetPlayers = new Map(
+    (japanKoreaDataset?.players ?? []).map((player) => [`${player.country}::${player.name?.zh}`, player])
+  );
+  for (const country of overseasHistory.countries) {
+    for (const record of country.featured_records ?? []) {
+      const player = datasetPlayers.get(`${country.country}::${record.local_name}`);
+      if (record.active_abroad !== true || !player) {
+        continue;
+      }
+      if (record.verification.last_checked <= japanKoreaDataset.checked_at) {
+        assert(
+          normalizeClubForComparison(record.club) === normalizeClubForComparison(player.club),
+          `Active overseas record ${record.id} (${record.club}) conflicts with ${player.id} (${player.club}); recheck or update verification.last_checked`
+        );
+      }
+    }
+  }
+}
+
 function validateOverseasRecord(record, countryName, allowedBuckets) {
   const requiredFields = [
     "id",
@@ -1883,6 +1933,32 @@ function validateOverseasRecord(record, countryName, allowedBuckets) {
   if (record.active_abroad !== undefined) {
     assert(typeof record.active_abroad === "boolean", `Invalid active_abroad on ${record.id}`);
   }
+  if (record.editorial_notes !== undefined) {
+    assert(
+      Array.isArray(record.editorial_notes) &&
+        record.editorial_notes.every((note) => typeof note === "string" && note.length > 0),
+      `Invalid editorial_notes on ${record.id}`
+    );
+  }
+  if (record.verification !== undefined) {
+    assert(isIsoDate(record.verification?.last_checked), `Invalid verification.last_checked on ${record.id}`);
+    assert(
+      typeof record.verification.notes === "string" && record.verification.notes.length > 0,
+      `Missing verification.notes on ${record.id}`
+    );
+  }
+  if (record.active_abroad === true) {
+    assert(record.verification, `Active overseas record needs verification on ${record.id}`);
+    assert(!record.club.includes(" / "), `Active overseas record must name one current club on ${record.id}`);
+  }
+  for (const source of record.source_links ?? []) {
+    assert(source?.label && /^https?:\/\//.test(source.url), `Invalid overseas source link on ${record.id}`);
+  }
+  const readerText = [record.appearance_label, record.summary, record.status, ...record.notes].join("\n");
+  assert(
+    !OVERSEAS_INTERNAL_TEXT_PATTERN.test(readerText),
+    `Reader-facing overseas text contains editorial notes on ${record.id}; move them to editorial_notes`
+  );
   if (record.history_year_range !== undefined) {
     assert(
       typeof record.history_year_range === "string" && record.history_year_range.length > 0,
@@ -4104,6 +4180,7 @@ export async function validateData(
       );
     }
   }
+  validateActiveOverseasRecords(dataset.overseasHistory, dataset.europeTopLeaguesJapanKorea);
   validateOverseasMarketValuePeakRanking(
     dataset.overseasHistory.market_value_peak_ranking,
     dataset.overseasHistory

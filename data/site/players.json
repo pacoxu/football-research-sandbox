@@ -49302,8 +49302,10 @@
       "country": "Spain",
       "status": "tournament-snapshot",
       "as_of": "2025-12-30",
-      "organization_type": "professional-club"
+      "organization_type": "professional-club",
+      "note": "The 2025/26 CD Calahorra first-team roster in Spain's Tercera Federación lists the three Qatar players. This is a lower-tier registration for that season, not a LaLiga appearance."
     },
+    "overseas_bucket_override": "big-five-lower-tier",
     "training_pathway": [
       {
         "stage_label": "AFC U23 Asian Cup 2026 registration",
@@ -49358,11 +49360,22 @@
           "tournament_participation"
         ],
         "claim": "AFC final registration confirms Abubaker Osman in the Qatar 23-player final squad and records the tournament-time club snapshot."
+      },
+      {
+        "type": "club-profile",
+        "label": "CD Calahorra 2025/26 squad and league",
+        "url": "https://tribuna.com/en/clubs/calahorra/squad/2025-2026/",
+        "checked_at": "2026-12-13",
+        "confidence": "medium",
+        "fields": [
+          "overseas_bucket_override"
+        ],
+        "claim": "The 2025/26 CD Calahorra first-team roster in Spain's Tercera Federación lists the three Qatar players. This is a lower-tier registration for that season, not a LaLiga appearance."
       }
     ],
     "verification": {
       "status": "provisional",
-      "last_checked": "2026-07-19",
+      "last_checked": "2026-12-13",
       "notes": "AFC final registration confirms tournament identity and the Latin-script name. No independent official native-script source was captured, so local_name retains the AFC transliteration. Tournament representation does not establish birthplace, citizenship-acquisition method, or naturalization status."
     },
     "names": {
@@ -49401,8 +49414,10 @@
       "country": "Spain",
       "status": "tournament-snapshot",
       "as_of": "2025-12-30",
-      "organization_type": "professional-club"
+      "organization_type": "professional-club",
+      "note": "The 2025/26 CD Calahorra first-team roster in Spain's Tercera Federación lists the three Qatar players. This is a lower-tier registration for that season, not a LaLiga appearance."
     },
+    "overseas_bucket_override": "big-five-lower-tier",
     "training_pathway": [
       {
         "stage_label": "AFC U23 Asian Cup 2026 registration",
@@ -49457,11 +49472,22 @@
           "tournament_participation"
         ],
         "claim": "AFC final registration confirms Moath Ibrahim Taha in the Qatar 23-player final squad and records the tournament-time club snapshot."
+      },
+      {
+        "type": "club-profile",
+        "label": "CD Calahorra 2025/26 squad and league",
+        "url": "https://tribuna.com/en/clubs/calahorra/squad/2025-2026/",
+        "checked_at": "2026-12-13",
+        "confidence": "medium",
+        "fields": [
+          "overseas_bucket_override"
+        ],
+        "claim": "The 2025/26 CD Calahorra first-team roster in Spain's Tercera Federación lists the three Qatar players. This is a lower-tier registration for that season, not a LaLiga appearance."
       }
     ],
     "verification": {
       "status": "provisional",
-      "last_checked": "2026-07-19",
+      "last_checked": "2026-12-13",
       "notes": "AFC final registration confirms tournament identity and the Latin-script name. No independent official native-script source was captured, so local_name retains the AFC transliteration. Tournament representation does not establish birthplace, citizenship-acquisition method, or naturalization status."
     },
     "names": {
@@ -49599,8 +49625,10 @@
       "country": "Spain",
       "status": "tournament-snapshot",
       "as_of": "2025-12-30",
-      "organization_type": "professional-club"
+      "organization_type": "professional-club",
+      "note": "The 2025/26 CD Calahorra first-team roster in Spain's Tercera Federación lists the three Qatar players. This is a lower-tier registration for that season, not a LaLiga appearance."
     },
+    "overseas_bucket_override": "big-five-lower-tier",
     "training_pathway": [
       {
         "stage_label": "AFC U23 Asian Cup 2026 registration",
@@ -49655,11 +49683,22 @@
           "tournament_participation"
         ],
         "claim": "AFC final registration confirms Abdalla Mugib Gamer in the Qatar 23-player final squad and records the tournament-time club snapshot."
+      },
+      {
+        "type": "club-profile",
+        "label": "CD Calahorra 2025/26 squad and league",
+        "url": "https://tribuna.com/en/clubs/calahorra/squad/2025-2026/",
+        "checked_at": "2026-12-13",
+        "confidence": "medium",
+        "fields": [
+          "overseas_bucket_override"
+        ],
+        "claim": "The 2025/26 CD Calahorra first-team roster in Spain's Tercera Federación lists the three Qatar players. This is a lower-tier registration for that season, not a LaLiga appearance."
       }
     ],
     "verification": {
       "status": "provisional",
-      "last_checked": "2026-07-19",
+      "last_checked": "2026-12-13",
       "notes": "AFC final registration confirms tournament identity and the Latin-script name. No independent official native-script source was captured, so local_name retains the AFC transliteration. Tournament representation does not establish birthplace, citizenship-acquisition method, or naturalization status."
     },
     "names": {
@@ -58523,10 +58562,11 @@
     "weight_kg": 68,
     "registration_club": {
       "name": "Hougang United",
-      "country": "Hong Kong",
+      "country": "Singapore",
       "status": "tournament-snapshot",
       "as_of": "2025-12-30",
-      "organization_type": "professional-club"
+      "organization_type": "professional-club",
+      "note": "The AFC snapshot labels Hougang United HKG; the Singapore Premier League lists Parinya Nusong in Hougang's 2025/26 first-team squad in Singapore."
     },
     "training_pathway": [
       {
@@ -58539,7 +58579,7 @@
       {
         "stage_label": "AFC U23 Asian Cup 2026 registration",
         "organization": "Hougang United",
-        "country": "Hong Kong",
+        "country": "Singapore",
         "note": "AFC final registration records this organization on 2025-12-30; it is a tournament snapshot, not a current-club claim.",
         "organization_type": "professional-club"
       }
@@ -58625,11 +58665,23 @@
           "tournament_participation"
         ],
         "claim": "AFC final registration confirms Parinya Nusong in the Thailand 23-player final squad and records the tournament-time club snapshot."
+      },
+      {
+        "type": "league-registration",
+        "label": "Singapore Premier League: 2025/26 Hougang United club guide",
+        "url": "https://spl.sg/news/2025-26-spl-club-guide-hougang-united/",
+        "checked_at": "2026-12-13",
+        "confidence": "high",
+        "fields": [
+          "registration_club",
+          "training_pathway"
+        ],
+        "claim": "The AFC snapshot labels Hougang United HKG; the Singapore Premier League lists Parinya Nusong in Hougang's 2025/26 first-team squad in Singapore."
       }
     ],
     "verification": {
       "status": "provisional",
-      "last_checked": "2026-08-01",
+      "last_checked": "2026-12-13",
       "notes": "AFC final registration confirms tournament identity and the Latin-script name. No independent official native-script source was captured, so local_name retains the AFC transliteration. Tournament representation does not establish birthplace, citizenship-acquisition method, or naturalization status."
     },
     "names": {

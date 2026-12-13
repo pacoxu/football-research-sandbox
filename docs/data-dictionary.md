@@ -56,6 +56,8 @@
 
 可选字段包括 `height_cm`、`weight_kg`、`source_layers`、`league_system_override`、`overseas_bucket_override`、`overseas_status`、`market_value` 等。
 
+留洋判断比较代表协会与注册地，先统一 `IR Iran` / `Iran` 等别名；无俱乐部的自由球员不计入。地区未识别时分入 `unknown`（未确认），不默认归为美洲。英、西、德、意、法注册的球员，只有当季顶级联赛和俱乐部一线队均有依据时才计为 `big-five`。已核低级别成年联赛用 `big-five-lower-tier`，俱乐部青年队或预备队用 `big-five-youth`；国字号 U 系列报名或球员年龄本身不能证明俱乐部层级。
+
 ### `player-name-overrides.json` 与 `name_verification`
 
 中国、日本、韩国和乌兹别克斯坦球员在 `data/raw/player-name-overrides.json` 中维护本土姓名审计。`native_verification.status` 只允许 `verified` 或 `unresolved`：前者必须包含 `language_tag`、官方 `sources` 和核查日期，后者不得写入 `native`，必须列出 `attempts` 和未确认说明。日本的 `native/ja`、韩国的 `native/ko` 必须一致；乌兹别克姓名允许 `uz-Latn` 或 `uz-Cyrl`。
@@ -300,6 +302,10 @@ loader 在内存数据中保留 `name_verification` 供质量统计使用，并�
 留洋历史记录要区分正式一线队联赛、杯赛、梯队、低级别联赛和纯青训经历，不混算。
 
 `big_five_appearance_checklist.entries[].featured_record_id` 必须指向同一国家的 `featured_records[].id`。checklist 的 `appearances` 和 `goals` 只统计五大联赛顶级联赛正式比赛；featured record 可在 `notes` 中说明杯赛、梯队或低级别经历，但不得并入该数字。
+
+`featured_records[]` 中只有 `active_abroad: true` 的记录算“现役留洋”；缺省或 `false` 都视为历史记录。同一国家同一球员（按 `local_name`）最多一条现役记录，`club` 只写一家当前俱乐部，不用 “A / B” 汇总多段经历；转会后把旧记录改为 `active_abroad: false`，在 `notes` 写明去向、在 `verification.notes` 写明与哪条现役记录冲突，再新增一条当季记录。现役记录必须有 `verification.last_checked`（ISO 日期）和 `verification.notes`（核对依据）。日韩现役记录若核对日期不晚于 `europe-top-leagues-japan-korea.json` 的 `checked_at`，俱乐部须与该数据集一致。`appearance_label`、`summary`、`status`、`notes` 会展示给读者，不写编辑流程说明；内部备注放在不展示的 `editorial_notes` 字符串数组中。
+
+留洋专页以 `overview.generated_at` 为参照日：俱乐部最后确认日期超过 12 个月或缺失的现役样本，移入“待复核”折叠区，不计入当前样本和各国统计。球员档案的确认日期取 `source_layers` 中覆盖 `registration_club` 的最新 `checked_at`，否则取 `verification.last_checked`；`registration_club.status` 为 `tournament-snapshot` 时只取赛事快照的 `as_of`。卡片上的“国内出身”只显示本国俱乐部或青训机构，国字号梯队不算；没有记录时不显示该行。
 
 历史试训记录使用 `historical-trial-only`，只说明曾发生训练或试训，不代表签约、注册或正式比赛经历。若俱乐部与国内报道对“训练/试训”用词不同，应在 `summary` 保留口径差异。
 

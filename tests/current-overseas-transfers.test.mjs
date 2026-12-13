@@ -14,12 +14,16 @@ test("keeps current overseas records, references and lineup clubs consistent", a
   const records = history.countries.flatMap((country) => country.featured_records ?? []);
   const byId = new Map(records.map((record) => [record.id, record]));
   const expectedCurrent = new Map([
-    ["daiki-hashioka-slavia-2026", "Slavia Prague"],
+    ["daiki-hashioka-gladbach-2026", "Borussia Mönchengladbach"],
     ["kyogo-furuhashi-la-galaxy-2026", "LA Galaxy"],
     ["lee-kang-in-atletico-2026", "Atlético Madrid"],
-    ["yang-min-hyeok-tottenham-2026", "Tottenham Hotspur"],
+    ["yang-min-hyeok-westerlo-2026", "KVC Westerlo"],
     ["kim-ji-soo-brentford-2026", "Brentford"],
-    ["hong-hyun-seok-mainz-2026", "Mainz 05"],
+    ["hong-hyun-seok-midtjylland-2026", "FC Midtjylland"],
+    ["zion-suzuki-aston-villa-2026", "Aston Villa"],
+    ["hwang-in-beom-porto-2026", "FC Porto"],
+    ["lee-han-beom-club-brugge-2026", "Club Brugge"],
+    ["hwang-hee-chan-schalke-2026", "Schalke 04"],
     ["yoon-do-young-magdeburg-2026", "1. FC Magdeburg"]
   ]);
 
@@ -38,11 +42,32 @@ test("keeps current overseas records, references and lineup clubs consistent", a
     "yang-min-hyeok-coventry-2026",
     "kim-ji-soo-kaiserslautern-2025",
     "hong-hyun-seok-gent-2026",
+    "daiki-hashioka-slavia-2026",
+    "yang-min-hyeok-tottenham-2026",
+    "hong-hyun-seok-mainz-2026",
+    "zion-suzuki-parma-2025",
+    "hwang-in-beom-feyenoord-2025",
+    "lee-han-beom-midtjylland-2025",
+    "hwang-hee-chan-big-five-2017",
+    "kanya-fujimoto-birmingham-2025",
     "yoon-do-young-dordrecht-2026"
   ];
   for (const id of expectedHistorical) {
     assert.ok(byId.has(id), `${id} historical snapshot must remain queryable`);
     assert.equal(byId.get(id).active_abroad, false, `${id} must not be current`);
+  }
+
+  const activeIdentities = new Set();
+  for (const country of history.countries) {
+    for (const record of country.featured_records ?? []) {
+      if (record.active_abroad !== true) {
+        continue;
+      }
+      const identity = `${country.country}::${record.local_name}`;
+      assert.ok(!activeIdentities.has(identity), `${identity} must have one current record`);
+      activeIdentities.add(identity);
+      assert.doesNotMatch(record.club, / \/ /, `${record.id} must name one current club`);
+    }
   }
 
   const leeValue = history.market_value_peak_ranking.entries.find((entry) => entry.local_name === "李刚仁");
@@ -53,11 +78,11 @@ test("keeps current overseas records, references and lineup clubs consistent", a
 
   const lineupClubs = new Map([
     ["李刚仁", "Atlético Madrid"],
-    ["桥冈大树", "Slavia Prague"],
+    ["桥冈大树", "Borussia Mönchengladbach"],
     ["古桥亨梧", "LA Galaxy"],
-    ["梁民革", "Tottenham Hotspur"],
+    ["梁民革", "KVC Westerlo"],
     ["金志洙", "Brentford"],
-    ["洪贤锡", "Mainz 05"],
+    ["洪贤锡", "FC Midtjylland"],
     ["尹道英", "1. FC Magdeburg"],
     ["刘邵子洋", "Beijing Guoan"],
     ["浅野拓磨", "Sanfrecce Hiroshima"],

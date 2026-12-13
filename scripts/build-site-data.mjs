@@ -1,18 +1,10 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { ensureDirectory, loadDataset, paths, writeJson } from "./lib/data-loader.mjs";
-import { countOverseasStatuses, normalizeCountry } from "./lib/overseas-status.mjs";
+import { countOverseasStatuses, hasForeignRegistration } from "./lib/overseas-status.mjs";
 import { buildSiteMeta } from "./lib/data-quality.mjs";
 import { buildBigFiveDebutForecast } from "./lib/big-five-debut-forecast.mjs";
 import { toPublicPlayer } from "./lib/public-site.mjs";
-
-function isForeignRegistration(player) {
-  return (
-    player.registration_club?.country &&
-    player.country &&
-    normalizeCountry(player.registration_club.country) !== normalizeCountry(player.country)
-  );
-}
 
 function comparePlayers(left, right) {
   if (left.country !== right.country) {
@@ -24,7 +16,7 @@ function comparePlayers(left, right) {
 
 export async function buildSiteData({ outputDirectory = paths.site } = {}) {
   const dataset = await loadDataset();
-  const generatedAt = "2026-12-12";
+  const generatedAt = "2026-12-13";
   const sourcePlayers = [...dataset.players].sort(comparePlayers);
   const players = sourcePlayers.map(toPublicPlayer);
   const bigFiveDebutForecast = buildBigFiveDebutForecast(
@@ -37,7 +29,7 @@ export async function buildSiteData({ outputDirectory = paths.site } = {}) {
     stats: {
       player_count: players.length,
       country_count: new Set(players.map((player) => player.country)).size,
-      foreign_registration_count: players.filter(isForeignRegistration).length,
+      foreign_registration_count: players.filter(hasForeignRegistration).length,
       china_overseas_status_counts: countOverseasStatuses(players)
     },
     tournaments: dataset.tournaments,

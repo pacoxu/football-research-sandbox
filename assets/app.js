@@ -8,6 +8,17 @@ import {
 } from "./data-insights.js";
 import { formatIsoDate, getLocalIsoDate } from "./dates.js";
 import { pickFocusTournament } from "./home-focus.js";
+import {
+  getOverseasRecordCheckedAt,
+  getRegionBucket,
+  getRegistrationCheckedAt,
+  hasForeignRegistration,
+  inferOverseasBucket,
+  isActiveOverseasRecord,
+  isNationalTeamStep,
+  isOverseasCheckStale,
+  normalizeCountry
+} from "./overseas-registration.js";
 
 const page = document.body.dataset.page;
 const pageDate = document.body.dataset.date || "2026-06-25";
@@ -348,7 +359,7 @@ const UI_COPY = {
     "home.topic.batchesEmpty": "当前还没有可展示的批次主干。",
     "home.overseasCard.current": "当前：{value}",
     "home.overseasCard.region": "地区：{value}",
-    "home.overseasCard.origin": "来源：{value}",
+    "home.overseasCard.origin": "国内出身：{value}",
     "home.overseasCard.path": "留洋经历：{value}",
     "home.overseasCard.sample": "样本：{value}",
     "home.overseasCard.league": "赛事或联赛：{value}",
@@ -1110,6 +1121,10 @@ const UI_COPY = {
     "overseas.current.eyebrow": "Current Abroad",
     "overseas.current.title": "当前留洋样本",
     "overseas.current.empty": "当前筛选条件下没有匹配的现役留洋样本。",
+    "overseas.review.summary": "待复核：俱乐部信息超过 12 个月未确认（{count}）",
+    "overseas.review.note": "这些球员最近一次确认的俱乐部已超过 12 个月，可能已转会或回国，暂不计入上方当前样本和各国统计。",
+    "overseas.review.chip": "待复核 · 截至 {date}",
+    "overseas.review.chipUndated": "待复核 · 无核对日期",
     "overseas.current.eyebrow.year": "Year Snapshot",
     "overseas.current.title.year": "年份回看",
     "overseas.current.empty.year": "{year} 年当前筛选条件下没有匹配的海外样本。",
@@ -1547,7 +1562,7 @@ const UI_COPY = {
     "home.topic.batchesEmpty": "No verified batch outline is available yet.",
     "home.overseasCard.current": "Current: {value}",
     "home.overseasCard.region": "Region: {value}",
-    "home.overseasCard.origin": "Origin: {value}",
+    "home.overseasCard.origin": "Home-country origin: {value}",
     "home.overseasCard.path": "Overseas path: {value}",
     "home.overseasCard.sample": "Sample: {value}",
     "home.overseasCard.league": "League: {value}",
@@ -2309,6 +2324,10 @@ const UI_COPY = {
     "overseas.current.eyebrow": "Current Abroad",
     "overseas.current.title": "Current overseas samples",
     "overseas.current.empty": "No active overseas sample matches the current filters.",
+    "overseas.review.summary": "Needs review: club not confirmed in the last 12 months ({count})",
+    "overseas.review.note": "These players' clubs were last confirmed more than 12 months ago and may have moved or returned home, so they are left out of the current list and country counts above.",
+    "overseas.review.chip": "Needs review · as of {date}",
+    "overseas.review.chipUndated": "Needs review · no check date",
     "overseas.current.eyebrow.year": "Year Snapshot",
     "overseas.current.title.year": "Year snapshot",
     "overseas.current.empty.year": "No overseas sample matches the filters for {year}.",
@@ -2803,6 +2822,7 @@ const COUNTRY_LABELS = {
   zh: {
     Argentina: "阿根廷",
     Australia: "澳大利亚",
+    Austria: "奥地利",
     Belgium: "比利时",
     Canada: "加拿大",
     Chile: "智利",
@@ -2815,6 +2835,7 @@ const COUNTRY_LABELS = {
     Germany: "德国",
     Indonesia: "印度尼西亚",
     "IR Iran": "伊朗",
+    Iran: "伊朗",
     Israel: "以色列",
     Italy: "意大利",
     Japan: "日本",
@@ -2823,6 +2844,7 @@ const COUNTRY_LABELS = {
     Netherlands: "荷兰",
     Norway: "挪威",
     Portugal: "葡萄牙",
+    Russia: "俄罗斯",
     Qatar: "卡塔尔",
     "Saudi Arabia": "沙特阿拉伯",
     Serbia: "塞尔维亚",
@@ -3019,7 +3041,8 @@ const BUCKET_LABELS = {
   "europe-other": { zh: "欧洲其他", en: "Other Europe" },
   "asia-other": { zh: "亚洲其他", en: "Other Asia" },
   "oceania-other": { zh: "大洋洲其他", en: "Other Oceania" },
-  "americas-other": { zh: "美洲其他", en: "Other Americas" }
+  "americas-other": { zh: "美洲其他", en: "Other Americas" },
+  unknown: { zh: "未确认", en: "Unconfirmed" }
 };
 
 const OVERSEAS_TEAM_LEVEL_LABELS = {
@@ -3268,30 +3291,6 @@ const PROJECT_PRIORITY_LABELS = {
   medium: { zh: "中优先级", en: "Medium priority" }
 };
 
-const bigFiveCountries = new Set(["England", "Spain", "Germany", "Italy", "France"]);
-const youthAgeBands = new Set(["u17", "u20", "u21"]);
-const europeCountries = new Set([
-  "England",
-  "Spain",
-  "Germany",
-  "Italy",
-  "France",
-  "Netherlands",
-  "Belgium",
-  "Portugal",
-  "Croatia",
-  "Serbia"
-]);
-const asiaCountries = new Set([
-  "Japan",
-  "Korea Republic",
-  "China",
-  "China PR",
-  "Uzbekistan",
-  "Saudi Arabia",
-  "Qatar",
-  "United Arab Emirates"
-]);
 const chineseSuperLeagueClubs = new Set([
   "Changchun Yatai FC",
   "Chengdu Rongcheng FC",
@@ -3734,17 +3733,6 @@ function normalize(value) {
   return String(value ?? "").trim().toLowerCase();
 }
 
-function normalizeCountry(value) {
-  const aliases = {
-    "china pr": "china",
-    "people's republic of china": "china",
-    "korea republic": "south korea",
-    "republic of korea": "south korea"
-  };
-  const key = normalize(value);
-  return aliases[key] ?? key;
-}
-
 function uniqueNameValues(values) {
   const seen = new Set();
   const items = [];
@@ -4028,12 +4016,6 @@ function uniqueValues(values) {
   );
 }
 
-function isForeignRegistration(player) {
-  const clubCountry = normalizeCountry(player.registration_club?.country);
-  const nationalCountry = normalizeCountry(player.country);
-  return clubCountry && nationalCountry && clubCountry !== nationalCountry;
-}
-
 function summarizePathway(pathway) {
   if (!Array.isArray(pathway) || pathway.length === 0) {
     return t("common.pending");
@@ -4050,9 +4032,10 @@ function getDomesticOriginStep(pathway, country) {
   }
 
   const normalizedCountry = normalizeCountry(country);
+  const clubSteps = pathway.filter((step) => !isNationalTeamStep(step, country));
   return (
-    pathway.find((step) => normalizeCountry(step.country) === normalizedCountry) ??
-    pathway.find((step) => normalize(step.stage_label).includes("国内")) ??
+    clubSteps.find((step) => normalizeCountry(step.country) === normalizedCountry) ??
+    clubSteps.find((step) => normalize(step.stage_label).includes("国内")) ??
     null
   );
 }
@@ -4223,7 +4206,7 @@ function formatLeagueSystem(value) {
   return value ?? "-";
 }
 
-function inferLeagueSystem(player) {
+function inferLeagueSystem(player, bucket) {
   if (player.league_system_override) {
     return player.league_system_override;
   }
@@ -4247,17 +4230,10 @@ function inferLeagueSystem(player) {
     return "University football";
   }
 
-  if (bigFiveCountries.has(clubCountry)) {
-    if (isBigFiveYouthRoute(player)) {
-      return "Europe big five academy";
-    }
-
-    if (player.overseas_bucket_override === "big-five-lower-tier") {
-      return "Europe big five lower-tier";
-    }
-
-    return "Europe big five";
-  }
+  if (bucket === "big-five") return "Europe big five";
+  if (bucket === "big-five-youth") return "Europe big five academy";
+  if (bucket === "big-five-lower-tier") return "Europe big five lower-tier";
+  if (bucket === "unknown") return "待补";
 
   if (/Youth/i.test(clubName) || /\bU(?:17|18|19)\b/.test(clubName) || /SC U-18/i.test(clubName)) {
     return `${clubCountry || "Youth"} academy`;
@@ -4275,11 +4251,12 @@ function inferLeagueSystem(player) {
     return "China domestic system";
   }
 
-  if (europeCountries.has(clubCountry)) {
+  const region = getRegionBucket(clubCountry);
+  if (region === "europe-other") {
     return "Europe other";
   }
 
-  if (asiaCountries.has(clubCountry)) {
+  if (region === "asia-other") {
     return "Asia other";
   }
 
@@ -4288,33 +4265,6 @@ function inferLeagueSystem(player) {
   }
 
   return "待补";
-}
-
-function inferOverseasBucket(player) {
-  if (!isForeignRegistration(player)) {
-    return "domestic";
-  }
-
-  if (player.overseas_bucket_override) {
-    return player.overseas_bucket_override;
-  }
-
-  const clubCountry = player.registration_club?.country ?? "";
-  if (bigFiveCountries.has(clubCountry)) {
-    if (isBigFiveYouthRoute(player)) {
-      return "big-five-youth";
-    }
-
-    return "big-five";
-  }
-  if (europeCountries.has(clubCountry)) {
-    return "europe-other";
-  }
-  if (asiaCountries.has(clubCountry)) {
-    return "asia-other";
-  }
-
-  return "americas-other";
 }
 
 function inferOverseasTeamLevelFromEvidence(clubName, affiliationText, evidenceText) {
@@ -4342,7 +4292,7 @@ function inferOverseasTeamLevelFromEvidence(clubName, affiliationText, evidenceT
   }
 
   if (
-    /一线队|职业一线|\bfirst[- ]team\b|\bsenior (?:team|squad)\b|official squad profile|顶级联赛|top[- ]flight|Premier League|LaLiga|Bundesliga|Serie A|Ligue 1|Eredivisie|Primeira Liga|Liga Portugal|Austrian Bundesliga|Belgian Pro League|Scottish Premiership|EFL Championship|J[123] League|K League|葡超|荷甲|奥超|德乙|职业联赛实际比赛/i.test(
+    /一线队|职业一线|\bfirst[- ]team\b|\bsenior (?:team|squad)\b|official squad profile|顶级联赛|top[- ]flight|Premier League|LaLiga|Bundesliga|Serie A|Ligue 1|Eredivisie|Primeira Liga|Liga Portugal|Austrian Bundesliga|Belgian Pro League|Danish Superliga|S[üu]per Lig|Scottish Premiership|EFL Championship|J[123] League|K League|葡超|荷甲|奥超|丹超|土超|德乙|职业联赛实际比赛/i.test(
       evidence
     )
   ) {
@@ -4353,19 +4303,21 @@ function inferOverseasTeamLevelFromEvidence(clubName, affiliationText, evidenceT
 }
 
 function inferOverseasTeamLevel(player) {
-  if (!isForeignRegistration(player)) {
+  if (!hasForeignRegistration(player)) {
     return "unknown";
   }
 
   const clubName = player.registration_club?.name ?? "";
   const currentForeignStep = getLatestForeignPathwayStep(player.training_pathway, player.country);
+  // A national U17/U23 registration label describes the tournament, not the club squad.
+  const stage = JSON.stringify(currentForeignStep?.stage_label ?? "");
   const affiliationText = [
     currentForeignStep?.organization,
-    JSON.stringify(currentForeignStep?.stage_label ?? "")
+    /AFC\b.*\bregistration|赛事报名|亚洲杯报名/i.test(stage) ? "" : stage
   ]
     .filter(Boolean)
     .join(" ");
-  const evidenceText = [currentForeignStep?.note, player.verification?.notes]
+  const evidenceText = [player.registration_club?.note, currentForeignStep?.note, player.verification?.notes]
     .map((value) => JSON.stringify(value ?? ""))
     .join(" ");
 
@@ -4380,20 +4332,6 @@ function inferHistoricalOverseasTeamLevel(record) {
   return inferredLevel === "unknown" && record.bucket === "big-five"
     ? "first-team"
     : inferredLevel;
-}
-
-function isYouthClubName(clubName) {
-  return (
-    /Youth/i.test(clubName) ||
-    /Academy/i.test(clubName) ||
-    /\bU[- ]?(17|18|19|20|21|23)\b/i.test(clubName) ||
-    /SC U-18/i.test(clubName)
-  );
-}
-
-function isBigFiveYouthRoute(player) {
-  const clubName = player.registration_club?.name ?? "";
-  return isYouthClubName(clubName) || youthAgeBands.has(player.age_band);
 }
 
 function collectPlayerContributions(player, overview) {
@@ -4437,7 +4375,7 @@ function buildScore(match) {
   return `${match.score_for}-${match.score_against}`;
 }
 
-function buildPlayerSearchBlob(player) {
+function buildPlayerSearchBlob(player, currentLeagueSystem) {
   const tagLabels = (player.focus_tags ?? []).flatMap((tag) => {
     const preset = TAG_LABELS[tag];
     return preset ? [tag, preset.zh, preset.en] : [tag];
@@ -4458,7 +4396,7 @@ function buildPlayerSearchBlob(player) {
     player.registration_club?.country,
     formatCountryName(player.registration_club?.country),
     formatPosition(player.primary_position),
-    inferLeagueSystem(player),
+    currentLeagueSystem,
     ...tagLabels,
     ...participationLabels,
     ...(player.training_pathway ?? []).flatMap((item) => [
@@ -5631,12 +5569,6 @@ function renderRegionalHistoryTable(history) {
   `;
 }
 
-function isPlayerCurrentlyOverseas(player) {
-  const homeCountry = normalizeCountry(player?.country);
-  const clubCountry = normalizeCountry(player?.registration_club?.country);
-  return Boolean(homeCountry && clubCountry && homeCountry !== clubCountry);
-}
-
 function getRegionalWatchPoolLabel(regionalWatch) {
   return localizeText(regionalWatch?.player_pool_label, "U23");
 }
@@ -5665,7 +5597,7 @@ function getRegionalWatchGroupPlayers(group, regionalWatch) {
 
 function renderRegionalWatchGroupCard(group, regionalWatch) {
   const players = getRegionalWatchGroupPlayers(group, regionalWatch);
-  const overseasPlayers = players.filter(isPlayerCurrentlyOverseas);
+  const overseasPlayers = players.filter(hasForeignRegistration);
   const playerLine = players.map((player) => renderPlayerLink(player)).join("、");
   const poolLabel = getRegionalWatchPoolLabel(regionalWatch);
 
@@ -5700,16 +5632,19 @@ function renderRegionalWatchGroupCard(group, regionalWatch) {
 
 function enrichPlayer(player, overview) {
   const marketValue = getPlayerMarketValueRecord(player);
+  const overseasTeamLevel = inferOverseasTeamLevel(player);
+  const overseasBucket = inferOverseasBucket(player, overseasTeamLevel);
+  const currentLeagueSystem = inferLeagueSystem(player, overseasBucket);
   return {
     ...player,
     age: getAge(player.birth_date, overview.generated_at),
-    currentLeagueSystem: inferLeagueSystem(player),
+    currentLeagueSystem,
     organizationType: player.registration_club?.organization_type ?? "",
-    overseasBucket: inferOverseasBucket(player),
-    overseasTeamLevel: inferOverseasTeamLevel(player),
-    foreignRegistration: isForeignRegistration(player),
+    overseasBucket,
+    overseasTeamLevel,
+    foreignRegistration: hasForeignRegistration(player),
     recentContributions: collectPlayerContributions(player, overview),
-    searchBlob: buildPlayerSearchBlob(player),
+    searchBlob: buildPlayerSearchBlob(player, currentLeagueSystem),
     marketValueStatus: marketValue?.status ?? "",
     marketValueCurrentEur: marketValue?.current?.eur ?? 0,
     marketValuePeakEur: marketValue?.peak?.eur ?? 0
@@ -5931,18 +5866,7 @@ function getHistoricalRecordYears(record) {
 }
 
 function isHistoricalRecordActive(record) {
-  if (record.active_abroad === true) {
-    return true;
-  }
-
-  const { startYear, endYear } = parseSeasonRange(getHistoricalRecordRangeKey(record));
-  const currentYear = Number(String(state.overview?.generated_at ?? pageDate).slice(0, 4));
-  return (
-    Number.isInteger(startYear) &&
-    Number.isInteger(endYear) &&
-    startYear <= currentYear &&
-    endYear >= currentYear
-  );
+  return isActiveOverseasRecord(record);
 }
 
 function seasonIncludesYear(record, year) {
@@ -6076,35 +6000,45 @@ function compareCurrentOverseasItems(left, right) {
   );
 }
 
-function getCurrentOverseasItems() {
+function getOverseasReferenceDate() {
+  return String(state.overview?.generated_at ?? pageDate).slice(0, 10);
+}
+
+function withOverseasFreshness(item, checkedAt) {
+  return { ...item, checkedAt, isStale: isOverseasCheckStale(checkedAt, getOverseasReferenceDate()) };
+}
+
+// One card per player: a fresh entry beats a stale one, and a player profile beats a history record.
+function getAllCurrentOverseasItems() {
   const items = [
-    ...getCurrentOverseasPlayers().map((player) => ({
-      ...player,
-      sourceType: "player"
-    })),
+    ...getCurrentOverseasPlayers().map((player) =>
+      withOverseasFreshness({ ...player, sourceType: "player" }, getRegistrationCheckedAt(player))
+    ),
     ...getActiveHistoricalOverseasRecords()
       .filter((record) => record.country !== "China PR")
-      .map(toCurrentHistoricalOverseasItem)
+      .map((record) =>
+        withOverseasFreshness(toCurrentHistoricalOverseasItem(record), getOverseasRecordCheckedAt(record))
+      )
   ];
-  const seen = new Set();
+  const byIdentity = new Map();
 
-  return items
-    .filter((item) => {
-      const clubName =
-        item.sourceType === "history" ? item.club : item.registration_club?.name ?? "";
-      const dedupeKey = [
-        normalize(item.country),
-        normalize(getCurrentOverseasItemPrimaryName(item)),
-        normalize(clubName),
-        normalize(item.overseasBucket)
-      ].join("|");
-      if (seen.has(dedupeKey)) {
-        return false;
-      }
-      seen.add(dedupeKey);
-      return true;
-    })
-    .sort(compareCurrentOverseasItems);
+  for (const item of items) {
+    const identity = getCurrentOverseasIdentity(item);
+    const existing = byIdentity.get(identity);
+    if (!existing || (existing.isStale && !item.isStale)) {
+      byIdentity.set(identity, item);
+    }
+  }
+
+  return [...byIdentity.values()].sort(compareCurrentOverseasItems);
+}
+
+function getCurrentOverseasItems() {
+  return getAllCurrentOverseasItems().filter((item) => !item.isStale);
+}
+
+function getStaleOverseasItems() {
+  return getAllCurrentOverseasItems().filter((item) => item.isStale);
 }
 
 function getHistoricalYearOptions() {
@@ -6124,7 +6058,7 @@ function getHistoricalYearOptions() {
 }
 
 function getCurrentlyAbroadIdentitySet() {
-  return new Set(getCurrentOverseasItems().map(getCurrentOverseasIdentity));
+  return new Set(getAllCurrentOverseasItems().map(getCurrentOverseasIdentity));
 }
 
 function getChinaTeamLabel(level) {
@@ -7044,6 +6978,16 @@ function renderPlayerCard(player, compact) {
   `;
 }
 
+function renderOverseasReviewChip(item) {
+  if (!item.isStale) {
+    return "";
+  }
+  const label = item.checkedAt
+    ? t("overseas.review.chip", { date: item.checkedAt })
+    : t("overseas.review.chipUndated");
+  return `<span class="chip review-chip">${escapeHtml(label)}</span>`;
+}
+
 function renderCurrentOverseasItem(item, compact) {
   if (item.sourceType === "history") {
     const primaryName =
@@ -7058,6 +7002,7 @@ function renderCurrentOverseasItem(item, compact) {
           <span class="chip accent-chip">${formatBucket(item.bucket)}</span>
           <span class="chip team-level-chip team-level-${escapeHtml(item.overseasTeamLevel)}">${escapeHtml(formatOverseasTeamLevel(item.overseasTeamLevel))}</span>
           <span class="chip">${escapeHtml(item.season)}</span>
+          ${renderOverseasReviewChip(item)}
         </div>
         <h3>${escapeHtml(primaryName)}</h3>
         <p>${escapeHtml(t("home.overseasCard.current", { value: formatClubName(item.club) }))}</p>
@@ -7082,13 +7027,14 @@ function renderCurrentOverseasItem(item, compact) {
         <span class="chip accent-chip">${formatBucket(item.overseasBucket)}</span>
         <span class="chip team-level-chip team-level-${escapeHtml(item.overseasTeamLevel)}">${escapeHtml(formatOverseasTeamLevel(item.overseasTeamLevel))}</span>
         <span class="chip">${formatAgeBand(item.age_band)}</span>
+        ${renderOverseasReviewChip(item)}
       </div>
       <h3>${escapeHtml(primaryName)}</h3>
       ${secondaryNames ? `<p class="small-note">${escapeHtml(secondaryNames)}</p>` : ""}
       <p>${escapeHtml(formatPosition(item.primary_position))} · ${escapeHtml(formatAge(item.age))}</p>
       <p>${escapeHtml(t("home.overseasCard.current", { value: affiliation.currentTeam || t("players.card.clubPending") }))}</p>
       <p>${escapeHtml(t("home.overseasCard.region", { value: region }))}</p>
-      <p class="small-note">${escapeHtml(t("home.overseasCard.origin", { value: formatClubName(originStep?.organization ?? t("common.pending")) }))}</p>
+      ${originStep ? `<p class="small-note">${escapeHtml(t("home.overseasCard.origin", { value: formatClubName(originStep.organization) }))}</p>` : ""}
       <p class="small-note">${escapeHtml(t("home.overseasCard.path", { value: formatOverseasPathSummary(foreignStep) }))}</p>
       <a class="primary-link primary-link-inline" href="${buildPlayerDetailUrl(item.id)}">${escapeHtml(t("players.card.viewProfile"))}</a>
     </article>
@@ -9763,8 +9709,8 @@ function initializeOverseasFilters() {
   });
 }
 
-function getFilteredCurrentOverseasItems() {
-  return getCurrentOverseasItems().filter((item) => {
+function getFilteredCurrentOverseasItems(items = getCurrentOverseasItems()) {
+  return items.filter((item) => {
     const matchesCountry =
       state.overseasFilters.country === "all" || item.country === state.overseasFilters.country;
     const matchesBucket =
@@ -10380,6 +10326,18 @@ function renderOverseasPage() {
     : t("overseas.current.empty");
   currentEmptyState.hidden = filteredCurrent.length > 0;
 
+  const reviewDetails = document.querySelector("#overseasReviewDetails");
+  if (reviewDetails) {
+    const staleItems = historicalYearMode ? [] : getFilteredCurrentOverseasItems(getStaleOverseasItems());
+    reviewDetails.hidden = staleItems.length === 0;
+    document.querySelector("#overseasReviewSummary").textContent = t("overseas.review.summary", {
+      count: staleItems.length
+    });
+    document.querySelector("#overseasReviewNote").textContent = t("overseas.review.note");
+    document.querySelector("#overseasReviewPlayers").innerHTML = staleItems
+      .map((item) => renderCurrentOverseasItem(item, false))
+      .join("");
+  }
   const selectedCountry =
     state.overseasFilters.country === "all"
       ? countryMap[0]
