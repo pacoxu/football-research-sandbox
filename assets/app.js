@@ -118,7 +118,7 @@ const UI_COPY = {
     "page.pathways.title": "青训体系与项目 | 青训球员追踪站",
     "page.pathways.description": "比较中国、日本、韩国、挪威、丹麦和瑞典的足协治理、学校足球、俱乐部学院、人才识别与职业桥梁。",
     "page.spain-system.title": "西班牙联赛与青训体系 | 青训球员追踪站",
-    "page.spain-system.description": "对照西班牙职业联赛、U19/U16 青年联赛，以及本站已建档中国球员在这些层级中的落点。",
+    "page.spain-system.description": "解析西班牙三年 Juvenil 年龄带、青年升降级与成年 B/C 队，比较德国、英格兰、法国、日本的培养设计与校园通道，并对照已建档中国球员落点。",
     "page.women.title": "女足专题 | 青训球员追踪站",
     "page.women.description": "查看 U17 女足世界杯届次、中国队路径，以及旅欧女足球员和女子五大联赛样本。",
     "page.big-five.title": "五大联赛中日韩一线队 | 青训球员追踪站",
@@ -557,15 +557,44 @@ const UI_COPY = {
     "pathways.sourceChecked": "最后核查：{date}",
     "pathways.spainLink": "打开西班牙联赛与 U19 专题",
     "spain.hero.eyebrow": "Spain League System",
-    "spain.hero.title": "西班牙职业联赛与 U19 体系",
-    "spain.hero.text": "把西甲到自治区联赛、U19 荣誉联赛到 Preferente、以及本站中国球员样本放在同一页对照。青训合同、职业合同和正式出场分开看。",
+    "spain.hero.title": "西班牙联赛与青训设计",
+    "spain.hero.text": "从三年 Juvenil 年龄带、青年升降级到成年 B/C 队，拆解给球员试错空间的机制与代价；再与德国、英格兰、法国及日本的校园通道对照。保留联赛金字塔和中国球员样本，区分规则、分析与实际出场。",
+    "spain.hero.design": "了解培养机制",
+    "spain.hero.comparison": "五国设计对照",
     "spain.hero.players": "查看球员落点",
     "spain.hero.back": "返回青训体系",
     "spain.meta.eyebrow": "Sample",
     "spain.meta.coverage": "{layers} 个层级 · {players} 名球员 · {placements} 条落点",
     "spain.meta.checked": "核查至 {date}",
     "spain.contract.eyebrow": "Contracts",
-    "spain.contract.title": "职业合同和青训合同",
+    "spain.contract.title": "职业合同、青训记录与参赛许可",
+    "spain.design.eyebrow": "Development Design",
+    "spain.design.title": "三年窗口怎样变成真正的成长空间",
+    "spain.design.checked": "制度核查：{date}",
+    "spain.design.rule": "已核规则",
+    "spain.design.benefit": "可能的培养收益（分析）",
+    "spain.design.risk": "代价与限制（分析）",
+    "spain.design.citations": "规则来源",
+    "spain.design.sourceLink": "来源 {number}：{label}",
+    "spain.design.sources": "规则来源、赛季范围与核查边界",
+    "spain.design.unavailable": "培养机制资料未载入，请刷新页面重试。",
+    "spain.comparison.eyebrow": "Five Systems",
+    "spain.comparison.title": "欧洲四国与日本：压力放在哪一阶段",
+    "spain.comparison.formatsTitle": "低龄阶段：几人制、是否排名、如何分级",
+    "spain.comparison.pathwaysTitle": "青年到成年：年龄窗口、二队去向与培养代价",
+    "spain.comparison.country": "协会",
+    "spain.comparison.formats": "人数与大场起点",
+    "spain.comparison.competition": "积分、分级与升降",
+    "spain.comparison.youth": "青年年龄带与资格",
+    "spain.comparison.reserves": "成年过渡与预备队",
+    "spain.comparison.tradeoff": "发展取舍（分析）",
+    "spain.japan.link": "日本：校园与职业如何衔接",
+    "spain.japan.title": "日本：校园通道不等于职业联赛下级",
+    "spain.japan.boundary": "注册类别不是联赛级别（规则）",
+    "spain.japan.shared_competitions": "哪些一起踢，哪些分开踢（规则）",
+    "spain.japan.bridges": "个人上调、杯赛交汇（规则）",
+    "spain.japan.assessment": "俱乐部赛事完整在哪里（分析）",
+    "spain.japan.cohort_example": "谁争取名额，谁享受名额（规则与分析）",
     "spain.pyramid.eyebrow": "Pyramids",
     "spain.pyramid.title": "联赛金字塔与样本",
     "spain.pyramid.note": "点层级可跳到下方球员表。西甲俱乐部名字不等于西甲出场。",
@@ -1382,7 +1411,7 @@ const UI_COPY = {
     "page.pathways.title": "Youth Systems and Programmes | Youth Player Tracking Desk",
     "page.pathways.description": "Compare association governance, school football, club academies, talent identification and professional bridges across China, Japan, South Korea, Norway, Denmark and Sweden.",
     "page.spain-system.title": "Spain leagues and youth system | Youth Player Tracking Desk",
-    "page.spain-system.description": "Compare Spain’s senior pyramid, U19/U16 youth leagues, and documented Chinese player placements.",
+    "page.spain-system.description": "Explore Spain's Juvenil window, youth promotion and senior B/C teams; compare Germany, England, France and Japan's school pathways, alongside documented Chinese player samples.",
     "page.women.title": "Women's football | Youth Player Tracking Desk",
     "page.women.description": "U-17 Women's World Cup editions, China PR's path, and Chinese players in Europe and the women's big five.",
     "page.big-five.title": "Big Five CJK first teams | Youth Player Tracking Desk",
@@ -1821,15 +1850,44 @@ const UI_COPY = {
     "pathways.sourceChecked": "Last checked: {date}",
     "pathways.spainLink": "Open the Spain league and U19 briefing",
     "spain.hero.eyebrow": "Spain League System",
-    "spain.hero.title": "Spain’s senior leagues and U19 system",
-    "spain.hero.text": "Place LaLiga through regional senior football, División de Honor through Preferente, and documented Chinese samples on one page. Youth deals, professional contracts and competitive appearances are kept apart.",
+    "spain.hero.title": "Spain's leagues and youth development design",
+    "spain.hero.text": "Explore the opportunities and costs of a three-cohort Juvenil window, youth promotion and senior B/C teams, then compare Germany, England, France and Japan's school pathways. League pyramids and Chinese player samples remain alongside the analysis, with rules and actual appearances kept distinct.",
+    "spain.hero.design": "Explore development mechanisms",
+    "spain.hero.comparison": "Compare five systems",
     "spain.hero.players": "View player placements",
     "spain.hero.back": "Back to youth systems",
     "spain.meta.eyebrow": "Sample",
     "spain.meta.coverage": "{layers} layers · {players} players · {placements} placements",
     "spain.meta.checked": "Checked through {date}",
     "spain.contract.eyebrow": "Contracts",
-    "spain.contract.title": "Professional vs youth contracts",
+    "spain.contract.title": "Professional contracts, academy records and playing licences",
+    "spain.design.eyebrow": "Development Design",
+    "spain.design.title": "Turning three eligible seasons into room to develop",
+    "spain.design.checked": "Rules checked: {date}",
+    "spain.design.rule": "Verified rule",
+    "spain.design.benefit": "Potential development benefit (analysis)",
+    "spain.design.risk": "Costs and limits (analysis)",
+    "spain.design.citations": "Rule sources",
+    "spain.design.sourceLink": "Source {number}: {label}",
+    "spain.design.sources": "Rule sources, seasons and verification limits",
+    "spain.design.unavailable": "Development design data could not be loaded. Refresh the page to retry.",
+    "spain.comparison.eyebrow": "Five Systems",
+    "spain.comparison.title": "Four European systems and Japan: when to introduce pressure",
+    "spain.comparison.formatsTitle": "Childhood: team sizes, standings and ability groups",
+    "spain.comparison.pathwaysTitle": "Youth to senior: age windows, reserves and trade-offs",
+    "spain.comparison.country": "Association",
+    "spain.comparison.formats": "Team sizes and the full-pitch transition",
+    "spain.comparison.competition": "Standings, grouping and promotion",
+    "spain.comparison.youth": "Youth age bands and eligibility",
+    "spain.comparison.reserves": "Senior transition and reserve teams",
+    "spain.comparison.tradeoff": "Development trade-off (analysis)",
+    "spain.japan.link": "Japan: connecting school and professional football",
+    "spain.japan.title": "Japan: a school pathway, not a lower professional division",
+    "spain.japan.boundary": "Registration category is not league tier (rules)",
+    "spain.japan.shared_competitions": "Shared leagues and separate competitions (rules)",
+    "spain.japan.bridges": "Player access and cup crossover (rules)",
+    "spain.japan.assessment": "What makes the club pathway substantial (analysis)",
+    "spain.japan.cohort_example": "Who earns access, who benefits (rule and analysis)",
     "spain.pyramid.eyebrow": "Pyramids",
     "spain.pyramid.title": "League pyramids and samples",
     "spain.pyramid.note": "Jump from a layer to the table below. A La Liga club name is not a La Liga appearance.",
@@ -11727,6 +11785,85 @@ function renderSpainHonorCensus(payload) {
     .join("");
 }
 
+function renderSpainDevelopmentDesign(design) {
+  const intro = document.querySelector("#spainDevelopmentIntro");
+  if (!intro) return;
+  const comparison = document.querySelector("#spainComparison");
+  if (!design) {
+    intro.innerHTML = `<p class="empty-inline" role="alert">${escapeHtml(t("spain.design.unavailable"))}</p>`;
+    document.querySelector("#spainDevelopmentChecked").textContent = "";
+    document.querySelector("#spainPrinciplesGrid").innerHTML = "";
+    comparison.hidden = true;
+    return;
+  }
+  comparison.hidden = false;
+  const sources = new Map(design.sources.map((source, index) => [source.id, { ...source, number: index + 1 }]));
+  const renderReferences = (ids) => `<span class="spain-source-refs">${ids.map((id) => {
+    const source = sources.get(id);
+    const label = t("spain.design.sourceLink", {
+      number: source.number,
+      label: localizeText(source.label)
+    });
+    return `<a class="inline-link" href="${escapeHtml(source.url)}" target="_blank" rel="noreferrer" aria-label="${escapeHtml(label)}" title="${escapeHtml(label)}">[${source.number}]</a>`;
+  }).join(" ")}</span>`;
+
+  document.querySelector("#spainDevelopmentChecked").textContent = t("spain.design.checked", {
+    date: formatDate(design.checked_at)
+  });
+  intro.innerHTML = `
+    <p>${escapeHtml(localizeText(design.summary))}</p>
+    <p class="spain-design-callout">${escapeHtml(localizeText(design.counterpoint))}</p>
+  `;
+  document.querySelector("#spainPrinciplesGrid").innerHTML = design.principles.map((principle) => `
+    <article class="stack-card">
+      <h3>${escapeHtml(localizeText(principle.title))}</h3>
+      <dl class="spain-principle-facts">
+        ${["rule", "benefit", "risk"].map((field) => `
+          <div>
+            <dt>${escapeHtml(t(`spain.design.${field}`))}</dt>
+            <dd>${escapeHtml(localizeText(principle[field]))}</dd>
+          </div>
+        `).join("")}
+      </dl>
+      <p class="small-note">${escapeHtml(t("spain.design.citations"))} ${renderReferences(principle.source_ids)}</p>
+    </article>
+  `).join("");
+  document.querySelector("#spainComparisonScope").textContent = localizeText(design.scope_note);
+  for (const [name, fields, sourceField] of [
+    ["Formats", ["formats", "competition"], "format_source_ids"],
+    ["Pathways", ["youth", "reserves", "tradeoff"], "pathway_source_ids"]
+  ]) {
+    document.querySelector(`#spain${name}Head`).innerHTML = `<tr>
+      ${["country", ...fields].map((field) => `<th scope="col">${escapeHtml(t(`spain.comparison.${field}`))}</th>`).join("")}
+    </tr>`;
+    document.querySelector(`#spain${name}Body`).innerHTML = design.comparisons.map((country) => `<tr>
+      <th scope="row">${escapeHtml(localizeText(country.country))}${renderReferences(country[sourceField])}</th>
+      ${fields.map((field) => `<td>${escapeHtml(localizeText(country[field]))}</td>`).join("")}
+    </tr>`).join("");
+  }
+  document.querySelector("#spainFormatAnalysis").textContent = localizeText(design.format_analysis);
+  const japan = design.japan_pathway;
+  document.querySelector("#spainJapanDetails").innerHTML = `
+    <dl class="spain-principle-facts spain-japan-facts">
+      ${["boundary", "shared_competitions", "bridges", "assessment", "cohort_example"].map((field) => `
+        <div>
+          <dt>${escapeHtml(t(`spain.japan.${field}`))}</dt>
+          <dd>${escapeHtml(localizeText(japan[field]))}</dd>
+        </div>
+      `).join("")}
+    </dl>
+    <p class="small-note">${escapeHtml(t("spain.design.citations"))} ${renderReferences(japan.source_ids)}</p>
+  `;
+  document.querySelector("#spainDesignConclusion").textContent = localizeText(design.conclusion);
+  document.querySelector("#spainDesignSources").innerHTML = design.sources.map((source) => `
+    <li>
+      <a class="inline-link" href="${escapeHtml(source.url)}" target="_blank" rel="noreferrer">${escapeHtml(localizeText(source.label))}</a>
+      <p class="small-note">${escapeHtml(t("pathways.sourceChecked", { date: formatDate(source.checked_at) }))}</p>
+      <p>${escapeHtml(localizeText(source.note))}</p>
+    </li>
+  `).join("");
+}
+
 function renderSpainSystemPage() {
   const payload = getSpainSystemPayload();
   const layerMap = getSpainLayerMap(payload);
@@ -11747,6 +11884,7 @@ function renderSpainSystemPage() {
       <p class="hero-side-note">${escapeHtml(localizeText(payload.scope_note))}</p>
     `;
   }
+  renderSpainDevelopmentDesign(payload.development_design);
   const contractGrid = document.querySelector("#spainContractGrid");
   if (contractGrid) {
     contractGrid.innerHTML = (payload.contract_types ?? [])

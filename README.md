@@ -78,7 +78,7 @@ python3 -m http.server 4173
 ```text
 .
 ├── assets/                  # 页面样式和前端脚本
-├── spain.html               # 西班牙职业联赛、U19 体系与已建档球员落点
+├── spain.html               # 西班牙青训设计、五国对比与日本校园通道、球员落点
 ├── overseas.html            # 当前/历史样本、双口径对照、留洋政策与项目
 ├── big-five.html            # 五大联赛角色对照、欧洲前八日韩完整名册/系数/身价
 ├── players.html             # 球员目录与中国归化球员专题
@@ -88,7 +88,7 @@ python3 -m http.server 4173
 ├── data/
 │   ├── raw/                 # 手工维护的数据源
 │   │   ├── players/         # 按年龄段分组的球员 JSON
-│   │   ├── spain-football-system.json # 西班牙职业/U19/U16 金字塔与中国球员落点
+│   │   ├── spain-football-system.json # 培养机制、五国比较、职业/U19/U16 金字塔与球员落点
 │   │   ├── youth-development-systems.json # 多国青训体系、项目与赛事关系
 │   │   ├── europe-top-leagues-japan-korea.json # UEFA 前八联赛日韩一线队全量快照
 │   │   ├── overseas-history.json

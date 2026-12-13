@@ -9,6 +9,598 @@
     "zh": "这是研究样本索引，不是西班牙足协或西甲官方全量名单。球员可同时出现在多个层级；当前注册以球员主档为准。吕孟洋当前注册是西班牙人青年B队，2026-09-20 的客场进球记在球员页，不是一线队或成年 B 队出场。",
     "en": "This is a research sample index, not an official RFEF or LaLiga census. A player may appear on more than one layer. Current registration still follows the player record. Lyu Mengyang's current club is Espanyol Juvenil B; his 20 September 2026 away goal is on his player page and is not a first-team or senior-reserve appearance."
   },
+  "development_design": {
+    "checked_at": "2026-12-13",
+    "scope_note": {
+      "zh": "比较男子青少年与成年过渡体系：欧洲以 2026/27、日本以 2026 年度规则为主，日本新 U21 联赛为 2026/27；地方或历史例子另标。“英国”在此限定为英格兰，不代指其他英国足协。U 标签按各协会赛季和出生日期界线划分，不等于比赛当天实岁。制度核查日期不代表下方球员资料全部重新核查。",
+      "en": "A comparison of boys' youth football and senior transitions: mainly 2026/27 European rules and 2026 Japanese rules, with Japan's new U21 league covering 2026/27. Regional and historical examples are identified separately. England does not represent the other UK associations. U labels follow each association's seasonal birth-date cut-offs, not age on matchday. This rules review does not refresh every player record below."
+    },
+    "summary": {
+      "zh": "西班牙的特色不只是 U19 有三个年龄段，而是把年龄窗口、竞赛水平和成年出口组合起来：同龄球员可以踢不同级别，青年球员可按资格上调，成年 B/C 队再与独立俱乐部的一线队比赛。它给成长速度不同的球员提供多条路径，但不会自动保证出场时间或职业合同。",
+      "en": "Spain's distinctive feature is not just a three-cohort U19 category. It combines an age window, several competitive levels and routes into senior football: peers can play at different levels, eligible youngsters can play up, and senior B/C teams face independent clubs' first teams. This offers different development routes, but guarantees neither minutes nor a professional contract."
+    },
+    "counterpoint": {
+      "zh": "“三年试错期”是对制度效果的分析，不是已核实的官方创制动机，也不是只有混龄才能做到。U17→U18→U19 的单岁联赛同样可以连续培养三年；真正的区别在于能否调整难度、保住比赛机会，以及超龄后是否还有成年或业余出口。年龄资格不等于俱乐部必须留人。",
+      "en": "A 'three-year trial-and-error window' is an interpretation of the effects, not a verified statement of the original legislative intent or something only mixed-age football can offer. Consecutive U17, U18 and U19 competitions can also provide three years. The decisive questions are adjustable difficulty, sustained playing opportunities and senior or amateur routes after ageing out. Eligibility does not oblige a club to retain a player."
+    },
+    "principles": [
+      {
+        "id": "three-year-window",
+        "title": {
+          "zh": "三年年龄带：延后定型，不是延后三年再筛选",
+          "en": "Three cohorts: more time to develop, not three years without selection"
+        },
+        "rule": {
+          "zh": "RFEF 的 Juvenil 注册年龄带为连续三季。2026/27 荣誉联赛允许 2008、2009、2010 年出生及符合跨龄资格的更小球员；不是只有当季 19 岁者。Infantil、Cadete 的基础年龄带各两年，地方联赛仍可拆成 S13、S14 等单岁组。",
+          "en": "RFEF's Juvenil age band lasts three seasons. The 2026/27 honour league admits players born in 2008, 2009, 2010 and eligible younger players, not just players turning 19. Infantil and Cadete each cover two birth years, while regional competitions may split them into single-year groups such as S13 and S14."
+        },
+        "benefit": {
+          "zh": "球员可以在同一年龄框架内，从适应者逐步成为承担责任的主力。比如第一季先在较低级青年队稳定出场，第二季尝试更高强度，第三季争取成年机会；这是可能路径，不是统一课程表。伤后恢复、技术型或晚熟球员因此多一种调整节奏的空间。",
+          "en": "Within one eligibility framework, a newcomer can grow into a player carrying more responsibility. One possible route is regular lower-level youth minutes in year one, a tougher level in year two and senior opportunities in year three; this is an illustration, not a prescribed syllabus. It leaves room to adjust the pace for injury recovery, technical development or later maturation."
+        },
+        "risk": {
+          "zh": "三届球员也会争同一支队的名额，荣誉联赛每队最多 25 个注册席位。第一年可能面对大两三岁的对手；到了第三年也不保证体能占优。混龄本身不能消除早熟偏好，若一直坐替补，三年资格并没有变成三年培养。",
+          "en": "Three cohorts also compete for the same places; an honour-league squad has at most 25 licences. First-year players may face opponents two or almost three years older, and being in the oldest cohort still does not guarantee a physical advantage. Mixed ages do not remove maturity bias. Three eligible seasons spent on the bench are not three seasons of development."
+        },
+        "source_ids": ["rfef-competition", "rfef-juvenil", "fcf-competition"]
+      },
+      {
+        "id": "levels-and-pressure",
+        "title": {
+          "zh": "多级青年联赛：让比赛难度可调，也把成绩压力带进青训",
+          "en": "Youth divisions: adjustable difficulty with real result pressure"
+        },
+        "rule": {
+          "zh": "Juvenil 有荣誉联赛、全国二级和自治区层级。荣誉联赛分七个地区组打主客场双循环，并与下级联赛升降；不是全国所有球队每周长途交锋。Juvenil A/B/C 是俱乐部队伍顺位，不是法定 U19/U18/U17 标签，也不要求每家俱乐部都有三队。",
+          "en": "Juvenil includes the honour league, Liga Nacional and regional levels. The honour league uses seven geographical groups with home-and-away fixtures and promotion/relegation links, rather than sending every team across the country each week. Juvenil A/B/C denote club teams, not statutory U19/U18/U17 labels; clubs are not all required to operate three youth teams."
+        },
+        "benefit": {
+          "zh": "年龄解决“和谁大致同阶段”，分级解决“这周适合多难的对手”。地区化让经常比赛更可负担，多个级别让未进豪门青年 A 队的球员仍能在其他青年队、独立俱乐部及后续成年队继续踢球，而非一次选拔就决定是否离开足球。",
+          "en": "Age bands broadly group development stages; divisions calibrate the challenge. Regionalisation makes frequent matches more affordable. Multiple levels let players who miss an elite Juvenil A squad continue with other youth teams, independent clubs and later senior teams instead of making one selection decision the end of their football."
+        },
+        "risk": {
+          "zh": "升级和保级可能诱使教练优先用成熟、少犯错的球员。升降的是球队参赛资格，不是每名球员：一届球员争取到的级别，常由下一届继承。因此不能把青年队排名直接当作培养质量，也不能把球队降级等同于球员退步。",
+          "en": "Promotion and survival can encourage coaches to favour mature, low-error players. League status belongs to the team, not to each player: the next cohort often inherits the level earned by its predecessors. Youth standings are therefore not a direct measure of development quality, and team relegation does not prove an individual has regressed."
+        },
+        "source_ids": ["rfef-juvenil", "fcf-competition", "dfb-nachwuchs"]
+      },
+      {
+        "id": "playing-up",
+        "title": {
+          "zh": "上调与回归：让试踢不必成为一次不可逆的转轨",
+          "en": "Playing up and returning: a trial need not be an irreversible move"
+        },
+        "rule": {
+          "zh": "RFEF《竞赛规程》第 146 条允许符合条件的 23 岁以下本俱乐部下属队球员向上出场并回原队；满 15 岁的 Cadete 球员也可按规定踢 Juvenil 或更高级别。不同法人的合作附属俱乐部另适用第 145 条。注册窗口、许可证、阵容及非欧盟名额等限制仍要遵守。",
+          "en": "Article 146 of RFEF's Competition Regulations allows eligible under-23 players registered with a club's dependent teams to play up and return. Cadete players who have turned 15 may also play Juvenil or higher football under the rules. Legally affiliated clubs are governed separately by Article 145. Registration windows, licence requirements, squad rules and non-EU quotas still apply."
+        },
+        "benefit": {
+          "zh": "注册归属与某场比赛代表哪队可以分开，不必每次试踢都永久改成一线队注册。年轻球员上调后暂时踢不上，仍可能回原队积累分钟；好处来自这条可用的通道，而不只是 U19 这个名字。",
+          "en": "Registration and the team represented in a particular match can be separate: a trial need not require permanent first-team registration. A youngster who is not yet getting senior minutes may still return for regular matches. The benefit lies in this usable pathway, not merely in the U19 label."
+        },
+        "risk": {
+          "zh": "不能概括为“任何梯队都能无限上下调”。向上出场后回原注册队，与先在上队注册、再注销降到下队，是不同情形；第 147 条有相应限制。23 岁是部分流动规则的门槛，不是所有 B 队球员必须退队的统一年龄。",
+          "en": "This is not unrestricted movement between any teams. Playing up and returning to the original registration differs from deregistering from a higher team and registering below it; Article 147 imposes restrictions. Age 23 is a threshold in some movement rules, not a universal deadline for leaving a B team."
+        },
+        "source_ids": ["rfef-competition"]
+      },
+      {
+        "id": "senior-reserves",
+        "title": {
+          "zh": "成年 B/C 队：保留培养环境，换成真正的成年对手",
+          "en": "Senior B/C teams: keep the development setting, change the opposition"
+        },
+        "rule": {
+          "zh": "成年二队、三队加入成年联赛，与独立俱乐部的一线队混编，不等于 Juvenil B/C。二队可到西乙，但不能与上级队同级；上级队降入其级别时，下队须再降一级。西协甲的 25 人上限、最多 18 名超过 23 岁球员，是注册结构限制，不是保证七名年轻人出场。",
+          "en": "Senior B/C teams enter senior leagues against independent clubs' first teams; they are not Juvenil B/C. A B team can reach Segunda but cannot share a division with its superior team; if the latter drops into its division, the lower team must drop again. Primera Federacion's maximum of 25 licences, with at most 18 players over 23, regulates squad composition, not guaranteed appearances for seven youngsters."
+        },
+        "benefit": {
+          "zh": "球员能在熟悉的教练、训练方法和生活环境中，学习应对成年人的对抗、节奏与争分方式。若俱乐部设成年 C 队，它还能作为青年队与高水平 B 队之间的一步；也可直接升 B 队、一线队或去独立俱乐部，不必逐级走完。",
+          "en": "Players can learn adult physicality, tempo and result-driven football while retaining familiar coaching, methods and surroundings. Where a senior C team exists, it can bridge youth football and a stronger B team. Players can also move directly to B, the first team or an independent club; no complete step-by-step journey is mandatory."
+        },
+        "risk": {
+          "zh": "成年保级压力可能压缩试错，球队级别也未必刚好适合每个球员。一线队抽调或降级会影响下队的阵容与赛历，即使下队自身成绩不错也可能受牵连。注册满 25 人时年龄配额才意味着至少七个较年轻席位；少报人数并不自动产生七个青年名额，更不等于上场保障。",
+          "en": "Senior survival pressure can restrict experimentation, and one league level will not suit every prospect. First-team call-ups or relegation can disrupt a reserve side even when its own results are good. The age quota implies at least seven younger places only when all 25 licences are used; a smaller squad does not automatically create seven youth places, still less guaranteed minutes."
+        },
+        "source_ids": ["rfef-competition", "rfef-professional", "rfef-primera"]
+      }
+    ],
+    "comparisons": [
+      {
+        "id": "spain",
+        "country": { "zh": "西班牙", "en": "Spain" },
+        "formats": {
+          "zh": "通常在 Infantil、约 U13（进入该组时约 12 岁）转向 11 人制，不是全国每个孩子到 12 岁生日就切换。此前加泰罗尼亚主要踢 7 人，瓦伦西亚踢 8 人；具体年龄组及例外由自治区规程决定。",
+          "en": "The usual transition to 11-a-side is Infantil, around U13 and roughly age 12 on entry, not every child's 12th birthday. Younger football is mainly 7-a-side in Catalonia and 8-a-side in Valencia. Regional rules determine the precise age groups and exceptions."
+        },
+        "competition": {
+          "zh": "低龄已有分级、积分和升降的地区实例：加泰 2026/27 Alevi S12 的 Preferent、Primera 等层级明确升降。但同区 S7/S8 是单一级别按地域、水平分组；瓦伦西亚部分 F8 赛制先分级再重组。不能写成“西班牙所有低龄组都有赛季升降级”。",
+          "en": "Some young age groups have divisions, tables and promotion/relegation: Catalonia's 2026/27 Alevi S12 links Preferent, Primera and lower levels. But its S7/S8 use a single category grouped by location and ability, while parts of Valencia's F8 programme use grading and regrouping. Not every Spanish children's competition has season-to-season promotion/relegation."
+        },
+        "youth": {
+          "zh": "Juvenil 是三出生年窗口，内部再分竞赛水平；荣誉联赛有升降级。资格允许时可以跨级出场，不是非要等到青年组最后一年才接触成年队。",
+          "en": "Juvenil provides a three-birth-year window with separate competitive levels. The honour league has promotion/relegation. Eligible players can play up before their final youth season."
+        },
+        "reserves": {
+          "zh": "成年 B/C 队在同一成年金字塔中比赛，二队最高可到第 2 级西乙。B 队须低于一线队，C 队如存在也须低于 B 队；这些队名不等于全国统一的 U21、U23 赛事，也不是每家俱乐部都有 C 队。",
+          "en": "Senior B/C teams play within the senior pyramid, with B teams able to reach second-tier Segunda. B must remain below the first team, and C below B where it exists. These names do not denote a nationwide U21/U23 league, and not every club operates a C team."
+        },
+        "tradeoff": {
+          "zh": "较早进入大场、混龄和成年结果压力，适合按水平寻找连续比赛；代价是教练的保级目标可能与个体试错冲突，晚熟者需要真实分钟而非仅被保留注册。",
+          "en": "Earlier full-pitch, mixed-age and senior result pressure offers a continuous competitive pathway. The trade-off is a possible conflict between survival and individual experimentation: later developers need real minutes, not just a retained licence."
+        },
+        "format_source_ids": ["rfef-competition", "fcf-competition", "ffcv-f8"],
+        "pathway_source_ids": ["rfef-competition", "rfef-juvenil", "rfef-professional"]
+      },
+      {
+        "id": "germany",
+        "country": { "zh": "德国", "en": "Germany" },
+        "formats": {
+          "zh": "U6/U7 以 2、3 人制，U8/U9 以 3、5 人制，U10/U11 以 5、7 人制为主。D-Jugend（U12/U13）通常 9 人，规程也列 8 人方案；C-Jugend（U14/U15）开始常见 11 人。地方小场与 U13 特别赛仍有例外。",
+          "en": "U6/U7 mainly use 2v2 or 3v3, U8/U9 use 3v3 or 5v5, and U10/U11 use 5v5 or 7v7. D-Jugend (U12/U13) usually use 9-a-side, with an 8-a-side option in the regulations; 11-a-side is common from C-Jugend (U14/U15). Local small-sided formats and special U13 rounds remain possible."
+        },
+        "competition": {
+          "zh": "2024/25 起儿童足球改革全国实施；G/F 年龄组不设全年冠军联赛，采用活动日和轮换。单场仍分胜负，可按结果在当天上移、下移球场匹配对手；这不是跨赛季升降级。不能把这项规则扩写成所有德国 U 系列都没有排名或升降。",
+          "en": "The children's reform became nationwide in 2024/25. G/F age groups use festivals and rotation rather than a season-long championship. Games still have winners and losers, with movement between pitches to match ability during the day; that is not seasonal promotion/relegation. The rule does not abolish standings or promotion throughout all German youth football."
+        },
+        "youth": {
+          "zh": "A-Jugend（U18/U19）和 B-Jugend（U16/U17）各为两年年龄带。新版 U17/U19 Nachwuchsliga 先区域预赛，再分 Liga A/B；认证青训中心保留参赛资格，非青训中心球队仍须按成绩取得或保住资格，并非所有球队都获保护。",
+          "en": "A-Jugend (U18/U19) and B-Jugend (U16/U17) each span two birth years. The new U17/U19 Nachwuchsliga moves from regional preliminary groups into Liga A/B. Licensed development centres retain eligibility; clubs without a centre must still qualify or retain their place through results. Protection does not apply equally to all teams."
+        },
+        "reserves": {
+          "zh": "二队也与独立成年队混赛，顶级职业俱乐部二队可到第 3 级德丙，不能升德乙。上级队降级可能牵动二队；例如一线队降入德丙，其二队不能留在德丙，按 DFB 说明须退出到允许的更低级别。",
+          "en": "Second teams also face independent senior clubs. Reserves of Bundesliga/2. Bundesliga clubs can reach third-tier 3. Liga, not 2. Bundesliga. Parent-team relegation can affect them: if the first team drops into 3. Liga, its reserve cannot stay there and must move to a permitted lower level under DFB rules."
+        },
+        "tradeoff": {
+          "zh": "把“青少年阶段保护试错”和“成年阶段接受真实联赛压力”拆开。DFB 明确希望减少教练因保级而保守用人的压力；但青训中心的席位保障也意味着体系内外球队的竞争条件不同。",
+          "en": "Germany separates protected youth experimentation from senior league pressure. DFB explicitly aims to reduce survival-driven conservative coaching. Guaranteed places for development centres, however, also create different competitive conditions for clubs inside and outside that structure."
+        },
+        "format_source_ids": ["dfb-children", "dfb-youth-rules"],
+        "pathway_source_ids": ["dfb-youth-rules", "dfb-nachwuchs", "dfb-reserves"]
+      },
+      {
+        "id": "england",
+        "country": { "zh": "英格兰", "en": "England" },
+        "formats": {
+          "zh": "2026/27 FutureFit 草根框架：U7 为 3 人，U8/U9 为 5 人，U10/U11 为 7 人，U12/U13 为 9 人，U14 起 11 人。不要沿用旧制“U13 起 11 人”，也不要直接把草根手册当作每项职业学院赛事的规则。",
+          "en": "The 2026/27 FutureFit grassroots pathway uses 3v3 at U7, 5v5 at U8/U9, 7v7 at U10/U11, 9v9 at U12/U13 and 11v11 from U14. The former U13 starting point is outdated. Grassroots guidance should not automatically be applied to every professional academy competition."
+        },
+        "competition": {
+          "zh": "FA 手册规定 U7–U11 不打全年联赛；U8–U11 每季可参加最多三个短期奖杯赛事，并可公布该赛事结果。减少的是长期积分榜和保级压力，不是禁止赢球、输球或举办赛事。",
+          "en": "The FA handbook excludes season-long leagues at U7–U11. U8–U11 may enter up to three short trophy events each season and publish those results. This removes long-term table and survival pressure, not winning, losing or organised competition."
+        },
+        "youth": {
+          "zh": "职业学院常见 U18→U21 的发展通道。U18 Premier League 与 PL2 的参赛资格与学院认证类别有关，不是英超一线队席位的简单复制；低级别一线队俱乐部的一级学院也可以参加。",
+          "en": "A common academy pathway is U18 to U21. Entry to the U18 Premier League and PL2 is linked to academy category, not simply membership of the senior Premier League; Category One academies whose first teams play lower down can participate."
+        },
+        "reserves": {
+          "zh": "PL2 是独立 U21 发展联赛，不在成年升降级金字塔里。自 2023/24 改为单一组别并取消降级，仍有积分榜和争冠淘汰赛。青年队也可受邀参加 EFL Trophy 对阵成年队，球员还可租借；不能因此说英格兰预备队完全不踢成年对手。",
+          "en": "PL2 is a separate U21 development competition, outside the senior promotion pyramid. Since 2023/24 it has used one division without relegation, but retains standings and title playoffs. Invited academy teams can face senior sides in the EFL Trophy, and players can go on loan; reserve development is not wholly isolated from adult opposition."
+        },
+        "tradeoff": {
+          "zh": "延长小场阶段、保护学院队伍的参赛资格，利于围绕个人目标安排比赛。代价是青年队成绩不能直接检验成年联赛适应性，通常还需通过租借、杯赛或一线队机会补上这一环。",
+          "en": "Longer small-sided development and protected academy competition access can support individual plans. Youth results alone do not establish readiness for senior leagues; loans, cups and first-team opportunities often supply that missing test."
+        },
+        "format_source_ids": ["fa-futurefit", "fa-mini"],
+        "pathway_source_ids": ["pl-u18", "pl2", "pl-efl"]
+      },
+      {
+        "id": "france",
+        "country": { "zh": "法国", "en": "France" },
+        "formats": {
+          "zh": "U12/U13 常见 8 人制，之后进入 11 人制；不是全国绝对到 U14 才能踢大场。Var 区 2026/27 同时发布 U12/U13 八人指南和 U13 十一人专项指南，正好说明普通路径与地区例外需要分开。",
+          "en": "U12/U13 commonly play 8-a-side before moving to 11-a-side, but U14 is not an absolute nationwide minimum. For 2026/27, the Var district publishes both an 8-a-side U12/U13 guide and a separate 11-a-side U13 guide, illustrating the distinction between the usual pathway and regional exceptions."
+        },
+        "competition": {
+          "zh": "低龄有活动赛、分阶段与按水平分组，不能一概说全法国没有排名。明确的无榜实例是索恩-卢瓦尔 2024/25 U11 第三阶段：不制作、不公布排名；这是有赛季范围的地区例子，不是全国 2026/27 的统一禁令。",
+          "en": "Young age groups use festivals, phases and ability groups, but France cannot be described as having no youth standings everywhere. A specific no-table example is Saone-et-Loire's third U11 phase in 2024/25, where no ranking was produced or published. That is a dated regional example, not a nationwide 2026/27 prohibition."
+        },
+        "youth": {
+          "zh": "全国青年赛事设 U17 与 U19，U19 常规覆盖 U18/U19，较小球员另依跨龄资格。全国组与地区通道按竞技资格衔接，不是德国那种青训中心自动保留席位的模式；不能把“U19”误解为只培养一个出生年。",
+          "en": "National youth competitions include U17 and U19. U19 normally covers U18/U19, with younger players subject to playing-up eligibility. National and regional pathways use sporting qualification, rather than Germany's guaranteed development-centre places. U19 does not mean development is limited to one birth year."
+        },
+        "reserves": {
+          "zh": "预备队同样进入成年低级别联赛。2026/27 第四级已名为 National 1（原 National 2），其中有洛里昂、特鲁瓦预备队；不要误当第三级。另有面向 U18–U23 的 Challenge Espoirs 补充发展比赛，2026/27 为第三届，不等于已用它取代所有成年预备队赛事。",
+          "en": "Reserve teams also enter lower senior leagues. In 2026/27 the fourth tier is named National 1 (formerly National 2), including Lorient and Troyes reserves; it should not be mistaken for the third tier. The U18–U23 Challenge Espoirs adds development matches and reaches its third edition in 2026/27; it has not replaced all senior reserve competition."
+        },
+        "tradeoff": {
+          "zh": "把低龄小场培养、青年全国联赛、成年预备队与额外发展赛叠加使用。成年检验与补充分钟可以兼得，但不同俱乐部实际选用的路径、队伍级别和机会不一致，不能只看“在法国青训”就判断训练与比赛质量。",
+          "en": "France combines small-sided childhood football, national youth leagues, senior reserves and additional development games. Adult testing and supplementary minutes can coexist, but the route, level and opportunities differ by club; an academy label alone does not establish training or match quality."
+        },
+        "format_source_ids": ["fff-u13-small", "fff-u13-eleven", "fff-u11-example"],
+        "pathway_source_ids": ["fff-national", "fff-n1", "fff-espoirs"]
+      },
+      {
+        "id": "japan",
+        "country": { "zh": "日本", "en": "Japan" },
+        "formats": {
+          "zh": "小学 U12 以 8 人制为主要正式赛形式，2026 全国 U12 选手权也是 8 人；进入初中阶段的 U15 主干赛事为 11 人制，通常约 12 岁升初中时进入这一阶段，不是等到 15 岁才踢大场。日本学年年龄界线也不能直接套用欧洲 U 标签。",
+          "en": "Eight-a-side is the main formal U12 format, including the 2026 national championship. The junior-high U15 pathway uses 11-a-side, usually entered around age 12 on starting junior high, not only on turning 15. Japanese school-year cut-offs cannot simply be equated with European U labels."
+        },
+        "competition": {
+          "zh": "U12 既有常态联赛，也有全国冠军赛；全国赛要求球队参加 U12 联赛，并设积分小组赛和淘汰赛。东京 2026 T1/T2/T3 与基层联赛有升降，是明确的地方实例；不能说日本小学足球都不计分、没有升降，也不能把东京细则推广到全国。",
+          "en": "U12 has ongoing leagues and a national championship. National entrants must participate in a U12 league; the finals use group standings and knockouts. Tokyo's 2026 T1/T2/T3 and local leagues provide a concrete promotion/relegation example. Neither 'no competitive tables in Japanese primary football' nor a nationwide application of Tokyo's rules is accurate."
+        },
+        "youth": {
+          "zh": "主干是 U12→U15→U18，初中与高中阶段通常各覆盖三学年，不是单一出生年。U15 有地区联赛与学校、俱乐部共有的全国锦标赛；U18 高圆宫联赛把高中与俱乐部梯队混编，都道府县、九地区 Prince 与全国 Premier 之间有升降。高中杯、俱乐部青年锦标赛则分轨。",
+          "en": "The main pathway is U12 to U15 to U18, with junior-high and high-school stages usually spanning three school years each, not one birth year. U15 has regional leagues and a shared school/club national championship. At U18, Takamado mixes schools and academies through prefectural leagues, nine regional Prince Leagues and national Premier, with promotion links. School cups and club-youth championships remain separate."
+        },
+        "reserves": {
+          "zh": "18 岁后可进入职业队、大学等路径，大学联赛不直接升入 J 联赛。2026/27 新设独立 U21 J.League，首届 11 家俱乐部参加，补充 19–21 岁的比赛环境；允许规定范围的超龄球员。它不是西班牙式 B/C 队进入成年金字塔，也不等于所有 J 俱乐部都已具备同样的过渡配置。",
+          "en": "After 18, routes include professional clubs and university; university leagues do not promote directly into the J.League. The separate U21 J.League starts in 2026/27 with 11 clubs to improve post-youth opportunities, allowing specified over-age players. It is not the Spanish B/C-team senior-pyramid model, nor does every J club yet have the same transition provision."
+        },
+        "tradeoff": {
+          "zh": "不是俱乐部青训不完整，而是让学校也能承接人才、参与高水平青年竞赛，并让大学延长成长窗口。代价是校队也有成绩和选拔压力；校园阶段有比赛，不代表转入职业队后仍有足够分钟。新 U21 正是在补这个过渡环节。",
+          "en": "The difference is not an absent club-youth structure: schools also retain talent in strong youth competition, and university can extend the development window. School teams still face selection and result pressure, while regular student football does not guarantee minutes after turning professional. The new U21 league addresses that transition."
+        },
+        "format_source_ids": ["jfa-u12", "tokyo-u12", "jfa-u15"],
+        "pathway_source_ids": ["jfa-categories", "jfa-u18", "jfa-club-u18", "jfa-university", "jleague-u21", "jleague-u21-entry"]
+      }
+    ],
+    "japan_pathway": {
+      "boundary": {
+        "zh": "高中、大学赛事是职业人才培养通道的重要组成部分，但不是 J 联赛的升降级下级。JFA 将高中年龄段列为第 2 种，大学与一般成年队列为第 1 种；“种”是注册类别，不是职业联赛级别。大学联赛有自己的升降：2026 年帝京、樱美林升的是关东大学三部，不是 J3。若学校另设队参加社会人联赛，须按那支队的实际资格另看，不能与大学联赛混算。",
+        "en": "School and university competitions are important professional-talent pathways, not lower divisions in the J.League promotion system. JFA places high-school-age teams in Category 2 and university/general senior teams in Category 1; these are registration categories, not league tiers. Teikyo and J. F. Oberlin earned promotion to Kanto university Division 3 in 2026, not J3. Any separately registered school-affiliated team in an open senior league must be classified by that team's actual eligibility, not conflated with the university league."
+      },
+      "shared_competitions": {
+        "zh": "高中队与俱乐部 U18 能在同一个高圆宫联赛里长期交手、升降级，2026 Premier 为东西各 12 队、每队 22 轮；同时分别参加高中选手权、俱乐部青年锦标赛。大学另有地区联赛、全日本大学选手权和总理大臣杯。不是“学校只有淘汰赛、俱乐部才有联赛”，也不是所有这些赛事都混成一条成年金字塔。",
+        "en": "School teams and club U18s share sustained league competition and promotion/relegation in Takamado: the 2026 Premier has two 12-team sections and 22 matches per team. They also have separate school and club-youth championships. Universities have regional leagues, the national university championship and Prime Minister's Cup. Schools do not play only knockouts, and these competitions do not all form one senior pyramid."
+      },
+      "bridges": {
+        "zh": "球员与球队走的是不同通道：符合条件的高中或大学球员经 JFA“特别指定”认定，可保留学校注册而为 J 俱乐部参加规定赛事；通常要求职业加盟内定，并有国籍或非外援认定等条件，不是所有学生自动享有。大学队也能经资格赛进入天皇杯；2026 专修大学在县代表决赛击败 J3 相模原，就是杯赛交汇，不是大学联赛升入 J3。",
+        "en": "Players and teams use different bridges. Eligible school or university players recognised under JFA's special-designated system can retain school registration while playing specified matches for a J club. Recognition normally requires an agreed future professional move and Japanese/non-foreign-player eligibility, among other conditions; it is not automatic for students. Universities can also qualify for the Emperor's Cup: Senshu beat J3 side SC Sagamihara in a 2026 prefectural representative final, a cup crossover rather than promotion into J3."
+      },
+      "assessment": {
+        "zh": "按年龄覆盖、常态联赛、多级升降和专项杯赛看，日本俱乐部青年赛事有完整主干；不能仅凭它没有普遍复制西班牙成年 B/C 队，就说青训赛事不完整。大学通常又提供约四年学生阶段的成长空间，但入队、出场、学业质量和职业合同均不获保证。日本用学校、大学及新增 U21 分担一部分过渡功能，西班牙则更多依靠俱乐部内部与成年联赛相接的梯队。",
+        "en": "In age coverage, regular leagues, promotion levels and dedicated cups, Japan has a substantial club-youth structure. Not widely reproducing Spain's senior B/C model does not make it incomplete. University commonly adds roughly four student years, without guaranteeing selection, minutes, educational quality or a professional contract. Schools, universities and the new U21 league share some transition functions that Spain more often assigns to club teams connected to senior leagues."
+      },
+      "cohort_example": {
+        "zh": "一个与“三年试错”相关的细节：东京 2026 年度 U12 三部升级赛，规定由该年的 U11 球员争取下一年度 U12 席位。这样至少在这一入口，争资格与享受资格更接近同一届球员，而非全由毕业届替下一届争。前一句是规则，后一层培养效果是分析；不能推广为日本所有升降赛都这样设计。",
+        "en": "A useful cohort-design detail: Tokyo's 2026 U12 Division 3 promotion competition uses that year's U11 players to contest next year's U12 places. At this entry point, the cohort earning access is therefore closer to the cohort benefiting from it, rather than a graduating group earning places for successors. The eligibility rule is documented; the developmental effect is analysis, not a claim about every Japanese promotion competition."
+      },
+      "source_ids": ["jfa-categories", "jfa-u18", "jfa-club-u18", "jfa-university", "jufa-promotion", "jfa-designated", "jfa-emperors-cup", "jleague-u21", "tokyo-u12"]
+    },
+    "format_analysis": {
+      "zh": "机制分析：更早踢 11 人，有利于较早学习大空间、位置与整体配合，但也可能放大速度、力量和跑动能力差距，减少部分孩子的触球。延长小场阶段，是用更多触球、决策和轮换机会换取较晚的完整大场适应。比赛人数、是否记分、是否公布榜单、是否跨季升降，是四个不同的选择；没有全年升降级不等于没有竞争。",
+      "en": "Mechanism analysis: earlier 11-a-side introduces larger spaces, positions and team relationships sooner, but may amplify differences in speed, strength and running capacity while reducing some children's involvement. A longer small-sided phase prioritises touches, decisions and rotation before the full-pitch transition. Team size, scorekeeping, published tables and seasonal promotion/relegation are separate choices; no seasonal relegation does not mean no competition."
+    },
+    "conclusion": {
+      "zh": "看一套青训制度，关键不是“越早成人化越好”或“保护越久越好”，而是谁承受哪一种压力：孩子可以承受一场球的胜负，教练却不一定需要为全年保级牺牲培养。三年年龄带、免降级和成年二队都是工具。判断是否真正惠及球员，要看合适难度的实际分钟、能否上调后回归，以及落选后能否继续踢业余足球并兼顾教育，而不是只看梯队名气或一届成绩。",
+      "en": "The key is not simply earlier adult football or longer protection, but who bears which pressure. Children can experience winning and losing without coaches sacrificing development to a season-long survival battle. Three-year age bands, protection from relegation and senior reserves are tools. Judge their benefit through real minutes at an appropriate level, workable upward trials and returns, and routes to keep playing amateur football alongside education after deselection, not academy prestige or one cohort's results."
+    },
+    "sources": [
+      {
+        "id": "rfef-competition",
+        "label": { "zh": "RFEF《竞赛规程》", "en": "RFEF Competition Regulations" },
+        "url": "https://rfef.es/sites/default/files/pdf/circulares/Circular_34___Reglamento.pdf",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "2025 年 11 月公布版本；第 41–43、59、75、145–149 条：球队关系、年龄与许可、注册约束及上调限制。三年窗口的培养收益为本站分析，不作为官方动机引用。",
+          "en": "November 2025 publication; Articles 41–43, 59, 75 and 145–149 cover team relationships, age/licence categories, registration commitments and movement restrictions. Development benefits attributed to the three-year window are analysis, not a quotation of official intent."
+        }
+      },
+      {
+        "id": "rfef-juvenil",
+        "label": { "zh": "RFEF 2026/27 荣誉联赛规程", "en": "RFEF 2026/27 Juvenil honour-league rules" },
+        "url": "https://rfef.es/sites/default/files/2026-06/1._CNL_DHJ_y_Copa_de_Campeones.pdf",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "七个小组、双循环、升降级及冠军杯；第 20–21 条列出生年和每队最多 25 个许可。地区特殊升降条款不能简化为所有组完全相同。",
+          "en": "Seven groups, home-and-away matches, promotion/relegation and Copa de Campeones; Articles 20–21 give birth years and the maximum of 25 licences. Territorial exceptions prevent treating every group's relegation rules as identical."
+        }
+      },
+      {
+        "id": "rfef-professional",
+        "label": { "zh": "RFEF 2026/27 西甲、西乙规程", "en": "RFEF 2026/27 Primera and Segunda rules" },
+        "url": "https://rfef.es/sites/default/files/2026-06/1._CNL_Primera_y_Segunda_Division.pdf",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "二队可在西乙，但不能升入西甲或与上级队同级；保留符合条件的下属队球员代表一线队出场的规则。",
+          "en": "Reserves can compete in Segunda but cannot enter Primera or share a division with their superior team; eligible dependent-team players may represent the first team."
+        }
+      },
+      {
+        "id": "rfef-primera",
+        "label": { "zh": "RFEF 2026/27 西协甲规程", "en": "RFEF 2026/27 Primera Federacion rules" },
+        "url": "https://rfef.es/sites/default/files/2026-06/2._CNL_Primera_Federacion_FINAL.pdf",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "第 11 条为附属队层级限制；第 22 条为 25 个许可上限及超过 23 岁者最多 18 人。并未保证七名青年球员上场。",
+          "en": "Article 11 covers affiliated/dependent teams; Article 22 caps licences at 25 and players over 23 at 18. It does not guarantee appearances for seven young players."
+        }
+      },
+      {
+        "id": "fcf-competition",
+        "label": { "zh": "加泰足协 2026/27 竞赛计划", "en": "Catalan FA 2026/27 competition plan" },
+        "url": "https://files.fcf.cat/doc_assemblea/2026/PlaGeneralactuacio.pdf",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "男子 11 人与 7 人部分：Infantil 单岁组、Alevi S11/S12 和 Benjami 多级赛，以及 S7/S8 单一级别。Alevi 的升降不能推广到所有低龄组。",
+          "en": "Men's 11- and 7-a-side sections: single-year Infantil groups, multi-division Alevi S11/S12 and Benjami, and single-category S7/S8. Alevi promotion/relegation cannot be generalised to every younger age group."
+        }
+      },
+      {
+        "id": "ffcv-f8",
+        "label": { "zh": "瓦伦西亚足协 2026/27 第 27 号通函", "en": "Valencian FA Circular 27, 2026/27" },
+        "url": "https://ffcv.es/wp/wp-content/uploads/2026/09/Circular-27-Competiciones-F8-2627-v3.0-publicada.pdf",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "Alevin、Benjamin、Prebenjamin 八人制；部分组别先资格阶段、再按水平重组。直连失败，本次核对的是官方 PDF 的搜索索引文本。",
+          "en": "Eight-a-side Alevin, Benjamin and Prebenjamin, including formats with grading followed by regrouping. Direct retrieval failed; this review used the official PDF's indexed text."
+        }
+      },
+      {
+        "id": "dfb-children",
+        "label": { "zh": "DFB 儿童足球改革说明", "en": "DFB children's football reform" },
+        "url": "https://www.dfb.de/mehr-fussball/kinderfussball",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "2024/25 起实施；G/F 不设冠军联赛，活动内按胜负移动球场；G/F/E 的人数、轮换和多触球目标。无全年冠军联赛的表述须保留年龄范围。",
+          "en": "Effective from 2024/25: no season championship at G/F, movement between festival pitches, G/F/E formats, rotation and the aim of more touches. The age scope of the no-championship provision must be retained."
+        }
+      },
+      {
+        "id": "dfb-youth-rules",
+        "label": { "zh": "DFB 青年规程（2026-11-30）", "en": "DFB Youth Regulations, 30 November 2026" },
+        "url": "https://assets.dfb.de/uploads/000/342/154/original_Heft_08_Jugendordnung_20261130.pdf?1796828616",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "第 5 条年龄带、第 8a 条场地与人数、附录 IV 和 VI：D 组小场与 U13 特别赛的例外。",
+          "en": "Section 5 age bands, Section 8a pitches/team sizes and Appendices IV/VI: reduced-pitch D-Jugend and exceptions for special U13 rounds."
+        }
+      },
+      {
+        "id": "dfb-nachwuchs",
+        "label": { "zh": "DFB U17/U19 新青年联赛问答", "en": "DFB U17/U19 Nachwuchsliga FAQ" },
+        "url": "https://www.dfb.de/turniere/maenner/nachwuchsligen",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "2024/25 起替代旧青年德甲；青训中心长期资格、非中心球队竞技资格、Liga A/B 及减少保级压力的官方理由。",
+          "en": "Replaces the old youth Bundesligen from 2024/25; permanent development-centre eligibility, sporting qualification for other clubs, Liga A/B and the stated rationale for reducing survival pressure."
+        }
+      },
+      {
+        "id": "dfb-reserves",
+        "label": { "zh": "DFB：二队可以在哪些联赛比赛", "en": "DFB: where second teams may compete" },
+        "url": "https://www.dfb.de/news/detail/wo-duerfen-zweite-mannschaften-spielen-das-ist-zu-beachten-144294/",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "2026-04-13 官方说明：职业俱乐部二队的德丙资格，以及一线队降入德丙时二队须降至 Oberliga 的特殊限制。",
+          "en": "Official explanation dated 13 April 2026: reserve eligibility for 3. Liga and the special requirement to drop to Oberliga if the first team enters 3. Liga."
+        }
+      },
+      {
+        "id": "fa-futurefit",
+        "label": { "zh": "英足总 FutureFit 2026/27", "en": "The FA FutureFit 2026/27" },
+        "url": "https://futurefit.englandfootball.com/futurefit/index.html",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "从 2026/27 实施的草根改革：U7 引入 3 人制，小场阶段延长，11 人制推至 U14。",
+          "en": "Grassroots changes effective in 2026/27: 3v3 at U7, a longer small-sided pathway and 11v11 from U14."
+        }
+      },
+      {
+        "id": "fa-mini",
+        "label": { "zh": "英足总 Mini Soccer 手册 2026/27", "en": "The FA Mini Soccer Handbook 2026/27" },
+        "url": "https://harpn.s3-eu-west-2.amazonaws.com/fa/futurefit/Mini%20Soccer%20Handbook%202026-27%201.pdf",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "2026 年 8 月版，PDF 第 2、16 页：U7–U11 人数、不设全年联赛和 U8–U11 短期奖杯赛事；由 FutureFit 官方页链接。",
+          "en": "August 2026 edition, PDF pages 2 and 16: U7–U11 formats, no season-long leagues and short U8–U11 trophy events. Linked from the official FutureFit page."
+        }
+      },
+      {
+        "id": "pl-u18",
+        "label": { "zh": "英超官方：U18 联赛", "en": "Premier League: U18 competition" },
+        "url": "https://www.premierleague.com/en/premierleague-u18",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "一级学院、南北分组、全国决赛及参赛年龄；学院资格不等于一线队所处级别。",
+          "en": "Category One academies, regional groups, a national final and age eligibility; academy category is distinct from the first team's division."
+        }
+      },
+      {
+        "id": "pl2",
+        "label": { "zh": "英超官方：PL2 赛制与改革理由", "en": "Premier League: PL2 format and reform rationale" },
+        "url": "https://www.premierleague.com/en/news/58764/premier-league-2-competition-format-explained/",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "U21 发展赛；2023/24 起单一组别、取消降级，保留榜单及淘汰赛。官方明确把减少对后续届球员影响、支持培养优先作为理由。",
+          "en": "U21 development competition; a single division without relegation since 2023/24, retaining tables and playoffs. The stated rationale includes protecting future cohorts and supporting development-first decisions."
+        }
+      },
+      {
+        "id": "pl-efl",
+        "label": { "zh": "富勒姆 U21 的 2026/27 EFL Trophy 对手", "en": "Fulham U21's 2026/27 EFL Trophy opponents" },
+        "url": "https://www.premierleague.com/en/news/4676606/efl-trophy-group-stage-opponents-confirmed",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "青年队参加成年杯赛的具体实例，不代表 PL2 已并入成年联赛金字塔。",
+          "en": "A concrete example of academy participation in a senior cup, not evidence that PL2 has joined the senior league pyramid."
+        }
+      },
+      {
+        "id": "fff-u13-small",
+        "label": { "zh": "法国 Var 区 2026/27 U12/U13 指南", "en": "French Var district U12/U13 guide, 2026/27" },
+        "url": "https://var.fff.fr/wp-content/uploads/sites/66/2026/07/Guide-de-leducateur-U12-U13.pdf",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "每队 8 人、半片 11 人场地。法国地方规则实例；本次核对官方搜索索引文本，不将其推广为全国无例外规则。",
+          "en": "Eight players on half an 11-a-side pitch. A regional example checked through the official document's indexed text, not a claim of an exception-free national rule."
+        }
+      },
+      {
+        "id": "fff-u13-eleven",
+        "label": { "zh": "法国 Var 区 2026/27 U13 十一人指南", "en": "French Var district U13 11-a-side guide, 2026/27" },
+        "url": "https://var.fff.fr/wp-content/uploads/sites/66/2026/07/Guide-de-leducateur-U13-a-11.pdf",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "U13 已有 11 人制专项赛事的地区例外；本次核对官方搜索索引文本。",
+          "en": "A regional exception offering 11-a-side U13 competition, checked through the official document's indexed text."
+        }
+      },
+      {
+        "id": "fff-u11-example",
+        "label": { "zh": "法国索恩-卢瓦尔 U11 第三阶段（2024/25）", "en": "Saone-et-Loire U11 third phase, 2024/25" },
+        "url": "https://district71.fff.fr/simple/3eme-phase-u11-saison-2024-2025/",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "2025-03-07 公告明确不制作、不公布排名；只是历史地区样例。网页直连返回 403，本次依据官方页面搜索索引核对。",
+          "en": "The 7 March 2025 notice explicitly rules out producing or publishing rankings. A historical regional example only. Direct access returned 403; checked through the official page's search index."
+        }
+      },
+      {
+        "id": "fff-national",
+        "label": { "zh": "FFF 2026/27 全国赛事通用规程", "en": "FFF 2026/27 national competition regulations" },
+        "url": "https://media.fff.fr/uploads/documents/reglement-general-championnats-nationaux-2026-2027.pdf",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "全国青年组与成年组资格、预备队准入条件；直连返回 403，本次依据官方 PDF 搜索索引核对，未声称完整逐条审计。",
+          "en": "Youth/senior qualification and reserve entry conditions. Direct access returned 403; this review used the official PDF's indexed text, not a complete article-by-article audit."
+        }
+      },
+      {
+        "id": "fff-n1",
+        "label": { "zh": "FFF：2026/27 National 1 概览", "en": "FFF: National 1 in 2026/27" },
+        "url": "https://www.fff.fr/article/17188-l-abecedaire-du-n1-2026-2027.html",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "列出洛里昂、特鲁瓦预备队，升往 Ligue 3 的关系；2026/27 改名后第四级为 National 1。依据官方页面搜索索引。",
+          "en": "Identifies Lorient and Troyes reserves and the promotion link to Ligue 3; the fourth tier is named National 1 after the 2026/27 renaming. Checked through the official page's search index."
+        }
+      },
+      {
+        "id": "fff-espoirs",
+        "label": { "zh": "FFF：第三届 Challenge Espoirs", "en": "FFF: third Challenge Espoirs" },
+        "url": "https://www.fff.fr/article/17125-la-3e-edition-en-vue.html",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "2026/27 为第三届，面向 U18–U23，21 队参加；属额外过渡赛事。网页直连返回 403，核对官方页面搜索索引。",
+          "en": "The third edition in 2026/27 is for U18–U23 players with 21 entrants, as an additional transition competition. Direct access returned 403; checked through the official page's search index."
+        }
+      },
+      {
+        "id": "jfa-categories",
+        "label": { "zh": "JFA 注册与赛事类别", "en": "JFA registration and competition categories" },
+        "url": "https://www.jfa.jp/registration/player_team/tournaments.html",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "第 1 种一般/大学、第 2 种高中年龄、第 3 种初中年龄、第 4 种小学年龄。用于说明分类与校园/俱乐部关系；概览内旧冠名不作为 2026 赛事名称或细则依据。",
+          "en": "Category 1 general/university, Category 2 high-school age, Category 3 junior-high age and Category 4 primary age. Used for the registration framework and school/club relationship, not to treat historical sponsor names in this overview as current 2026 rules."
+        }
+      },
+      {
+        "id": "jfa-u12",
+        "label": { "zh": "JFA 2026 全国 U12 选手权规程", "en": "JFA 2026 national U12 championship rules" },
+        "url": "https://www.jfa.jp/match/japan_u12_football_championship_2026/about.html",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "8 人制，参赛队须参加 U12 联赛，县代表进入全国赛；全国赛有积分小组与淘汰赛。不能把冠军赛资格赛与全年联赛升降级混为一谈。",
+          "en": "Eight-a-side; entrants must play in a U12 league and qualify as prefectural representatives. National finals use group standings and knockouts. Championship qualification is distinct from seasonal league promotion."
+        }
+      },
+      {
+        "id": "tokyo-u12",
+        "label": { "zh": "东京 2026 U12 T 联赛实施要项", "en": "Tokyo U12 T League regulations, 2026" },
+        "url": "https://www.tleague-u12.com/direct/fileserver/fileserver_download/file_id=1228",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "东京都足协主办；第 10–12 条规定分部联赛、2026→2027 升降及 U11 参加三部升级赛，第 14 条为 8 人。属东京地方例子，次年分组重编不推广为全国常例。",
+          "en": "Organised by the Tokyo FA. Sections 10–12 cover divisions, 2026-to-2027 promotion/relegation and U11 participation in the Division 3 entry competition; Section 14 specifies eight players. A Tokyo example, not a nationwide or permanently fixed division structure."
+        }
+      },
+      {
+        "id": "jfa-u15",
+        "label": { "zh": "JFA 2026 高圆宫 U15 规程", "en": "JFA 2026 Takamado U15 rules" },
+        "url": "https://www.jfa.jp/match/takamado_jfa_u15_2026/about.html",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "明确中学校队与俱乐部 U15 共赛，11 人制，九地区产生全国赛资格；全国阶段为淘汰赛，不误写成全国全年 U15 联赛。",
+          "en": "Explicitly combines junior-high school and club U15 teams, with 11 players and qualification through nine regions. The national stage is a knockout championship, not a season-long national U15 league."
+        }
+      },
+      {
+        "id": "jfa-u18",
+        "label": { "zh": "JFA 2026 高圆宫 U18 联赛结构", "en": "JFA 2026 Takamado U18 league structure" },
+        "url": "https://www.jfa.jp/match/takamado_jfa_u18_premier2026/about_premier.html",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "高中与 J 俱乐部梯队混编；24 队、东西各 12 队、22 轮，九地区 Prince 上接 Premier。U18 Premier 不是成年 J1。",
+          "en": "Mixed school/J-club academy competition: 24 teams in two 12-team sections, 22 matches each, with nine regional Prince Leagues feeding Premier. U18 Premier is not senior J1."
+        }
+      },
+      {
+        "id": "jfa-club-u18",
+        "label": { "zh": "JFA 2026 俱乐部青年 U18 锦标赛", "en": "JFA 2026 Club Youth U18 Championship" },
+        "url": "https://www.jfa.jp/match/club_youth_u18_2026/about.html",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "第 2 种及俱乐部青年联盟注册资格、三学年出生范围与下年龄球员条件。用于区分俱乐部专项杯赛和校队共同参加的高圆宫联赛。",
+          "en": "Category 2/club-youth association eligibility, a three-school-year birth window and younger-player conditions. Distinguishes a club-specific championship from the shared school/club Takamado leagues."
+        }
+      },
+      {
+        "id": "jfa-university",
+        "label": { "zh": "JFA 2026 全日本大学选手权", "en": "JFA 2026 All Japan University Championship" },
+        "url": "https://www.jfa.jp/match/alljapan_university_2026/about.html",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "JFA 与大学联盟主办，参赛资格由九地区大学联盟及总理大臣杯选出；独立于成年职业联赛升降体系。",
+          "en": "Organised by JFA and the university federation, with entrants from nine regional university federations and the Prime Minister's Cup; a university competition distinct from senior professional promotion."
+        }
+      },
+      {
+        "id": "jufa-promotion",
+        "label": { "zh": "关东大学联盟：2026 三部升级结果", "en": "Kanto university federation: 2026 Division 3 promotion" },
+        "url": "https://www.jufa-kanto.jp/news/detail/4357/",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "2026-12-12 确认帝京大学、樱美林大学升级关东大学三部；说明校园联赛本身有升降，但不是 J3 入会。",
+          "en": "The 12 December 2026 announcement confirms Teikyo and J. F. Oberlin's promotion into Kanto university Division 3, illustrating student-league promotion rather than J3 admission."
+        }
+      },
+      {
+        "id": "jfa-designated",
+        "label": { "zh": "JFA/J.League 特别指定球员制度", "en": "JFA/J.League special-designated player system" },
+        "url": "https://www.jfa.jp/youth_development/honor_players/index.html",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "学校原注册可保留，须获得认定；现行页含至 2027-06-30 的期限、加盟内定（推荐例外）、国籍及人数条件，并列明 J 联赛、U21 等可参加赛事。",
+          "en": "School registration can be retained after recognition. The current page includes an end date of 30 June 2027, a future professional move subject to recommendation exceptions, nationality and quota conditions, and eligibility for J.League/U21 and other specified matches."
+        }
+      },
+      {
+        "id": "jfa-emperors-cup",
+        "label": { "zh": "JFA：专修大学 2026 天皇杯参赛介绍", "en": "JFA: Senshu University in the 2026 Emperor's Cup" },
+        "url": "https://www.jfa.jp/match/emperorscup_2026/team_detail/46.html",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "大学球队通过神奈川县资格赛进入天皇杯、击败 J3 相模原的实例；参赛队页转载神奈川新闻的介绍。杯赛交汇不等于联赛隶属。",
+          "en": "An example of a university qualifying through Kanagawa's competition and beating J3 side SC Sagamihara. The official team page carries a Kanagawa Shimbun introduction; cup crossover does not imply league membership."
+        }
+      },
+      {
+        "id": "jleague-u21",
+        "label": { "zh": "J.League：新 U21 联赛的目的与规则", "en": "J.League: purpose and rules of the new U21 league" },
+        "url": "https://www.jleague.jp/special/u-21/",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "2026/27 创设，官方将 19–21 岁连续出场与比赛—训练节奏作为目标；独立分组、交流赛和排名赛，并有超龄名额，不是严格全员 U21。",
+          "en": "Introduced in 2026/27 to improve sustained match opportunities and training cycles for ages 19–21. Separate group, crossover and ranking rounds, with over-age allowances; not an exclusively under-21 squad rule."
+        }
+      },
+      {
+        "id": "jleague-u21-entry",
+        "label": { "zh": "J.League：首届 U21 分组与日期", "en": "J.League: inaugural U21 groups and dates" },
+        "url": "https://www.jleague.jp/corporate/pressrelease/article/15984",
+        "checked_at": "2026-12-13",
+        "note": {
+          "zh": "2026-06-17 公告列 EAST 六队、WEST 五队，2026 年 8 月开赛；11 队是首届范围，不等于全部 J 俱乐部参加。",
+          "en": "The 17 June 2026 announcement lists six EAST and five WEST clubs, starting in August 2026. Eleven clubs describes the inaugural field, not participation by every J club."
+        }
+      }
+    ]
+  },
   "contract_types": [
     {
       "id": "professional",
@@ -17,8 +609,8 @@
         "en": "Professional contract"
       },
       "detail": {
-        "zh": "职业运动员劳动合同，通常对应一线队或职业编制注册，可参加成年职业联赛。",
-        "en": "A professional employment contract, usually tied to first-team or senior professional registration."
+        "zh": "职业运动员劳动合同。职业身份、注册队伍和单场参赛资格是三个问题；职业合同不必只属于一线队，也不自动证明有正式出场。",
+        "en": "A professional employment contract. Professional status, the registered team and match eligibility are separate questions: a professional deal need not be a first-team deal and does not prove a competitive appearance."
       }
     },
     {
@@ -28,8 +620,8 @@
         "en": "Youth formation contract"
       },
       "detail": {
-        "zh": "梯队培训协议 / ficha juvenil。未满 18 岁的非欧盟球员通常只能签这一类，不能自动升成一线队职业合同。",
-        "en": "An academy training agreement / youth licence. Non-EU minors are usually limited to this type and it does not become a first-team professional deal by itself."
+        "zh": "此处用于青训阶段记录；培训协议、Juvenil 参赛许可证与职业劳动合同并非同一概念。J 许可默认期限及续留约束见 RFEF 第 75 条，可有放行或缩短期限等例外；三年年龄资格不是三年出场承诺。不能仅凭未满 18 岁或非欧盟身份断定合同类型。",
+        "en": "Used here for academy-stage records. A training agreement, Juvenil playing licence and professional employment contract are distinct. Article 75 governs default J-licence duration and retention, with release or shorter-term exceptions; three eligible seasons do not promise three seasons of playing time. Age under 18 or non-EU status alone cannot establish the contract type."
       }
     },
     {
@@ -52,8 +644,8 @@
         "en": "Senior professional and semi-pro leagues"
       },
       "summary": {
-        "zh": "西甲和西乙由西甲联盟运营，是仅有的两级完全职业联赛。西协甲及以下由西班牙足协体系组织；B 队通常从西协甲打起，不能与一线队同组。2021 年改制前的西乙B仍是当时第三级，西丙是当时第四级，这两级单独成层，不并进现在的西协甲或西协丙。",
-        "en": "LaLiga and Segunda are the only fully professional national tiers, run by LaLiga. Primera Federación and below sit in the RFEF system. Reserve teams usually enter at Primera Federación and cannot share a group with their first team. Before the 2021 reform, Segunda División B was the third tier and Tercera División the fourth; those historical tiers stay separate from today's Primera Federación and Tercera Federación."
+        "zh": "西甲和西乙是制度上列为职业的两级全国联赛；西协甲及以下仍可有职业球员，不能全部等同业余。成年 B/C 队按竞技资格进入成年金字塔，不是统一从西协甲起步；二队最高可到西乙，并须低于上级队所在级别。2021 年改制前的西乙B是当时第三级，西丙是第四级，历史层级单列。",
+        "en": "LaLiga and Segunda are the two nationally designated professional leagues; lower tiers can still employ professional players. Senior B/C teams enter the senior pyramid according to sporting eligibility, not a universal Primera Federacion starting point. B teams can reach Segunda but must remain below their superior team. Pre-2021 Segunda Division B was tier three and Tercera Division tier four; those historical tiers remain separate."
       },
       "layers": [
         {
@@ -64,8 +656,8 @@
             "en": "LaLiga"
           },
           "stable_structure": {
-            "zh": "西班牙顶级职业联赛，20 队。只有一线队职业合同且完成联赛注册，才可能获得西甲正式出场。",
-            "en": "Spain's top professional league, 20 clubs. Competitive appearances require a first-team professional registration."
+            "zh": "西班牙顶级职业联赛，20 队。完成一线队注册，或按规则以青年/下属队资格上调的球员，才可参加相应比赛；不要求每次出场都先改成一线队注册。签约、随队训练和正式出场仍须分开记录。",
+            "en": "Spain's top professional league, with 20 clubs. Players may qualify through first-team registration or the applicable youth/dependent-team rules; an appearance does not always require switching to first-team registration. Signing, training and competitive appearances remain separate records."
           },
           "source_url": "https://www.laliga.com/"
         },
