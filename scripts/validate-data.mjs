@@ -11,6 +11,7 @@ import {
 import { validateJsonSchemas } from "./validate-json-schemas.mjs";
 import { loadForecastInput, validateForecastInput } from "./lib/world-cup-forecast.mjs";
 import { validateBigFiveDebutForecastInput } from "./lib/big-five-debut-forecast.mjs";
+import { validateBigFiveU19Appearances } from "./lib/big-five-u19-appearances.mjs";
 import { validateSpainFootballSystem } from "./lib/spain-football-system.mjs";
 import { validateWomenFootball } from "./lib/women-football.mjs";
 
@@ -3568,6 +3569,7 @@ export async function validateData(
   await validateJsonSchemas({ includeSite: false });
   const dataset = await loadDataset();
   validateBigFiveDebutForecastInput(dataset.bigFiveDebutForecast, dataset.players);
+  validateBigFiveU19Appearances(dataset.bigFiveU19Appearances);
   const playerNameOverrides = JSON.parse(
     await fs.readFile(path.join(paths.raw, "player-name-overrides.json"), "utf8")
   );

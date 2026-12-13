@@ -27,10 +27,12 @@
 | `data/raw/women-football.json` | 女足专题：U17 女足世界杯届次、2026 中国队已赛场次、女子五大联赛和旅欧样本。 | 是 |
 | `data/raw/forecast/model.json` | 亚洲世界杯预测的国家研究指数、历史训练快照、名额假设和来源映射。 | 是 |
 | `data/raw/big-five-debut-forecast.json` | 中国球员五大联赛首秀研究盘的市场口径、模型权重、快照评分和来源。 | 是 |
+| `data/raw/big-five-u19-appearances.json` | 本赛季五大联赛联赛出场的 U19（按出生年份）球员、逐联赛完赛场次和生日补充来源。 | 是，由 `npm run sync-big-five-u19` 生成；生日补充可手工维护 |
 | `data/site/players.json` | 前端使用的球员聚合 JSON。 | 否，由脚本生成 |
 | `data/site/overview.json` | 首页和专题页使用的聚合总览。 | 否，由脚本生成 |
 | `data/site/world-cup-forecast.json` | 2030—2042 概率、区间、分档、回测、对手和敏感度输出。 | 否，由脚本生成 |
 | `data/site/big-five-debut-forecast.json` | 排阵容页使用的首秀概率、公平赔率、变化和球员展示信息。 | 否，由脚本生成 |
+| `data/site/big-five-u19-appearances.json` | 五大联赛页 U19 出场榜使用的球员行、联赛统计和年份汇总。 | 否，由脚本生成 |
 | `storage/youth-football.sqlite` | 本地 SQLite 查询库。 | 否，不提交 |
 
 ## 球员记录
@@ -336,6 +338,23 @@ loader 在内存数据中保留 `name_verification` 供质量统计使用，并�
 | `league_minutes`、`matches_available` | 统计窗口内的国内联赛分钟，以及用来做分母的已赛场次。杯赛、欧战和国家队不计入。 |
 | `minutes_basis` | `league-log`、`league-table`、`inferred-zero` 或 `missing`。缺失分钟不得推算角色。 |
 | `role_scale` | 核心 ≥75%，主力 ≥50%，轮换 ≥25%，替补为已出场但低于 25%，边缘为 0 分钟。页面按这个比例现算，不另存角色。 |
+
+## 五大联赛 U19 出场
+
+`data/raw/big-five-u19-appearances.json` 给 `big-five.html` 的 U19 出场榜使用，由 `scripts/sync-big-five-u19-appearances.mjs` 从 ESPN 比分板、比赛摘要、球队名单和球员档案生成。
+
+```bash
+npm run sync-big-five-u19 -- --as-of 2026-12-13
+```
+
+| 字段 | 含义 |
+| --- | --- |
+| `cohort.min_birth_year` | 只按出生年份截断，不看月份；2026/27 为 2007，即 2007 年及以后出生。 |
+| `competition_scope` | 固定为 `league_only`：只算五大联赛顶级联赛，杯赛、欧战和国家队不计入。 |
+| `players[]` | 一名球员在一个联赛一家俱乐部一行；赛季中转会的球员可有多行，`summary.unique_players` 按 ESPN 球员 ID 去重。 |
+| `minutes` | 按 90 分钟口径，由首发、换人和红牌时间计算，补时不计；不是官方分钟。`minutes_unresolved_matches` 记录无法确定上下场时间的场次，正常应为 0。 |
+| `birth_date_source` | `espn` 或 `transfermarkt`。ESPN 缺生日，或把出场记到同名球员档案时，必须在 `birth_date_overrides[]` 写明生日、Transfermarkt 球员 ID 和 `source_url`（可加 `nationality`、`note`），重跑同步脚本后生效；改正后早于门槛年份的球员会被剔除。 |
+| `unresolved_birth_dates[]` | 出场但没有生日的球员；非空时校验失败，不能静默剔除。 |
 
 ## 亚洲教练
 

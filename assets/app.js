@@ -49,6 +49,9 @@ const state = {
   pathwaysCountry: "China PR",
   spainPyramidFilter: "all",
   bigFiveLeague: "all",
+  bigFiveU19: null,
+  bigFiveU19League: "all",
+  bigFiveU19Year: "all",
   tournamentFilters: {
     level: "all"
   },
@@ -107,7 +110,7 @@ const UI_COPY = {
     "page.women.title": "女足专题 | 青训球员追踪站",
     "page.women.description": "查看 U17 女足世界杯届次、中国队路径，以及旅欧女足球员和女子五大联赛样本。",
     "page.big-five.title": "五大联赛中日韩一线队 | 青训球员追踪站",
-    "page.big-five.description": "按英超、西甲、意甲、德甲、法甲切换，对照中日韩一线队球员的核心、主力、轮换、替补和边缘。",
+    "page.big-five.description": "按英超、西甲、意甲、德甲、法甲切换，对照中日韩一线队球员的核心、主力、轮换、替补和边缘，并列出本赛季五大联赛出场的 U19 球员。",
     "page.coaches.title": "青训教练 | 青训球员追踪站",
     "page.coaches.description": "查看中国基层青训教练与男足 U 系列教练组、执教机构、年龄段及官方来源。",
     "page.data-center.title": "数据质量与对比 | 青训球员追踪站",
@@ -300,6 +303,36 @@ const UI_COPY = {
     "bigFive.method.substitute": "替补 <25% 且已出场",
     "bigFive.method.fringe": "边缘 = 0 分钟",
     "bigFive.method.unrated": "待核 = 没有联赛分钟",
+    "bigFive.hero.u19": "U19 出场榜",
+    "bigFiveU19.eyebrow": "U19",
+    "bigFiveU19.title": "五大联赛 U19 出场",
+    "bigFiveU19.meta": "{count} 人 · 比赛截至 {date}",
+    "bigFiveU19.leagueAria": "切换 U19 出场联赛",
+    "bigFiveU19.yearAria": "按出生年份筛选",
+    "bigFiveU19.allLeagues": "全部联赛",
+    "bigFiveU19.allYears": "全部年份",
+    "bigFiveU19.year": "{year} 年生",
+    "bigFiveU19.scope": "{season} 赛季，{year} 年及以后出生（只看年份，不看月份）的球员在五大联赛联赛中的出场；不含杯赛、欧战。分钟按 90 分钟口径，由 ESPN 首发、换人和红牌时间计算，补时不计；赛季中转会的球员按俱乐部分行。{tm} 人 ESPN 缺生日，改用 Transfermarkt。",
+    "bigFiveU19.summary.players": "球员",
+    "bigFiveU19.summary.starters": "有首发",
+    "bigFiveU19.summary.minutes500": "500 分钟+",
+    "bigFiveU19.summary.goals": "进球",
+    "bigFiveU19.col.player": "球员",
+    "bigFiveU19.col.born": "出生日期",
+    "bigFiveU19.col.nationality": "国籍",
+    "bigFiveU19.col.position": "位置",
+    "bigFiveU19.col.club": "俱乐部",
+    "bigFiveU19.col.league": "联赛",
+    "bigFiveU19.col.apps": "出场（首发）",
+    "bigFiveU19.col.minutes": "分钟",
+    "bigFiveU19.col.goals": "进球",
+    "bigFiveU19.col.assists": "助攻",
+    "bigFiveU19.tmBirth": "TM",
+    "bigFiveU19.tmBirthTitle": "生日来自 Transfermarkt",
+    "bigFiveU19.empty": "当前筛选下没有球员",
+    "bigFiveU19.unavailable": "U19 出场数据暂时无法加载",
+    "bigFiveU19.source.espn": "ESPN 比赛数据",
+    "bigFiveU19.source.tm": "Transfermarkt 生日补充",
     "overseas.europeTop.openBigFive": "打开五大联赛角色专题",
     "home.quickLinks.genbaoTitle": "根宝足球基地",
     "home.quickLinks.genbaoText": "按代际查看基地代表球员、培养路径与当前状态。",
@@ -1306,7 +1339,7 @@ const UI_COPY = {
     "page.women.title": "Women's football | Youth Player Tracking Desk",
     "page.women.description": "U-17 Women's World Cup editions, China PR's path, and Chinese players in Europe and the women's big five.",
     "page.big-five.title": "Big Five CJK first teams | Youth Player Tracking Desk",
-    "page.big-five.description": "Switch across the Premier League, La Liga, Serie A, the Bundesliga and Ligue 1 to compare Chinese, Japanese and Korean first-team roles.",
+    "page.big-five.description": "Switch across the Premier League, La Liga, Serie A, the Bundesliga and Ligue 1 to compare Chinese, Japanese and Korean first-team roles, plus every U19 player used in Big Five league matches this season.",
     "page.coaches.title": "Youth Coaches | Youth Player Tracking Desk",
     "page.coaches.description": "Explore Chinese grassroots youth coaches and men's youth national-team staffs with organizations, age groups, and source links.",
     "page.data-center.title": "Data Quality and Comparison | Youth Player Tracking Desk",
@@ -1499,6 +1532,36 @@ const UI_COPY = {
     "bigFive.method.substitute": "Substitute below 25%, but played",
     "bigFive.method.fringe": "Fringe = 0 minutes",
     "bigFive.method.unrated": "Unrated = no league minutes",
+    "bigFive.hero.u19": "U19 appearances",
+    "bigFiveU19.eyebrow": "U19",
+    "bigFiveU19.title": "U19 players in Big Five leagues",
+    "bigFiveU19.meta": "{count} players · matches through {date}",
+    "bigFiveU19.leagueAria": "Switch U19 league",
+    "bigFiveU19.yearAria": "Filter by birth year",
+    "bigFiveU19.allLeagues": "All leagues",
+    "bigFiveU19.allYears": "All years",
+    "bigFiveU19.year": "Born {year}",
+    "bigFiveU19.scope": "{season} Big Five league appearances by players born in {year} or later (birth year only, month ignored); cups and European competitions are excluded. Minutes use a 90-minute basis calculated from ESPN line-ups, substitutions and red cards, without stoppage time; players who moved mid-season get one row per club. {tm} birth dates missing on ESPN come from Transfermarkt.",
+    "bigFiveU19.summary.players": "Players",
+    "bigFiveU19.summary.starters": "Started",
+    "bigFiveU19.summary.minutes500": "500+ minutes",
+    "bigFiveU19.summary.goals": "Goals",
+    "bigFiveU19.col.player": "Player",
+    "bigFiveU19.col.born": "Born",
+    "bigFiveU19.col.nationality": "Nationality",
+    "bigFiveU19.col.position": "Position",
+    "bigFiveU19.col.club": "Club",
+    "bigFiveU19.col.league": "League",
+    "bigFiveU19.col.apps": "Apps (starts)",
+    "bigFiveU19.col.minutes": "Minutes",
+    "bigFiveU19.col.goals": "Goals",
+    "bigFiveU19.col.assists": "Assists",
+    "bigFiveU19.tmBirth": "TM",
+    "bigFiveU19.tmBirthTitle": "Birth date from Transfermarkt",
+    "bigFiveU19.empty": "No players match this filter",
+    "bigFiveU19.unavailable": "U19 appearance data could not be loaded",
+    "bigFiveU19.source.espn": "ESPN match data",
+    "bigFiveU19.source.tm": "Transfermarkt birth dates",
     "overseas.europeTop.openBigFive": "Open the Big Five role page",
     "home.quickLinks.genbaoTitle": "Genbao Football Base",
     "home.quickLinks.genbaoText": "Browse representative generations, pathways and current status.",
@@ -2901,7 +2964,17 @@ const COUNTRY_LABELS = {
     Tahiti: "塔希提",
     Turkmenistan: "土库曼斯坦",
     Ukraine: "乌克兰",
-    Yemen: "也门"
+    Yemen: "也门",
+    Albania: "阿尔巴尼亚",
+    Austria: "奥地利",
+    "Bosnia and Herzegovina": "波黑",
+    "Guinea-Bissau": "几内亚比绍",
+    "Ivory Coast": "科特迪瓦",
+    Mauritania: "毛里塔尼亚",
+    Nigeria: "尼日利亚",
+    Poland: "波兰",
+    Slovakia: "斯洛伐克",
+    Slovenia: "斯洛文尼亚"
   },
   en: {
     Australia: "Australia",
@@ -3320,7 +3393,7 @@ document.addEventListener("DOMContentLoaded", () => {
 async function boot() {
   try {
     const dataCenterPage = page === "data-center";
-    const [players, overview, meta, forecast] = await Promise.all([
+    const [players, overview, meta, forecast, bigFiveU19] = await Promise.all([
       dataCenterPage ? Promise.resolve([]) : fetchJson("./data/site/players.json"),
       dataCenterPage
         ? fetchJson("./data/site/overview.json").catch((error) => {
@@ -3336,6 +3409,12 @@ async function boot() {
         : Promise.resolve(null),
       page === "predictions"
         ? fetchJson("./data/site/world-cup-forecast.json")
+        : Promise.resolve(null),
+      page === "big-five"
+        ? fetchJson("./data/site/big-five-u19-appearances.json").catch((error) => {
+            console.error(error);
+            return null;
+          })
         : Promise.resolve(null)
     ]);
 
@@ -3343,6 +3422,7 @@ async function boot() {
     state.overview = overview;
     state.meta = meta;
     state.forecast = forecast ?? null;
+    state.bigFiveU19 = bigFiveU19 ?? null;
     state.enrichedPlayers = players.map((player) => enrichPlayer(player, overview));
 
     setActiveNavigation();
@@ -10087,6 +10167,17 @@ function getBigFiveCjkPlayers() {
 }
 
 function initializeBigFivePage() {
+  const u19Section = document.querySelector("#bigFiveU19");
+  if (u19Section && !u19Section.dataset.bound) {
+    u19Section.dataset.bound = "true";
+    u19Section.addEventListener("click", (event) => {
+      const button = event.target.closest("[data-u19-league], [data-u19-year]");
+      if (!button || !u19Section.contains(button)) return;
+      if (button.dataset.u19League) state.bigFiveU19League = button.dataset.u19League;
+      if (button.dataset.u19Year) state.bigFiveU19Year = button.dataset.u19Year;
+      renderBigFiveU19();
+    });
+  }
   const payload = getBigFiveCjkPayload();
   const requested = new URLSearchParams(window.location.search).get("league");
   const known = new Set((payload?.leagues ?? []).map((league) => league.id));
@@ -10125,6 +10216,7 @@ function renderBigFivePlayerCard(player) {
 }
 
 function renderBigFivePage() {
+  renderBigFiveU19();
   const payload = getBigFiveCjkPayload();
   const hero = document.querySelector("#bigFiveHeroStats");
   if (!payload || !hero) {
@@ -10262,6 +10354,137 @@ function renderBigFivePage() {
   if (sources) {
     sources.innerHTML = renderLinkPills(payload.sources ?? []);
   }
+}
+
+const BIG_FIVE_U19_POSITIONS = { G: "GK", D: "DEF", M: "MID", F: "FWD" };
+
+function renderBigFiveU19Tabs(items, active, attribute) {
+  return items
+    .map(
+      (item) => `
+        <button type="button" ${attribute}="${escapeHtml(item.id)}" class="${active === item.id ? "is-active" : ""}" aria-pressed="${active === item.id}">
+          ${escapeHtml(item.label)}
+        </button>
+      `
+    )
+    .join("");
+}
+
+function renderBigFiveU19() {
+  const section = document.querySelector("#bigFiveU19");
+  const tableNode = document.querySelector("#bigFiveU19Table");
+  if (!section || !tableNode) return;
+  const payload = state.bigFiveU19;
+  if (!payload) {
+    tableNode.innerHTML = `<div class="empty-inline">${escapeHtml(t("bigFiveU19.unavailable"))}</div>`;
+    return;
+  }
+
+  const leagues = payload.leagues ?? [];
+  const leagueById = new Map(leagues.map((league) => [league.id, league]));
+  const leagueName = (league) => (state.language === "en" ? league.name_en : league.name_zh);
+  const years = Object.keys(payload.summary?.birth_years ?? {}).sort();
+  if (!leagueById.has(state.bigFiveU19League)) state.bigFiveU19League = "all";
+  if (!years.includes(state.bigFiveU19Year)) state.bigFiveU19Year = "all";
+
+  const inLeague = payload.players.filter(
+    (player) => state.bigFiveU19League === "all" || player.league_id === state.bigFiveU19League
+  );
+  const visible = inLeague.filter(
+    (player) => state.bigFiveU19Year === "all" || String(player.birth_year) === state.bigFiveU19Year
+  );
+  const lastMatchDate = leagues.map((league) => league.last_match_date).filter(Boolean).sort().at(-1);
+  const countPlayers = (rows) => new Set(rows.map((player) => player.espn_athlete_id)).size;
+
+  document.querySelector("#bigFiveU19Meta").textContent = t("bigFiveU19.meta", {
+    count: countPlayers(visible),
+    date: formatDate(lastMatchDate ?? payload.checked_at)
+  });
+  document.querySelector("#bigFiveU19LeagueSwitch").innerHTML = renderBigFiveU19Tabs(
+    [
+      { id: "all", label: `${t("bigFiveU19.allLeagues")} ${countPlayers(payload.players)}` },
+      ...leagues.map((league) => ({ id: league.id, label: `${leagueName(league)} ${league.u19_players}` }))
+    ],
+    state.bigFiveU19League,
+    "data-u19-league"
+  );
+  document.querySelector("#bigFiveU19YearSwitch").innerHTML = renderBigFiveU19Tabs(
+    [
+      { id: "all", label: t("bigFiveU19.allYears") },
+      ...years.map((year) => ({
+        id: year,
+        label: `${t("bigFiveU19.year", { year })} ${countPlayers(inLeague.filter((player) => String(player.birth_year) === year))}`
+      }))
+    ],
+    state.bigFiveU19Year,
+    "data-u19-year"
+  );
+  document.querySelector("#bigFiveU19Scope").textContent = t("bigFiveU19.scope", {
+    season: payload.season,
+    year: payload.cohort.min_birth_year,
+    tm: payload.summary?.transfermarkt_birth_dates ?? 0
+  });
+  document.querySelector("#bigFiveU19Summary").innerHTML = [
+    ["players", countPlayers(visible)],
+    ["starters", countPlayers(visible.filter((player) => player.starts > 0))],
+    ["minutes500", countPlayers(visible.filter((player) => player.minutes >= 500))],
+    ["goals", visible.reduce((total, player) => total + player.goals, 0)]
+  ]
+    .map(
+      ([key, value]) => `
+        <article class="stat-card">
+          <p class="stat-label">${escapeHtml(t(`bigFiveU19.summary.${key}`))}</p>
+          <p class="stat-value">${value}</p>
+        </article>
+      `
+    )
+    .join("");
+
+  if (visible.length === 0) {
+    tableNode.innerHTML = `<div class="empty-inline">${escapeHtml(t("bigFiveU19.empty"))}</div>`;
+  } else {
+    const columns = ["player", "born", "nationality", "position", "club", "league", "apps", "minutes", "goals", "assists"];
+    tableNode.innerHTML = `
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            ${columns.map((column) => `<th>${escapeHtml(t(`bigFiveU19.col.${column}`))}</th>`).join("")}
+          </tr>
+        </thead>
+        <tbody>
+          ${visible
+            .map((player, index) => {
+              const league = leagueById.get(player.league_id);
+              const tmBirth = player.birth_date_source === "transfermarkt"
+                ? ` <a class="chip" href="${escapeHtml(player.birth_date_source_url)}" target="_blank" rel="noreferrer" title="${escapeHtml(t("bigFiveU19.tmBirthTitle"))}">${escapeHtml(t("bigFiveU19.tmBirth"))}</a>`
+                : "";
+              return `
+                <tr>
+                  <td>${index + 1}</td>
+                  <td><a href="${escapeHtml(player.source_url)}" target="_blank" rel="noreferrer"><strong>${escapeHtml(player.name)}</strong></a></td>
+                  <td>${escapeHtml(player.birth_date)}${tmBirth}</td>
+                  <td>${escapeHtml(player.nationality ? formatCountryName(player.nationality) : "-")}</td>
+                  <td>${escapeHtml(player.position ? formatEuropeTopLeaguePosition(BIG_FIVE_U19_POSITIONS[player.position]) : "-")}</td>
+                  <td>${escapeHtml(formatClubName(player.club))}</td>
+                  <td>${escapeHtml(league ? leagueName(league) : player.league_id)}</td>
+                  <td>${player.appearances} (${player.starts})</td>
+                  <td><strong>${player.minutes}</strong></td>
+                  <td>${player.goals}</td>
+                  <td>${player.assists}</td>
+                </tr>
+              `;
+            })
+            .join("")}
+        </tbody>
+      </table>
+    `;
+  }
+
+  document.querySelector("#bigFiveU19Sources").innerHTML = renderLinkPills([
+    { label: t("bigFiveU19.source.espn"), url: payload.source?.url ?? "https://www.espn.com/soccer/" },
+    { label: t("bigFiveU19.source.tm"), url: "https://www.transfermarkt.com/" }
+  ]);
 }
 
 function renderOverseasPage() {

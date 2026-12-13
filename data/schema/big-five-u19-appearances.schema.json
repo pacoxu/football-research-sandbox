@@ -1,0 +1,173 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://football-research.local/schema/big-five-u19-appearances.schema.json",
+  "$defs": {
+    "date": { "$ref": "https://football-research.local/schema/common.schema.json#/$defs/date" },
+    "count": { "type": "integer", "minimum": 0 },
+    "source": {
+      "type": "object",
+      "required": ["label", "url"],
+      "properties": {
+        "label": { "type": "string", "minLength": 1 },
+        "url": { "type": "string", "format": "uri" }
+      },
+      "additionalProperties": false
+    },
+    "league": {
+      "type": "object",
+      "required": [
+        "id",
+        "name_zh",
+        "name_en",
+        "completed_matches",
+        "first_match_date",
+        "last_match_date",
+        "players_with_appearances",
+        "u19_players"
+      ],
+      "properties": {
+        "id": { "enum": ["premier-league", "laliga", "serie-a", "bundesliga", "ligue-1"] },
+        "espn_slug": { "type": "string" },
+        "name_zh": { "type": "string", "minLength": 1 },
+        "name_en": { "type": "string", "minLength": 1 },
+        "completed_matches": { "$ref": "#/$defs/count" },
+        "first_match_date": { "$ref": "https://football-research.local/schema/common.schema.json#/$defs/dateOrNull" },
+        "last_match_date": { "$ref": "https://football-research.local/schema/common.schema.json#/$defs/dateOrNull" },
+        "players_with_appearances": { "$ref": "#/$defs/count" },
+        "u19_players": { "$ref": "#/$defs/count" }
+      },
+      "additionalProperties": false
+    },
+    "player": {
+      "type": "object",
+      "required": [
+        "id",
+        "espn_athlete_id",
+        "name",
+        "birth_date",
+        "birth_year",
+        "birth_date_source",
+        "nationality",
+        "position",
+        "league_id",
+        "club",
+        "appearances",
+        "starts",
+        "sub_appearances",
+        "minutes",
+        "goals",
+        "assists",
+        "first_appearance",
+        "last_appearance",
+        "minutes_unresolved_matches",
+        "source_url"
+      ],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "espn_athlete_id": { "type": "string", "pattern": "^\\d+$" },
+        "name": { "type": "string", "minLength": 1 },
+        "birth_date": { "$ref": "#/$defs/date" },
+        "birth_year": { "type": "integer" },
+        "birth_date_source": { "enum": ["espn", "transfermarkt"] },
+        "birth_date_source_url": { "type": "string", "format": "uri" },
+        "nationality": { "type": ["string", "null"] },
+        "position": { "enum": ["G", "D", "M", "F", null] },
+        "league_id": { "enum": ["premier-league", "laliga", "serie-a", "bundesliga", "ligue-1"] },
+        "espn_team_id": { "type": "string", "pattern": "^\\d+$" },
+        "club": { "type": "string", "minLength": 1 },
+        "appearances": { "type": "integer", "minimum": 1 },
+        "starts": { "$ref": "#/$defs/count" },
+        "sub_appearances": { "$ref": "#/$defs/count" },
+        "minutes": { "$ref": "#/$defs/count" },
+        "goals": { "$ref": "#/$defs/count" },
+        "assists": { "$ref": "#/$defs/count" },
+        "first_appearance": { "$ref": "#/$defs/date" },
+        "last_appearance": { "$ref": "#/$defs/date" },
+        "minutes_unresolved_matches": { "$ref": "#/$defs/count" },
+        "source_url": { "type": "string", "format": "uri" }
+      },
+      "additionalProperties": false
+    },
+    "birthDateOverride": {
+      "type": "object",
+      "required": ["espn_athlete_id", "name", "birth_date", "source_url"],
+      "properties": {
+        "espn_athlete_id": { "type": "string", "pattern": "^\\d+$" },
+        "name": { "type": "string", "minLength": 1 },
+        "birth_date": { "$ref": "#/$defs/date" },
+        "transfermarkt_player_id": { "type": "string", "pattern": "^\\d+$" },
+        "nationality": { "type": "string", "minLength": 1 },
+        "position": { "enum": ["G", "D", "M", "F"] },
+        "source_url": { "type": "string", "format": "uri" },
+        "note": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "common": {
+      "type": "object",
+      "required": ["schema_version", "id", "season", "checked_at", "cohort", "competition_scope", "source", "leagues", "players"],
+      "properties": {
+        "schema_version": { "const": 1 },
+        "id": { "type": "string", "minLength": 1 },
+        "season": { "type": "string", "pattern": "^\\d{4}/\\d{2}$" },
+        "checked_at": { "$ref": "#/$defs/date" },
+        "cohort": {
+          "type": "object",
+          "required": ["min_birth_year"],
+          "properties": { "min_birth_year": { "type": "integer" } },
+          "additionalProperties": false
+        },
+        "competition_scope": { "const": "league_only" },
+        "source": { "$ref": "#/$defs/source" },
+        "leagues": { "type": "array", "minItems": 5, "maxItems": 5, "items": { "$ref": "#/$defs/league" } },
+        "players": { "type": "array", "items": { "$ref": "#/$defs/player" } }
+      }
+    },
+    "sourceInput": {
+      "allOf": [{ "$ref": "#/$defs/common" }],
+      "required": ["birth_date_overrides", "unresolved_birth_dates"],
+      "properties": {
+        "schema_version": true,
+        "id": true,
+        "season": true,
+        "checked_at": true,
+        "cohort": true,
+        "competition_scope": true,
+        "source": true,
+        "leagues": true,
+        "players": true,
+        "birth_date_overrides": { "type": "array", "items": { "$ref": "#/$defs/birthDateOverride" } },
+        "unresolved_birth_dates": { "type": "array" }
+      },
+      "additionalProperties": false
+    },
+    "site": {
+      "allOf": [{ "$ref": "#/$defs/common" }],
+      "required": ["summary"],
+      "properties": {
+        "schema_version": true,
+        "id": true,
+        "season": true,
+        "checked_at": true,
+        "cohort": true,
+        "competition_scope": true,
+        "source": true,
+        "leagues": true,
+        "players": true,
+        "summary": {
+          "type": "object",
+          "required": ["player_rows", "unique_players", "birth_years", "transfermarkt_birth_dates"],
+          "properties": {
+            "player_rows": { "$ref": "#/$defs/count" },
+            "unique_players": { "$ref": "#/$defs/count" },
+            "birth_years": { "type": "object", "additionalProperties": { "$ref": "#/$defs/count" } },
+            "transfermarkt_birth_dates": { "$ref": "#/$defs/count" }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "$ref": "#/$defs/sourceInput"
+}

@@ -4,6 +4,7 @@ import { ensureDirectory, loadDataset, paths, writeJson } from "./lib/data-loade
 import { countOverseasStatuses, normalizeCountry } from "./lib/overseas-status.mjs";
 import { buildSiteMeta } from "./lib/data-quality.mjs";
 import { buildBigFiveDebutForecast } from "./lib/big-five-debut-forecast.mjs";
+import { buildBigFiveU19Appearances } from "./lib/big-five-u19-appearances.mjs";
 import { toPublicPlayer } from "./lib/public-site.mjs";
 
 function isForeignRegistration(player) {
@@ -31,6 +32,7 @@ export async function buildSiteData({ outputDirectory = paths.site } = {}) {
     dataset.bigFiveDebutForecast,
     sourcePlayers
   );
+  const bigFiveU19Appearances = buildBigFiveU19Appearances(dataset.bigFiveU19Appearances);
 
   const overview = {
     generated_at: generatedAt,
@@ -75,12 +77,19 @@ export async function buildSiteData({ outputDirectory = paths.site } = {}) {
     path.join(outputDirectory, "big-five-debut-forecast.json"),
     bigFiveDebutForecast
   );
+  if (bigFiveU19Appearances) {
+    await writeJson(
+      path.join(outputDirectory, "big-five-u19-appearances.json"),
+      bigFiveU19Appearances
+    );
+  }
 
   return {
     players,
     overview,
     meta,
-    bigFiveDebutForecast
+    bigFiveDebutForecast,
+    bigFiveU19Appearances
   };
 }
 

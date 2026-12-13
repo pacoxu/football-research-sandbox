@@ -337,6 +337,10 @@ export async function loadDataset() {
   const bigFiveDebutForecast = await readJson(
     path.join(paths.raw, "big-five-debut-forecast.json")
   );
+  const bigFiveU19Appearances = await readOptionalJson(
+    path.join(paths.raw, "big-five-u19-appearances.json"),
+    null
+  );
 
   return {
     players,
@@ -360,6 +364,7 @@ export async function loadDataset() {
     spainFootballSystem,
     womenFootball,
     bigFiveDebutForecast,
+    bigFiveU19Appearances,
     clubNameOverrides,
     tournamentNameOverrides,
     playerMarketValues,
