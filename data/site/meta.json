@@ -1,7 +1,7 @@
 {
   "$schema": "../schema/site-meta.schema.json",
   "schema_version": 1,
-  "generated_at": "2026-12-12",
+  "generated_at": "2026-12-13",
   "build": {
     "status": "unstamped",
     "commit": null,
@@ -13,12 +13,12 @@
   },
   "coverage_summary": {
     "dataset_count": 10,
-    "record_count": 991,
+    "record_count": 1009,
     "stale_records": 151,
     "needs_review_records": 349
   },
   "freshness": {
-    "as_of": "2026-12-12",
+    "as_of": "2026-12-13",
     "audited_records": 1300,
     "overdue": 673,
     "by_window": {
@@ -54,7 +54,7 @@
       },
       "checked_at": {
         "oldest": "2026-05-22",
-        "newest": "2026-12-12"
+        "newest": "2026-12-13"
       },
       "overdue_records": 120,
       "missing_fields": [
@@ -327,11 +327,11 @@
         "zh": "留洋历史",
         "en": "Overseas history"
       },
-      "record_count": 137,
+      "record_count": 155,
       "quality": {
         "complete": 1,
         "mixed": 0,
-        "partial": 136,
+        "partial": 154,
         "needs-review": 0,
         "stale": 0,
         "excluded": 0
@@ -341,9 +341,9 @@
         "2": 1,
         "3": 0,
         "4": 0,
-        "5": 16,
+        "5": 17,
         "6": 0,
-        "unclassified": 120
+        "unclassified": 137
       },
       "checked_at": {
         "oldest": "2026-07-20",
@@ -353,7 +353,7 @@
       "missing_fields": [
         {
           "field": "source_links",
-          "count": 95
+          "count": 75
         }
       ]
     },

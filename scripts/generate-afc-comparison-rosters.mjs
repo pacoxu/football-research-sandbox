@@ -100,11 +100,12 @@ function slugify(value) {
     .replace(/^-|-$/g, "");
 }
 
-function parseClub(value, fallbackCountry) {
-  const match = value.match(/^(.*?)\s*\(([A-Z]{3})\)$/);
-  const rawName = match?.[1] ?? value;
+function parseClub(row) {
+  const context = source.club_context?.[row.competition_id]?.[row.club];
+  const match = row.club.match(/^(.*?)\s*\(([A-Z]{3})\)$/);
+  const rawName = match?.[1] ?? row.club;
   const name = titleCase(rawName);
-  const country = COUNTRY_CODES[match?.[2]] ?? fallbackCountry;
+  const country = context?.country ?? COUNTRY_CODES[match?.[2]] ?? row.country;
   const organizationType = /free agent/i.test(rawName)
     ? undefined
     : /aspire/i.test(rawName)
@@ -112,7 +113,7 @@ function parseClub(value, fallbackCountry) {
       : /\bfa\b|academy/i.test(rawName)
         ? "club-academy"
         : "professional-club";
-  return { name, country, organizationType };
+  return { name, country, organizationType, context };
 }
 
 function unique(values) {
@@ -186,9 +187,14 @@ for (const [country, records] of byCountry) {
       rows.sort((left, right) => left.snapshot_date.localeCompare(right.snapshot_date));
       const latest = rows.at(-1);
       const canonicalName = titleCase(latest.name);
-      const latestClub = parseClub(latest.club, country);
+      const latestClub = parseClub(latest);
+      const clubSources = rows.flatMap((row) => {
+        const context = source.club_context?.[row.competition_id]?.[row.club];
+        return context ? [context.source] : [];
+      });
       const latestCheckedAt = rows
         .map((row) => row.source_checked_at ?? source.checked_at)
+        .concat(clubSources.map((layer) => layer.checked_at))
         .sort()
         .at(-1);
       const id = `${meta.prefix}-${slugify(canonicalName)}-${latest.birth_date.slice(0, 4)}`;
@@ -207,6 +213,7 @@ for (const [country, records] of byCountry) {
         as_of: latest.snapshot_date
       };
       if (latestClub.organizationType) registrationClub.organization_type = latestClub.organizationType;
+      if (latestClub.context) registrationClub.note = latestClub.context.source.claim;
 
       return {
         id,
@@ -219,8 +226,11 @@ for (const [country, records] of byCountry) {
         height_cm: latest.height_cm,
         weight_kg: latest.weight_kg,
         registration_club: registrationClub,
+        ...(latestClub.context?.overseas_bucket_override
+          ? { overseas_bucket_override: latestClub.context.overseas_bucket_override }
+          : {}),
         training_pathway: rows.map((row) => {
-          const club = parseClub(row.club, country);
+          const club = parseClub(row);
           const step = {
             stage_label: `${COMPETITION_META[row.competition_id].label} registration`,
             organization: club.name,
@@ -275,7 +285,7 @@ for (const [country, records] of byCountry) {
             ],
             claim: `AFC final registration confirms ${canonicalName} in the ${country} 23-player final squad and records the tournament-time club snapshot.`
           };
-        }),
+        }).concat(clubSources),
         verification: {
           status: "provisional",
           last_checked: latestCheckedAt,

@@ -1,6 +1,6 @@
 # 数据字典
 
-更新时间：2026-10-30
+更新时间：2026-12-13
 
 本文解释仓库中核心 JSON 文件和常用字段。程序化校验范围见 `docs/validation.md`，数据流见 `docs/data-flow.md`，来源状态规则见 `docs/research/data-governance-and-quality-rules.md`。
 
@@ -57,6 +57,8 @@
 | `verification` | 核验状态、日期和说明。 |
 
 可选字段包括 `height_cm`、`weight_kg`、`source_layers`、`league_system_override`、`overseas_bucket_override`、`overseas_status`、`market_value` 等。
+
+留洋判断比较代表协会与注册地，先统一 `IR Iran` / `Iran` 等别名；无俱乐部的自由球员不计入。地区未识别时分入 `unknown`（未确认），不默认归为美洲。英、西、德、意、法注册的球员，只有当季顶级联赛和俱乐部一线队均有依据时才计为 `big-five`。已核低级别成年联赛用 `big-five-lower-tier`，俱乐部青年队或预备队用 `big-five-youth`；国字号 U 系列报名或球员年龄本身不能证明俱乐部层级。
 
 ### `player-name-overrides.json` 与 `name_verification`
 
@@ -196,6 +198,7 @@ loader 在内存数据中保留 `name_verification` 供质量统计使用，并�
 | `statistics_status` | `complete` 表示截止日内逐场完整，`partial` 表示只有部分字段或比赛得到确认。 |
 | `source_checked_at` | 统计来源最后核查日。 |
 | `statistics_sources` | 直接支撑统计的比赛报告或统计页 URL 数组。 |
+| `statistics_scope` | 留洋卡片可用的可选范围：`club-match` 为已核俱乐部单场，`club-season` 为明确的俱乐部赛季统计。必须同时有 `season`、`team`、`competition_level`、`stats_as_of`、`source_checked_at` 和 `statistics_sources`；不能用于把国家队或无明确范围的旧记录算作本赛季俱乐部累计。 |
 | `note` | 统计范围和来源说明。 |
 | `headline` | 可选的页面重点句，中英各一条。只放已经写进本条统计的正式比赛节点；球员详情页会把它放在抬头，不替代 `note` 里的分钟冲突和来源边界。 |
 
@@ -303,6 +306,10 @@ loader 在内存数据中保留 `name_verification` 供质量统计使用，并�
 
 `big_five_appearance_checklist.entries[].featured_record_id` 必须指向同一国家的 `featured_records[].id`。checklist 的 `appearances` 和 `goals` 只统计五大联赛顶级联赛正式比赛；featured record 可在 `notes` 中说明杯赛、梯队或低级别经历，但不得并入该数字。
 
+`featured_records[]` 中只有 `active_abroad: true` 的记录算“现役留洋”；缺省或 `false` 都视为历史记录。同一国家同一球员（按 `local_name`）最多一条现役记录，`club` 只写一家当前俱乐部，不用 “A / B” 汇总多段经历；转会后把旧记录改为 `active_abroad: false`，在 `notes` 写明去向、在 `verification.notes` 写明与哪条现役记录冲突，再新增一条当季记录。现役记录必须有 `verification.last_checked`（ISO 日期）和 `verification.notes`（核对依据）。日韩现役记录若核对日期不晚于 `europe-top-leagues-japan-korea.json` 的 `checked_at`，俱乐部须与该数据集一致。`appearance_label`、`summary`、`status`、`notes` 会展示给读者，不写编辑流程说明；内部备注放在不展示的 `editorial_notes` 字符串数组中。
+
+留洋专页以 `overview.generated_at` 为参照日：俱乐部最后确认日期超过 12 个月或缺失的现役样本，移入“待复核”折叠区，不计入当前样本和各国统计。球员档案的确认日期取 `source_layers` 中覆盖 `registration_club` 的最新 `checked_at`，否则取 `verification.last_checked`；`registration_club.status` 为 `tournament-snapshot` 时只取赛事快照的 `as_of`。卡片上的“国内出身”只显示本国俱乐部或青训机构，国字号梯队不算；没有记录时不显示该行。
+
 历史试训记录使用 `historical-trial-only`，只说明曾发生训练或试训，不代表签约、注册或正式比赛经历。若俱乐部与国内报道对“训练/试训”用词不同，应在 `summary` 保留口径差异。
 
 归化球员专题不并入 `verified_records` 或当前留洋人数。`china_team_status` 仅允许 `senior-capped`、`senior-squad`；前者须有成年国家队比赛证据，后者只表示中国足协正式征召。`naturalization_path` 区分 `heritage` 与 `non-heritage`。`career_segments[].phase` 标明归化前、归化后海外阶段或原成长体系回归，避免把出生国职业履历误写成“从中国出发留洋”。仅有中国国籍或俱乐部注册、尚无中国成年队出场或正式征召证据的案例不进入主名单。
@@ -313,9 +320,13 @@ loader 在内存数据中保留 `name_verification` 供质量统计使用，并�
 
 出国培训计划不并入当前留洋人数。`model` 区分国字号整队驻外、大赛备战集训、多俱乐部分流和精英学院嵌入；`participant_scope` 必须保留首批、累计或报道冲突口径。项目成员、海外训练、当地注册、正式比赛和成年职业出口不能互相推导。万达逐名专题当前固定 2012—2016 五批；2017 年第六批只作为有官方来源的项目时间线事实，取得完整名单前不修改五批人数契约。
 
+留洋页读取已有字段，不从描述文字实时解析数字：欧洲跨年赛季采用 `YYYY-YYYY`（7 月至次年 6 月），自然年赛季采用 `YYYY`，按站点数据参考日筛选。单场记录只展示自身场次，不求和；青年队、B 队与一线队保留各自球队和赛事名。生成器保留这些字段到 `data/site/players.json` 和 `overview.json`，无需新增平行统计库。
+
 ## 欧洲前八联赛日韩球员快照
 
-`data/raw/europe-top-leagues-japan-korea.json` 与代表性留洋历史档案分开维护，回答“当前有哪些日本、韩国球员效力于欧洲主要顶级联赛”。
+`data/raw/europe-top-leagues-japan-korea.json` 与代表性留洋历史档案分开维护，回答“在标注赛季和核查日，有哪些日本、韩国球员效力于欧洲主要顶级联赛”。完整视图位于 `big-five.html#europeTopLeaguesSection`，留洋页保留摘要和双口径对照。
+
+`overseas.html` 顶部当前样本由球员档案和明确现役的非中国历史记录按人去重得出，包含其他地区及不同队伍层级，并排除缺日期或超过 365 天的待复核归属。它不是前八名册的副本；国别卡中的档案数、历史建档数和赛事快照数均从实际纳入项派生，日期为这些项的归属日期范围。顶部统计不随列表筛选改变。
 
 | 字段 | 含义 |
 | --- | --- |
@@ -336,6 +347,7 @@ loader 在内存数据中保留 `name_verification` 供质量统计使用，并�
 | 字段 | 含义 |
 | --- | --- |
 | `league_minutes`、`matches_available` | 统计窗口内的国内联赛分钟，以及用来做分母的已赛场次。杯赛、欧战和国家队不计入。 |
+| `league_appearances` | 可选；同一来源窗口内明确确认的联赛出场次数，未知缺省或为 `null`。不得由分钟或俱乐部已赛场次换算；已知零保留 `0`。 |
 | `minutes_basis` | `league-log`、`league-table`、`inferred-zero` 或 `missing`。缺失分钟不得推算角色。 |
 | `role_scale` | 核心 ≥75%，主力 ≥50%，轮换 ≥25%，替补为已出场但低于 25%，边缘为 0 分钟。页面按这个比例现算，不另存角色。 |
 

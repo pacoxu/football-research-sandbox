@@ -8,7 +8,7 @@
       name="description"
       content="查看中日韩当前留洋样本、联赛层级对比与历史记录。"
     />
-    <link rel="stylesheet" href="./assets/styles.css?v=20260725-friend-links" />
+    <link rel="stylesheet" href="./assets/styles.css?v=20261213-overseas-layout" />
   </head>
   <body data-page="overseas">
     <div class="site-shell">
@@ -59,18 +59,24 @@
             <p class="hero-side-note" data-i18n="overseas.note.text">
               这里展示的是当前已建档样本，不是官方全量留洋人数。
             </p>
-            <div class="hero-filter-stack">
-              <label class="filter-item hero-filter-item">
-                <span data-i18n="overseas.quickJump.label">年份快切</span>
-                <select id="overseasHeroYearFilter"></select>
-              </label>
-              <p class="hero-side-note hero-filter-note" data-i18n="overseas.quickJump.note">
-                直接切换历史年份，页面会同步到下方筛选。
-              </p>
-            </div>
+            <a class="inline-link" href="#overseasCountScope" data-i18n="overseas.scope.link">为什么两组人数不同？</a>
           </aside>
         </section>
 
+        <nav class="content-panel section-nav" aria-label="页内导航" data-i18n-aria-label="overseas.nav.aria">
+          <a href="#overseasCurrentSection" data-i18n="overseas.current.title">当前留洋样本</a>
+          <a id="overseasHistoryNav" href="#overseasHistorySection" data-i18n="overseas.history.title">历史记录</a>
+          <a href="#europeTopLeaguesSection" data-i18n="overseas.europeTop.title">欧洲前八联赛日韩球员全景</a>
+          <a href="#overseasPolicyProjects" data-i18n="overseas.nav.policy">中国留洋政策与项目</a>
+          <a href="#overseasTopics" data-i18n="overseas.nav.topics">相关专题</a>
+        </nav>
+
+        <section id="overseasCountScope" class="content-panel">
+          <h2 data-i18n="overseas.scope.title">两套数据，两个统计范围</h2>
+          <p data-i18n="overseas.scope.note">当前建档样本不是全体留洋人数；欧洲前八联赛名册是独立赛季快照，两组人数不可直接比较或相加。</p>
+          <div id="overseasScopeComparison" class="table-shell"></div>
+          <p class="small-note" data-i18n="overseas.scope.filters">国别统计展示未筛选的当前样本；下方筛选只影响当前列表和历史记录。</p>
+        </section>
         <section id="overseasComparisonStats" class="stats-row"></section>
 
         <section class="content-panel">
@@ -99,7 +105,7 @@
         </section>
 
         <section class="dashboard-grid">
-          <article class="content-panel panel-span-2">
+          <article id="overseasCurrentSection" class="content-panel panel-span-2">
             <div class="section-head">
               <div>
                 <p id="overseasCurrentEyebrow" class="eyebrow" data-i18n="overseas.current.eyebrow">Current Abroad</p>
@@ -108,106 +114,16 @@
               <p id="overseasCurrentMeta" class="section-note" data-i18n="common.loading">载入中</p>
             </div>
             <p id="overseasTeamLevelNotice" class="section-notice" hidden></p>
+            <p class="small-note" data-i18n="overseas.appearances.note">出场按赛季、球队和赛事范围展示。未知不等于零；单场记录不是赛季累计，注册核查日期也不是出场统计截止日。</p>
             <div id="overseasCurrentPlayers" class="player-card-grid"></div>
             <div id="overseasCurrentEmptyState" class="empty-state" hidden data-i18n="overseas.current.empty">当前筛选条件下没有匹配的现役留洋样本。</div>
+            <details id="overseasReviewDetails" class="youth-team-details" hidden>
+              <summary id="overseasReviewSummary"></summary>
+              <p id="overseasReviewNote" class="small-note"></p>
+              <div id="overseasReviewPlayers" class="player-card-grid"></div>
+            </details>
           </article>
 
-          <article class="content-panel">
-            <div class="section-head">
-              <div>
-                <p class="eyebrow" data-i18n="overseas.notes.eyebrow">Country Notes</p>
-                <h2 data-i18n="overseas.notes.title">国别说明</h2>
-              </div>
-            </div>
-            <div id="overseasCountryNotes" class="stack-list"></div>
-          </article>
-        </section>
-
-        <section id="overseasSupportPoliciesSection" class="content-panel">
-          <div class="section-head">
-            <div>
-              <p class="eyebrow" data-i18n="overseas.support.eyebrow">Overseas Player Support</p>
-              <h2 data-i18n="overseas.support.title">中国足协海外球员资助政策</h2>
-            </div>
-            <p id="overseasSupportPoliciesMeta" class="section-note" data-i18n="common.loading">载入中</p>
-          </div>
-          <p id="overseasSupportPoliciesScope" class="section-notice"></p>
-          <div id="overseasSupportPoliciesCards" class="story-grid"></div>
-          <div id="overseasSupportPoliciesBoundary" class="stack-list"></div>
-          <div id="overseasSupportPoliciesEmptyState" class="empty-state" hidden data-i18n="overseas.support.empty">当前还没有可展示的海外资助政策。</div>
-        </section>
-
-        <section id="europeTopLeaguesSection" class="content-panel">
-          <div class="section-head">
-            <div>
-              <p class="eyebrow" data-i18n="overseas.europeTop.eyebrow">UEFA Top 8</p>
-              <h2 data-i18n="overseas.europeTop.title">欧洲前八联赛日韩球员全景</h2>
-              <a class="inline-link" href="./big-five.html" data-i18n="overseas.europeTop.openBigFive">打开五大联赛角色专题</a>
-            </div>
-            <p id="europeTopLeaguesMeta" class="section-note" data-i18n="common.loading">载入中</p>
-          </div>
-          <p id="europeTopLeaguesScope" class="section-notice"></p>
-          <div id="europeTopLeaguesStats" class="stats-row compact-stats-row"></div>
-          <div id="europeTopLeaguesCoefficient" class="europe-league-grid"></div>
-
-          <div class="section-head subsection-head">
-            <div>
-              <p class="eyebrow" data-i18n="overseas.europeTop.rosterEyebrow">Complete roster</p>
-              <h3 data-i18n="overseas.europeTop.rosterTitle">按 UEFA 系数排序的完整名册</h3>
-            </div>
-            <p id="europeTopLeaguesRosterMeta" class="section-note"></p>
-          </div>
-          <div id="europeTopLeaguesRosters" class="stack-list"></div>
-
-          <div class="section-head subsection-head">
-            <div>
-              <p class="eyebrow" data-i18n="overseas.europeTop.valueEyebrow">Market values</p>
-              <h3 data-i18n="overseas.europeTop.valueTitle">日韩球员身价排行榜</h3>
-            </div>
-            <p id="europeTopLeaguesValueMeta" class="section-note"></p>
-          </div>
-          <p id="europeTopLeaguesValueNote" class="section-notice"></p>
-          <div id="europeTopLeaguesValueRanking" class="table-shell"></div>
-          <div id="europeTopLeaguesSources" class="pill-row europe-top-sources"></div>
-        </section>
-
-        <section id="overseasTrainingProgramsSection" class="content-panel">
-          <div class="section-head">
-            <div>
-              <p class="eyebrow" data-i18n="overseas.training.eyebrow">Overseas Training Programs</p>
-              <h2 data-i18n="overseas.training.title">中国球员出国培训计划</h2>
-            </div>
-            <p id="overseasTrainingProgramsMeta" class="section-note" data-i18n="common.loading">载入中</p>
-          </div>
-          <p id="overseasTrainingProgramsScope" class="section-notice"></p>
-          <div id="overseasTrainingProgramsCards" class="story-grid"></div>
-          <div id="overseasTrainingProgramsEmptyState" class="empty-state" hidden data-i18n="overseas.training.empty">当前还没有可展示的出国培训计划。</div>
-        </section>
-
-        <section id="chinaNaturalizedPlayersSection" class="content-panel">
-          <div class="section-head">
-            <div>
-              <p class="eyebrow" data-i18n="overseas.naturalized.eyebrow">Naturalized Players</p>
-              <h2 data-i18n="overseas.naturalized.title">中国归化球员与海外履历</h2>
-            </div>
-            <p id="chinaNaturalizedPlayersMeta" class="section-note" data-i18n="common.loading">载入中</p>
-          </div>
-          <p id="chinaNaturalizedPlayersScope" class="section-notice"></p>
-          <div id="chinaNaturalizedPlayersCards" class="story-grid"></div>
-          <div id="chinaNaturalizedPlayersEmptyState" class="empty-state" hidden data-i18n="overseas.naturalized.empty">当前还没有可展示的中国归化球员海外履历。</div>
-        </section>
-
-        <section id="chineseHeritagePlayersSection" class="content-panel">
-          <div class="section-head">
-            <div>
-              <p class="eyebrow" data-i18n="overseas.heritage.eyebrow">Chinese Heritage</p>
-              <h2 data-i18n="overseas.heritage.title">全球华裔球员观察</h2>
-            </div>
-            <p id="chineseHeritagePlayersMeta" class="section-note" data-i18n="common.loading">载入中</p>
-          </div>
-          <p id="chineseHeritagePlayersScope" class="section-notice"></p>
-          <div id="chineseHeritagePlayersGroups" class="stack-list"></div>
-          <div id="chineseHeritagePlayersEmptyState" class="empty-state" hidden data-i18n="overseas.heritage.empty">当前还没有可展示的全球华裔球员记录。</div>
         </section>
 
         <section id="overseasHistorySection" class="content-panel">
@@ -222,19 +138,64 @@
           <div id="overseasHistoryEmptyState" class="empty-state" hidden data-i18n="overseas.history.empty">当前筛选条件下没有匹配的历史样本。</div>
         </section>
 
-        <section id="bigFiveAsianCoachStats" class="stats-row"></section>
-
-        <section id="bigFiveAsianCoachesSection" class="content-panel">
+        <section id="overseasCountryNotesSection" class="content-panel" hidden>
           <div class="section-head">
             <div>
-              <p class="eyebrow" data-i18n="overseas.coaches.eyebrow">Coaches</p>
-              <h2 data-i18n="overseas.coaches.title">五大联赛亚洲教练</h2>
+              <p class="eyebrow" data-i18n="overseas.notes.eyebrow">Country Notes</p>
+              <h2 data-i18n="overseas.notes.title">国别说明</h2>
             </div>
-            <p id="bigFiveAsianCoachesMeta" class="section-note" data-i18n="common.loading">载入中</p>
           </div>
-          <p id="bigFiveAsianCoachesScope" class="section-note"></p>
-          <div id="bigFiveAsianCoachesCards" class="story-grid"></div>
-          <div id="bigFiveAsianCoachesEmptyState" class="empty-state" hidden data-i18n="overseas.coaches.empty">当前还没有可展示的五大联赛亚洲教练记录。</div>
+          <div id="overseasCountryNotes" class="stack-list"></div>
+        </section>
+
+        <section id="europeTopLeaguesSection" class="content-panel">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow" data-i18n="overseas.europeTop.eyebrow">UEFA Top 8</p>
+              <h2 data-i18n="overseas.europeTop.title">欧洲前八联赛日韩球员全景</h2>
+              <a class="inline-link" href="./big-five.html#europeTopLeaguesSection" data-i18n="overseas.europeTop.openRoster">完整名册、系数与身价榜</a>
+            </div>
+            <p id="europeTopLeaguesMeta" class="section-note" data-i18n="common.loading">载入中</p>
+          </div>
+          <p id="europeTopLeaguesScope" class="section-notice"></p>
+          <div id="europeTopLeaguesStats" class="stats-row compact-stats-row"></div>
+          <div id="europeTopLeaguesSources" class="pill-row europe-top-sources"></div>
+        </section>
+
+        <section id="overseasPolicyProjects" class="content-panel">
+          <h2 data-i18n="overseas.nav.policy">中国留洋政策与项目</h2>
+          <section id="overseasSupportPoliciesSection">
+            <div class="section-head subsection-head">
+              <h3 data-i18n="overseas.support.title">中国足协海外球员资助政策</h3>
+              <p id="overseasSupportPoliciesMeta" class="section-note" data-i18n="common.loading">载入中</p>
+            </div>
+            <p id="overseasSupportPoliciesScope" class="section-notice"></p>
+            <div id="overseasSupportPoliciesCards" class="story-grid"></div>
+            <div id="overseasSupportPoliciesBoundary" class="stack-list"></div>
+            <div id="overseasSupportPoliciesEmptyState" class="empty-state" hidden data-i18n="overseas.support.empty">当前还没有可展示的海外资助政策。</div>
+          </section>
+
+          <section id="overseasTrainingProgramsSection">
+            <div class="section-head subsection-head">
+              <div>
+                <p class="eyebrow" data-i18n="overseas.training.eyebrow">Overseas Training Programs</p>
+                <h3 data-i18n="overseas.training.title">中国球员出国培训计划</h3>
+              </div>
+              <p id="overseasTrainingProgramsMeta" class="section-note" data-i18n="common.loading">载入中</p>
+            </div>
+            <p id="overseasTrainingProgramsScope" class="section-notice"></p>
+            <div id="overseasTrainingProgramsCards" class="story-grid"></div>
+            <div id="overseasTrainingProgramsEmptyState" class="empty-state" hidden data-i18n="overseas.training.empty">当前还没有可展示的出国培训计划。</div>
+          </section>
+        </section>
+
+        <section id="overseasTopics" class="content-panel">
+          <h2 data-i18n="overseas.nav.topics">相关专题</h2>
+          <div class="section-nav">
+            <a id="chinaNaturalizedPlayersSection" href="./players.html#chinaNaturalizedPlayersSection" data-i18n="overseas.naturalized.title">中国归化球员与海外履历</a>
+            <a id="chineseHeritagePlayersSection" href="./stories.html#chineseHeritagePlayersSection" data-i18n="overseas.heritage.title">全球华裔球员观察</a>
+            <a id="bigFiveAsianCoachesSection" href="./coaches.html#bigFiveAsianCoachesSection" data-i18n="overseas.coaches.title">五大联赛亚洲教练</a>
+          </div>
         </section>
       </main>
 
@@ -251,6 +212,6 @@
       </footer>
     </div>
 
-    <script type="module" src="./assets/app.js?v=20261004-youth-disputes"></script>
+    <script type="module" src="./assets/app.js?v=20261213-overseas-layout"></script>
   </body>
 </html>

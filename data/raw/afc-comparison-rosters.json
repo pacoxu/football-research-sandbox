@@ -1,5 +1,33 @@
 {
   "checked_at": "2026-07-19",
+  "club_context": {
+    "afc-u23-2026": {
+      "CALAHORRA (ESP)": {
+        "overseas_bucket_override": "big-five-lower-tier",
+        "source": {
+          "type": "club-profile",
+          "label": "CD Calahorra 2025/26 squad and league",
+          "url": "https://tribuna.com/en/clubs/calahorra/squad/2025-2026/",
+          "checked_at": "2026-12-13",
+          "confidence": "medium",
+          "fields": ["overseas_bucket_override"],
+          "claim": "The 2025/26 CD Calahorra first-team roster in Spain's Tercera Federación lists the three Qatar players. This is a lower-tier registration for that season, not a LaLiga appearance."
+        }
+      },
+      "HOUGANG UNITED (HKG)": {
+        "country": "Singapore",
+        "source": {
+          "type": "league-registration",
+          "label": "Singapore Premier League: 2025/26 Hougang United club guide",
+          "url": "https://spl.sg/news/2025-26-spl-club-guide-hougang-united/",
+          "checked_at": "2026-12-13",
+          "confidence": "high",
+          "fields": ["registration_club", "training_pathway"],
+          "claim": "The AFC snapshot labels Hougang United HKG; the Singapore Premier League lists Parinya Nusong in Hougang's 2025/26 first-team squad in Singapore."
+        }
+      }
+    }
+  },
   "candidate_batches": [
     {
       "id": "la-wig-naga-2034-cup-2026",
