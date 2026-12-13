@@ -27,9 +27,9 @@ test("keeps the 2026 World Cup set and representation boundaries explicit", () =
   assert.equal(collection.profiles.find((profile) => profile.id === "frank-soo").representation_status, "wartime-unofficial");
 });
 
-test("overseas page exposes and renders the Chinese-heritage directory", async () => {
+test("stories page exposes and renders the Chinese-heritage directory", async () => {
   const [html, app] = await Promise.all([
-    fs.readFile(new URL("../overseas.html", import.meta.url), "utf8"),
+    fs.readFile(new URL("../stories.html", import.meta.url), "utf8"),
     fs.readFile(new URL("../assets/app.js", import.meta.url), "utf8")
   ]);
   assert.match(html, /id="chineseHeritagePlayersSection"/);

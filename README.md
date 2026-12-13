@@ -79,8 +79,11 @@ python3 -m http.server 4173
 .
 ├── assets/                  # 页面样式和前端脚本
 ├── spain.html               # 西班牙职业联赛、U19 体系与已建档球员落点
-├── big-five.html            # 五大联赛中日韩一线队角色对照
-├── coaches.html             # 基层青训教练与中国男足 U 系列教练组页面
+├── overseas.html            # 当前/历史样本、双口径对照、留洋政策与项目
+├── big-five.html            # 五大联赛角色对照、欧洲前八日韩完整名册/系数/身价
+├── players.html             # 球员目录与中国归化球员专题
+├── stories.html             # 人物故事与全球华裔球员专题
+├── coaches.html             # 基层、国字号青训教练与五大联赛亚洲教练
 ├── youth-disputes.html      # 国内青少年培训协议与合同纠纷案件汇总
 ├── data/
 │   ├── raw/                 # 手工维护的数据源
@@ -107,7 +110,8 @@ python3 -m http.server 4173
 - 每条球员记录至少带上 `birth_date`、`registration_club`、`training_pathway`、`tournament_participation`、`external_links`。
 - `registration_club.organization_type` 区分高中、俱乐部梯队、基层 / 社区俱乐部、大学、职业队、成年军队球队、海外梯队和国家级学院；韩国合作高中不能覆盖母俱乐部字段。
 - `data/raw/youth-development-systems.json` 维护中国、日韩与北欧样本的稳定体系结构；中国条目区分足协/会员协会治理、中国青少年足球联赛、历史预备队联赛、U21联赛、B队中乙通道、U19/U17/U15赛事和苏超成年桥梁，年度队数与赛季规则只放在 `annual_snapshot`。
-- `coaches.html` 展示 `china-youth-development-coaches.json` 的基层教练样本和 `china-men-youth-coaches.json` 的国字号 U 系列教练组，并逐条提供原始来源入口。
+- `coaches.html` 展示基层教练、国字号 U 系列教练组和五大联赛亚洲教练，保留 AFC 主口径与 UEFA 边界项，并逐条提供原始来源入口。
+- `overseas.html` 的当前建档样本与 `big-five.html` 的欧洲前八赛季快照是独立统计范围，不应比较或相加；页面提供来源、覆盖说明、真实归属日期以及带赛季/赛事/截止日的已核出场，未知保持未知。
 - `data/raw/dossiers.json` 的 `genbao-football-base` 记录根宝基地代际、代表球员、当前状态、可信度和现状来源；无法确认的当前去向必须标记为待复核。
 - `data/raw/big-five-debut-forecast.json` 维护中国球员下一位五大联赛首秀的透明评分快照；生成结果是研究概率与公平赔率，不是博彩公司盘口。
 - 若外部资料存在冲突，以 `verification.status` 和 `verification.notes` 标记，而不是直接覆盖。

@@ -39,6 +39,75 @@ export function getOverseasRecordCheckedAt(record) {
   return isIsoDate(record?.verification?.last_checked) ? record.verification.last_checked : null;
 }
 
+function isCurrentSeason(season, referenceDate) {
+  if (!isIsoDate(referenceDate)) return false;
+  const year = Number(referenceDate.slice(0, 4));
+  const start = Number(referenceDate.slice(5, 7)) >= 7 ? year : year - 1;
+  return season === String(year) || season === `${start}-${start + 1}`;
+}
+
+const CLUB_NAME_STOP_WORDS = new Set(["fc", "as", "krc", "sc", "osc", "de", "cf", "afc", "kvc", "ac", "tsg"]);
+
+export function normalizeClubForComparison(club) {
+  return String(club ?? "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, " ")
+    .split(" ")
+    .filter((token) => token && !CLUB_NAME_STOP_WORDS.has(token))
+    .join(" ");
+}
+
+// Keep independent competition windows separate; never turn minutes or a missing table row into apps.
+export function getOverseasAppearanceEvidence(item, overview, referenceDate) {
+  const roles = overview?.big_five_cjk_squad_roles;
+  const roster = overview?.europe_top_leagues_japan_korea?.players ?? [];
+  const names = new Set([item.name, item.local_name, ...Object.values(item.names ?? {})].filter(Boolean));
+  const club = item.sourceType === "history" ? item.club : item.registration_club?.name;
+  const result = [];
+  if (item.overseasTeamLevel === "first-team" && isCurrentSeason(roles?.season, referenceDate)) {
+    const record = (roles.players ?? []).find((entry) => {
+      const identity = roster.find((player) => player.id === entry.id) ?? entry;
+      return normalizeCountry(identity.country) === normalizeCountry(item.country) &&
+        club && identity.club &&
+        normalizeClubForComparison(identity.club) === normalizeClubForComparison(club) &&
+        (entry.player_id === item.id || Object.values(identity.name ?? {}).some((name) => names.has(name)));
+    });
+    const source = roles.sources?.find((entry) => entry.id === record?.source_id);
+    if (source?.url && isIsoDate(record?.as_of) && record.as_of <= referenceDate &&
+        isIsoDate(roles.checked_at) && roles.checked_at <= referenceDate &&
+        ["league-log", "league-table"].includes(record.minutes_basis) &&
+        (Number.isFinite(record.league_appearances) || Number.isFinite(record.league_minutes))) {
+      const identity = roster.find((player) => player.id === record.id) ?? record;
+      result.push({
+        season: roles.season, team: club, competition: identity.league,
+        scope: "season-total", appearances: record.league_appearances ?? null,
+        minutes: record.league_minutes ?? null, asOf: record.as_of,
+        checkedAt: roles.checked_at, sources: [source], note: record.note
+      });
+    }
+  }
+  for (const entry of item.tournament_participation ?? []) {
+    if (!isCurrentSeason(entry.season, referenceDate) ||
+        !["club-season", "club-match"].includes(entry.statistics_scope) ||
+        !entry.competition_level || !entry.team ||
+        !isIsoDate(entry.stats_as_of) || entry.stats_as_of > referenceDate ||
+        !isIsoDate(entry.source_checked_at) || entry.source_checked_at > referenceDate ||
+        !entry.statistics_sources?.length ||
+        (!Number.isFinite(entry.appearances) && !Number.isFinite(entry.minutes))) continue;
+    result.push({
+      season: entry.season, team: entry.team, competition: entry.competition_level,
+      scope: entry.statistics_scope === "club-match" ? "single-match" : "season-total",
+      appearances: entry.appearances ?? null,
+      minutes: entry.minutes ?? null, asOf: entry.stats_as_of,
+      checkedAt: entry.source_checked_at,
+      sources: entry.statistics_sources.map((url) => ({ label: new URL(url).hostname, url }))
+    });
+  }
+  return result;
+}
+
 export function isOverseasCheckStale(checkedAt, referenceDate, windowDays = OVERSEAS_REVIEW_WINDOW_DAYS) {
   const reference = String(referenceDate ?? "").slice(0, 10);
   if (!isIsoDate(checkedAt) || !isIsoDate(reference)) return true;

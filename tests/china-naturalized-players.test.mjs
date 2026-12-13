@@ -37,9 +37,9 @@ test("keeps naturalized-player overseas careers sourced and separate from conven
   );
 });
 
-test("overseas page exposes the naturalized-player directory and renderer", async () => {
+test("players page exposes the naturalized-player directory and renderer", async () => {
   const [page, app] = await Promise.all([
-    fs.readFile(new URL("../overseas.html", import.meta.url), "utf8"),
+    fs.readFile(new URL("../players.html", import.meta.url), "utf8"),
     fs.readFile(new URL("../assets/app.js", import.meta.url), "utf8")
   ]);
 

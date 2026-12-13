@@ -37,9 +37,9 @@ test("keeps market values sourced, partial and machine-sortable", () => {
   assert.match(snapshot.market_value_methodology.note.zh, /未核到者留空/);
 });
 
-test("overseas page exposes the coefficient, roster and market-value views", async () => {
+test("big-five page exposes the coefficient, roster and market-value views", async () => {
   const [html, app] = await Promise.all([
-    readFile(new URL("../overseas.html", import.meta.url), "utf8"),
+    readFile(new URL("../big-five.html", import.meta.url), "utf8"),
     readFile(new URL("../assets/app.js", import.meta.url), "utf8")
   ]);
   assert.match(html, /id="europeTopLeaguesCoefficient"/);

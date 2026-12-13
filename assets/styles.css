@@ -4419,6 +4419,22 @@ tbody tr:last-child td {
   margin-top: 34px;
 }
 
+.section-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+
+body[data-page="overseas"] section[id],
+body[data-page="overseas"] article[id] {
+  scroll-margin-top: 24px;
+}
+
+.overseas-country-heading {
+  grid-column: 1 / -1;
+  margin: 12px 0 0;
+}
+
 .subsection-head h3 {
   margin: 0;
   font-family: var(--font-display);
