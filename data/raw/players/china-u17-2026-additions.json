@@ -2148,7 +2148,7 @@
   {
     "id": "cn-zhu-yuxuan-2009",
     "name": "Zhu Yuxuan",
-    "local_name": "Zhu Yuxuan",
+    "local_name": "朱玉轩",
     "country": "China PR",
     "birth_date": "2009-07-13",
     "age_band": "u17",
@@ -2197,12 +2197,17 @@
         "type": "official",
         "label": "AFC 2026 final squad list",
         "url": "https://assets.the-afc.com/2026_AFC_U17_Asian_Cup/Finals/Download/Squad_Lists/AFC-U17-Asian-Cup-Saudi-Arabia-2026---Final-Squad-Lists.pdf"
+      },
+      {
+        "type": "official",
+        "label": "CFA U17 training-camp notice",
+        "url": "https://www.thecfa.cn/wqmdu17/20260627/37817.html"
       }
     ],
     "verification": {
       "status": "verified",
       "last_checked": "2026-11-13",
-      "notes": "2026-11-13 按 AFC 终报名表更正生日、位置、身高和报名单位（原记录为 2009-10-18 / Forward / 181 cm / Shandong Taishan FC，与官方名单不符）；体重未见官方口径，置空。"
+      "notes": "2026-11-13 按 AFC 终报名表更正生日、位置、身高和报名单位（原记录为 2009-10-18 / Forward / 181 cm / Shandong Taishan FC，与官方名单不符）；体重未见官方口径，置空。中国足协 2026-06-27 集训通知将其列为朱玉轩，确认本地名。"
     },
     "source_layers": [
       {
@@ -2218,6 +2223,17 @@
           "registration_club"
         ],
         "claim": "AFC final registration (2026-05-02) lists China PR No. 23 as a goalkeeper, born 2009-07-13, 194 cm, registered with GETAFE FC (ESP)."
+      },
+      {
+        "type": "national-fa-profile",
+        "label": "CFA U17 training-camp notice",
+        "url": "https://www.thecfa.cn/wqmdu17/20260627/37817.html",
+        "checked_at": "2026-12-05",
+        "confidence": "high",
+        "fields": [
+          "names.native"
+        ],
+        "claim": "The Chinese FA's 2026-06-27 U17 training-camp notice lists Zhu Yuxuan as 朱玉轩."
       }
     ],
     "overseas_status": "active-registered"

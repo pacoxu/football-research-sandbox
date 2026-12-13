@@ -36,9 +36,9 @@
       },
       "record_count": 574,
       "quality": {
-        "complete": 68,
+        "complete": 92,
         "mixed": 1,
-        "partial": 56,
+        "partial": 32,
         "needs-review": 312,
         "stale": 137,
         "excluded": 0
@@ -60,7 +60,7 @@
       "missing_fields": [
         {
           "field": "names.native_verified",
-          "count": 210
+          "count": 186
         },
         {
           "field": "source_layers",

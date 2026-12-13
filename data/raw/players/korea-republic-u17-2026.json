@@ -2,7 +2,7 @@
   {
     "id": "kr-jang-junyeong-2009",
     "name": "Jang Junyeong",
-    "local_name": "Jang Junyeong",
+    "local_name": "장준영",
     "country": "Korea Republic",
     "birth_date": "2009-08-27",
     "age_band": "u17",
@@ -48,12 +48,17 @@
         "type": "official",
         "label": "AFC 2026 final squad list",
         "url": "https://assets.the-afc.com/2026_AFC_U17_Asian_Cup/Finals/Download/Squad_Lists/AFC-U17-Asian-Cup-Saudi-Arabia-2026---Final-Squad-Lists.pdf"
+      },
+      {
+        "type": "official",
+        "label": "KFA U-17 player profile",
+        "url": "https://www.kfa.or.kr/national/?act=mu_17&position=FW&search_val=2026&s_idx=7488"
       }
     ],
     "verification": {
       "status": "verified",
-      "last_checked": "2026-11-13",
-      "notes": "2026-11-13 按 AFC 终报名表 PDF 重建：此前同一 ID 段的 23 条记录与官方名单不符，已整体替换。生日、位置、身高、号码和所属单位以 AFC 原文为准。"
+      "last_checked": "2026-12-05",
+      "notes": "AFC 终报名表确认名单、号码、位置和所属单位；生日与韩国足协球员页有冲突，暂按韩国足协个人资料 2009-04-18 记录，待进一步核实。"
     },
     "source_layers": [
       {
@@ -76,7 +81,7 @@
   {
     "id": "kr-park-jihu-2009",
     "name": "Park Jihu",
-    "local_name": "Park Jihu",
+    "local_name": "박지후",
     "country": "Korea Republic",
     "birth_date": "2009-01-23",
     "age_band": "u17",
@@ -150,7 +155,7 @@
   {
     "id": "kr-choi-jaehyeok-2009",
     "name": "Choi Jaehyeok",
-    "local_name": "Choi Jaehyeok",
+    "local_name": "최재혁",
     "country": "Korea Republic",
     "birth_date": "2009-11-04",
     "age_band": "u17",
@@ -224,7 +229,7 @@
   {
     "id": "kr-seong-minsu-2009",
     "name": "Seong Minsu",
-    "local_name": "Seong Minsu",
+    "local_name": "성민수",
     "country": "Korea Republic",
     "birth_date": "2009-02-05",
     "age_band": "u17",
@@ -298,7 +303,7 @@
   {
     "id": "kr-choi-geonmin-2009",
     "name": "Choi Geonmin",
-    "local_name": "Choi Geonmin",
+    "local_name": "최건민",
     "country": "Korea Republic",
     "birth_date": "2009-11-16",
     "age_band": "u17",
@@ -372,7 +377,7 @@
   {
     "id": "kr-jung-hawon-2009",
     "name": "Jung Hawon",
-    "local_name": "Jung Hawon",
+    "local_name": "정하원",
     "country": "Korea Republic",
     "birth_date": "2009-03-30",
     "age_band": "u17",
@@ -446,7 +451,7 @@
   {
     "id": "kr-ann-juwan-2009",
     "name": "Ann Juwan",
-    "local_name": "Ann Juwan",
+    "local_name": "안주완",
     "country": "Korea Republic",
     "birth_date": "2009-04-14",
     "age_band": "u17",
@@ -520,7 +525,7 @@
   {
     "id": "kr-han-seungmin-2009",
     "name": "Han Seungmin",
-    "local_name": "Han Seungmin",
+    "local_name": "한승민",
     "country": "Korea Republic",
     "birth_date": "2009-11-09",
     "age_band": "u17",
@@ -594,7 +599,7 @@
   {
     "id": "kr-nam-ian-2009",
     "name": "Nam Ian",
-    "local_name": "Nam Ian",
+    "local_name": "남이안",
     "country": "Korea Republic",
     "birth_date": "2009-01-03",
     "age_band": "u17",
@@ -668,7 +673,7 @@
   {
     "id": "kr-kim-jiwoo-2009",
     "name": "Kim Jiwoo",
-    "local_name": "Kim Jiwoo",
+    "local_name": "김지우",
     "country": "Korea Republic",
     "birth_date": "2009-01-02",
     "age_band": "u17",
@@ -742,9 +747,9 @@
   {
     "id": "kr-kim-jiho-2009",
     "name": "Kim Jiho",
-    "local_name": "Kim Jiho",
+    "local_name": "김지호",
     "country": "Korea Republic",
-    "birth_date": "2009-01-18",
+    "birth_date": "2009-04-18",
     "age_band": "u17",
     "primary_position": "Forward",
     "height_cm": 188,
@@ -803,20 +808,28 @@
         "checked_at": "2026-11-13",
         "confidence": "high",
         "fields": [
-          "birth_date",
           "primary_position",
           "height_cm",
           "registration_club",
           "tournament_participation"
         ],
-        "claim": "AFC final registration (2026-05-02) lists KIM JIHO as Korea Republic U17 No. 11 (Forward), born 18-01-2009, registered with DAEJEON HANA U18."
+        "claim": "AFC final registration (2026-05-02) lists KIM JIHO as Korea Republic U17 No. 11 (Forward), registered with DAEJEON HANA U18."
+      },
+      {
+        "type": "national-fa-profile",
+        "label": "KFA U-17 player profile",
+        "url": "https://www.kfa.or.kr/national/?act=mu_17&position=FW&search_val=2026&s_idx=7488",
+        "checked_at": "2026-12-05",
+        "confidence": "high",
+        "fields": ["birth_date", "names.native"],
+        "claim": "KFA's U-17 player profile identifies Kim Jiho (김지호) as born on 2009-04-18."
       }
     ]
   },
   {
     "id": "kr-lee-seunghwa-2009",
     "name": "Lee Seunghwa",
-    "local_name": "Lee Seunghwa",
+    "local_name": "이승화",
     "country": "Korea Republic",
     "birth_date": "2009-03-20",
     "age_band": "u17",
@@ -890,7 +903,7 @@
   {
     "id": "kr-lim-yunho-2009",
     "name": "Lim Yunho",
-    "local_name": "Lim Yunho",
+    "local_name": "임윤호",
     "country": "Korea Republic",
     "birth_date": "2009-06-13",
     "age_band": "u17",
@@ -964,7 +977,7 @@
   {
     "id": "kr-ahn-sunhyun-2009",
     "name": "Ahn Sunhyun",
-    "local_name": "Ahn Sunhyun",
+    "local_name": "안선현",
     "country": "Korea Republic",
     "birth_date": "2009-09-05",
     "age_band": "u17",
@@ -1038,7 +1051,7 @@
   {
     "id": "kr-namkoong-jun-2009",
     "name": "Namkoong Jun",
-    "local_name": "Namkoong Jun",
+    "local_name": "남궁준",
     "country": "Korea Republic",
     "birth_date": "2009-01-07",
     "age_band": "u17",
@@ -1112,7 +1125,7 @@
   {
     "id": "kr-moon-jihwan-2009",
     "name": "Moon Jihwan",
-    "local_name": "Moon Jihwan",
+    "local_name": "문지환",
     "country": "Korea Republic",
     "birth_date": "2009-05-04",
     "age_band": "u17",
@@ -1186,7 +1199,7 @@
   {
     "id": "kr-koo-hunmin-2009",
     "name": "Koo Hunmin",
-    "local_name": "Koo Hunmin",
+    "local_name": "구훈민",
     "country": "Korea Republic",
     "birth_date": "2009-04-24",
     "age_band": "u17",
@@ -1260,7 +1273,7 @@
   {
     "id": "kr-park-kyunghoon-2009",
     "name": "Park Kyunghoon",
-    "local_name": "Park Kyunghoon",
+    "local_name": "박경훈",
     "country": "Korea Republic",
     "birth_date": "2009-03-08",
     "age_band": "u17",
@@ -1334,7 +1347,7 @@
   {
     "id": "kr-kang-musung-2009",
     "name": "Kang Musung",
-    "local_name": "Kang Musung",
+    "local_name": "강무성",
     "country": "Korea Republic",
     "birth_date": "2009-03-29",
     "age_band": "u17",
@@ -1408,7 +1421,7 @@
   {
     "id": "kr-choi-minjun-2009",
     "name": "Choi Minjun",
-    "local_name": "Choi Minjun",
+    "local_name": "최민준",
     "country": "Korea Republic",
     "birth_date": "2009-04-15",
     "age_band": "u17",
@@ -1482,7 +1495,7 @@
   {
     "id": "kr-moon-yuno-2009",
     "name": "Moon Yuno",
-    "local_name": "Moon Yuno",
+    "local_name": "문유노",
     "country": "Korea Republic",
     "birth_date": "2009-12-15",
     "age_band": "u17",
@@ -1556,7 +1569,7 @@
   {
     "id": "kr-lee-inwoo-2009",
     "name": "Lee Inwoo",
-    "local_name": "Lee Inwoo",
+    "local_name": "이인우",
     "country": "Korea Republic",
     "birth_date": "2009-06-02",
     "age_band": "u17",
@@ -1630,7 +1643,7 @@
   {
     "id": "kr-kim-taeho-2009",
     "name": "Kim Taeho",
-    "local_name": "Kim Taeho",
+    "local_name": "김태호",
     "country": "Korea Republic",
     "birth_date": "2009-01-29",
     "age_band": "u17",
