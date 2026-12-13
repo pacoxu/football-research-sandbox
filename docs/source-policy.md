@@ -1,6 +1,6 @@
 # 来源政策与冲突处理
 
-更新时间：2026-06-28
+更新时间：2026-12-13
 
 本政策说明数据进入仓库前如何判断来源可信度、如何交叉验证，以及遇到冲突时如何记录。更细的字段枚举见 `docs/research/data-governance-and-quality-rules.md`。
 
@@ -52,6 +52,16 @@
 - 历史赛事名称、年龄段名称或赛事年份口径不同。
 
 ## 当前注册与未来生效
+
+### 留洋计数、日期与出场证据
+
+当前建档样本与欧洲前八联赛赛季名册是独立数据集。展示人数时必须同时给出来源、覆盖范围和数据截止日期；样本量不得写成官方全量人数，也不以合并两份名单来掩盖采集深度差异。
+
+归属日期采用字段证据：赛事报名用 `registration_club.as_of`，其余优先采用覆盖 `registration_club` 的 `source_layers.checked_at`，再用 `verification.last_checked`。每国展示纳入当前样本的最早至最近日期，不将最近一个球员的日期说成全体已更新。构建日期不等于任何来源的新复核。
+
+本赛季比赛信息保留统计截止日和来源核查日。前八名册与五大联赛分钟表按人物、国别、同一俱乐部及一线队层级关联；旧赛季、已转会的不同俱乐部数据、`inferred-zero` 和缺失证据不能补成当前出场。`0` 只代表该字段在该窗口内已知为零；零分钟仍可能有一次临近终场的出场，不能推导零场。
+
+现有五大联赛来源备注中明确写出的场次结构化为 `league_appearances`，沿用原核查日，不宣称本轮重新核源。中国球员已核单场通过 `statistics_scope: "club-match"` 展示，不能把单场 1 次或若干报道加总为完整赛季统计。
 
 `registration_club` 只记录当前有效注册。已公告但未生效的转会，应使用 `squad_status: "pending-transfer"`，并把未来俱乐部写入 `training_pathway`、`tournament_participation.note` 或 `verification.notes`。
 

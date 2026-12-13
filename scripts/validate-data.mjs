@@ -13,6 +13,7 @@ import { loadForecastInput, validateForecastInput } from "./lib/world-cup-foreca
 import { validateBigFiveDebutForecastInput } from "./lib/big-five-debut-forecast.mjs";
 import { validateSpainFootballSystem } from "./lib/spain-football-system.mjs";
 import { validateWomenFootball } from "./lib/women-football.mjs";
+import { normalizeClubForComparison } from "../assets/overseas-registration.js";
 
 const requiredPlayerFields = [
   "id",
@@ -1855,19 +1856,6 @@ function validateEuropeTopLeaguesJapanKorea(snapshot) {
 
 const OVERSEAS_INTERNAL_TEXT_PATTERN =
   /这条记录|featured record|checklist|local_name|history_year_range|后续再补|完成本轮核对|本条(?:只|仅)?保留为|历史快照/i;
-const CLUB_NAME_STOP_WORDS = new Set(["fc", "as", "krc", "sc", "osc", "de", "cf", "afc", "kvc", "ac", "tsg"]);
-
-function normalizeClubForComparison(club) {
-  return String(club ?? "")
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, " ")
-    .split(" ")
-    .filter((token) => token && !CLUB_NAME_STOP_WORDS.has(token))
-    .join(" ");
-}
-
 function validateActiveOverseasRecords(overseasHistory, japanKoreaDataset) {
   const activeByIdentity = new Map();
   for (const country of overseasHistory.countries) {
