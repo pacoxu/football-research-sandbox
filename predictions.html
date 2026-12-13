@@ -8,7 +8,7 @@
       name="description"
       content="结合成年实力、青年比赛、职业转化与质量留洋分钟，研究 2030 至 2042 年亚洲球队世界杯晋级前景。"
     />
-    <link rel="stylesheet" href="./assets/styles.css?v=20260725-friend-links" />
+    <link rel="stylesheet" href="./assets/styles.css?v=20261213-player-context" />
   </head>
   <body data-page="predictions">
     <div class="site-shell">
@@ -103,6 +103,7 @@
                     <th data-forecast-copy="ranking.tier">分档</th>
                     <th data-forecast-copy="ranking.trend">趋势</th>
                     <th data-forecast-copy="ranking.confidence">数据可信度</th>
+                    <th data-forecast-copy="context.shortTitle">球员路径参考</th>
                   </tr>
                 </thead>
                 <tbody id="forecastTableBody"></tbody>
@@ -125,6 +126,23 @@
             <h3 data-forecast-copy="china.sensitivity">敏感度，不是正式预测</h3>
             <div id="forecastChinaSensitivity" class="forecast-sensitivity-grid"></div>
           </article>
+        </section>
+
+        <section id="forecastPlayerContext" class="content-panel">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Player Pathways</p>
+              <h2 data-forecast-copy="context.title">归化补强与青训／留洋规划</h2>
+            </div>
+            <label class="filter-field">
+              <span data-forecast-copy="ranking.team">球队</span>
+              <select id="forecastContextTeam"></select>
+            </label>
+          </div>
+          <p data-forecast-copy="context.scope">仅作定性参考，不额外加分；已有出场与留洋成果不重复计入。海外出生、血缘资格、入籍和转换足协不是同一概念。</p>
+          <p id="forecastContextMeta" class="section-note"></p>
+          <p id="forecastContextHorizon" class="forecast-method-note"></p>
+          <div id="forecastContextCards" class="forecast-context-grid" aria-live="polite"></div>
         </section>
 
         <section class="content-panel">
@@ -173,6 +191,6 @@
       </footer>
     </div>
 
-    <script type="module" src="./assets/app.js?v=20261004-youth-disputes"></script>
+    <script type="module" src="./assets/app.js?v=20261213-player-context"></script>
   </body>
 </html>
