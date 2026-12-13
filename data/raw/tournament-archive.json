@@ -1307,6 +1307,306 @@
     ]
   },
   {
+    "id": "afc-asian-cup-2027",
+    "confederation": "AFC",
+    "competition_name": "AFC Asian Cup Saudi Arabia 2027",
+    "level": "senior",
+    "edition_label": "2027",
+    "source_version": [
+      {
+        "type": "afc-final-draw",
+        "label": "AFC: Saudi Arabia 2027 final draw results",
+        "url": "https://www.the-afc.com/en/national/afc_asian_cup.html/news/asiancup2027-road-to-glory-paved",
+        "fields": [
+          "competition_identity",
+          "host",
+          "participants",
+          "final_draw"
+        ]
+      },
+      {
+        "type": "afc-tournament-home",
+        "label": "AFC: Yemen complete the Saudi Arabia 2027 cast",
+        "url": "https://www.the-afc.com/en/national/afc_asian_cup.html/news/yemen-complete-saudi-arabia-2027-cast",
+        "fields": [
+          "participants"
+        ]
+      },
+      {
+        "type": "afc-tournament-home",
+        "label": "AFC: important update on the AFC Asian Cup Saudi Arabia 2027 dates (2026-11-03)",
+        "url": "https://www.the-afc.com/en/national/afc_asian_cup.html/news/important-update-afc-asian-cup-saudi-arabia-2027%E2%84%A2",
+        "fields": [
+          "date_range",
+          "status"
+        ],
+        "note": "Moves the finals to 23 December 2027 - 21 January 2028, subject to FIFA approval."
+      },
+      {
+        "type": "afc-match-schedule",
+        "label": "AFC: superseded match schedule of 26 October 2026",
+        "url": "https://assets.the-afc.com/2027_AFC_Asian_Cup/AFC-Asian-Cup-Saudi-Arabia-2027%E2%84%A2_Match-Schedule__caa-26-Oct-2026.pdf",
+        "fields": [
+          "china_group_stage"
+        ],
+        "note": "Published before the postponement; kept only to document the superseded China fixtures."
+      },
+      {
+        "type": "news-secondary",
+        "label": "Xinhua: AFC moves the 2027 Asian Cup to December 2027",
+        "url": "https://www.news.cn/sports/20261103/0eb42d6845d14f20a2ccad921b10a8bf/c.html",
+        "fields": [
+          "date_range"
+        ]
+      }
+    ],
+    "source_checked_at": "2026-12-12",
+    "source_conflict_note": "The AFC final draw (Riyadh, 2026-05-09) placed 'Lebanon/Yemen' in slot E4; Yemen won the deciding match 2-0 on 2026-06-04, so Group E lists Yemen. On 2026-11-03 the AFC moved the finals from 7 January - 5 February 2027 to 23 December 2027 - 21 January 2028, subject to FIFA approval, so the dates stay provisional. The 26 October schedule had China PR v IR Iran on 9 January (Kingdom Arena, Riyadh), v Syria on 14 January (Jeddah) and v Kyrgyz Republic on 18 January (Kingdom Arena), all 16:30 local / 21:30 Beijing; those fixtures are superseded and are not recorded as scheduled until the AFC republishes the match schedule. Round 2 qualifiers carry no confirmed_at because the AFC confirmed them collectively when Round 2 ended on 2024-06-11.",
+    "host": "Saudi Arabia",
+    "date_range": {
+      "start": "2027-12-23",
+      "end": "2028-01-21"
+    },
+    "date_precision": "provisional",
+    "status": "upcoming",
+    "champion": null,
+    "runner_up": null,
+    "participants": {
+      "status": "complete",
+      "teams": [
+        {
+          "team": "Saudi Arabia",
+          "entry_status": "host",
+          "qualification_route": "Host nation"
+        },
+        {
+          "team": "Kuwait",
+          "entry_status": "qualified",
+          "qualification_route": "AFC Asian Qualifiers Round 2 group top two (2026 FIFA World Cup preliminary joint qualification)"
+        },
+        {
+          "team": "Oman",
+          "entry_status": "qualified",
+          "qualification_route": "AFC Asian Qualifiers Round 2 group top two (2026 FIFA World Cup preliminary joint qualification)"
+        },
+        {
+          "team": "Palestine",
+          "entry_status": "qualified",
+          "qualification_route": "AFC Asian Qualifiers Round 2 group top two (2026 FIFA World Cup preliminary joint qualification)"
+        },
+        {
+          "team": "Uzbekistan",
+          "entry_status": "qualified",
+          "qualification_route": "AFC Asian Qualifiers Round 2 group top two (2026 FIFA World Cup preliminary joint qualification)"
+        },
+        {
+          "team": "Bahrain",
+          "entry_status": "qualified",
+          "qualification_route": "AFC Asian Qualifiers Round 2 group top two (2026 FIFA World Cup preliminary joint qualification)"
+        },
+        {
+          "team": "DPR Korea",
+          "entry_status": "qualified",
+          "qualification_route": "AFC Asian Qualifiers Round 2 group top two (2026 FIFA World Cup preliminary joint qualification)"
+        },
+        {
+          "team": "Jordan",
+          "entry_status": "qualified",
+          "qualification_route": "AFC Asian Qualifiers Round 2 group top two (2026 FIFA World Cup preliminary joint qualification)"
+        },
+        {
+          "team": "IR Iran",
+          "entry_status": "qualified",
+          "qualification_route": "AFC Asian Qualifiers Round 2 group top two (2026 FIFA World Cup preliminary joint qualification)"
+        },
+        {
+          "team": "Syria",
+          "entry_status": "qualified",
+          "qualification_route": "AFC Asian Cup 2027 Qualifiers Final Round group winner"
+        },
+        {
+          "team": "Kyrgyz Republic",
+          "entry_status": "qualified",
+          "qualification_route": "AFC Asian Qualifiers Round 2 group top two (2026 FIFA World Cup preliminary joint qualification)"
+        },
+        {
+          "team": "China PR",
+          "entry_status": "qualified",
+          "qualification_route": "AFC Asian Qualifiers Round 2 group top two (2026 FIFA World Cup preliminary joint qualification)"
+        },
+        {
+          "team": "Australia",
+          "entry_status": "qualified",
+          "qualification_route": "AFC Asian Qualifiers Round 2 group top two (2026 FIFA World Cup preliminary joint qualification)"
+        },
+        {
+          "team": "Tajikistan",
+          "entry_status": "qualified",
+          "qualification_route": "AFC Asian Cup 2027 Qualifiers Final Round group winner"
+        },
+        {
+          "team": "Iraq",
+          "entry_status": "qualified",
+          "qualification_route": "AFC Asian Qualifiers Round 2 group top two (2026 FIFA World Cup preliminary joint qualification)"
+        },
+        {
+          "team": "Singapore",
+          "entry_status": "qualified",
+          "qualification_route": "AFC Asian Cup 2027 Qualifiers Final Round group winner"
+        },
+        {
+          "team": "Korea Republic",
+          "entry_status": "qualified",
+          "qualification_route": "AFC Asian Qualifiers Round 2 group top two (2026 FIFA World Cup preliminary joint qualification)"
+        },
+        {
+          "team": "United Arab Emirates",
+          "entry_status": "qualified",
+          "qualification_route": "AFC Asian Qualifiers Round 2 group top two (2026 FIFA World Cup preliminary joint qualification)"
+        },
+        {
+          "team": "Vietnam",
+          "entry_status": "qualified",
+          "qualification_route": "AFC Asian Cup 2027 Qualifiers Final Round group winner"
+        },
+        {
+          "team": "Yemen",
+          "entry_status": "qualified",
+          "qualification_route": "AFC Asian Cup 2027 Qualifiers Final Round group winner",
+          "confirmed_at": "2026-06-04"
+        },
+        {
+          "team": "Japan",
+          "entry_status": "qualified",
+          "qualification_route": "AFC Asian Qualifiers Round 2 group top two (2026 FIFA World Cup preliminary joint qualification)"
+        },
+        {
+          "team": "Qatar",
+          "entry_status": "qualified",
+          "qualification_route": "AFC Asian Qualifiers Round 2 group top two (2026 FIFA World Cup preliminary joint qualification)"
+        },
+        {
+          "team": "Thailand",
+          "entry_status": "qualified",
+          "qualification_route": "AFC Asian Cup 2027 Qualifiers Final Round group winner"
+        },
+        {
+          "team": "Indonesia",
+          "entry_status": "qualified",
+          "qualification_route": "AFC Asian Qualifiers Round 2 group top two (2026 FIFA World Cup preliminary joint qualification)"
+        }
+      ]
+    },
+    "final_draw": {
+      "status": "complete",
+      "groups": [
+        {
+          "name": "Group A",
+          "teams": [
+            "Saudi Arabia",
+            "Kuwait",
+            "Oman",
+            "Palestine"
+          ]
+        },
+        {
+          "name": "Group B",
+          "teams": [
+            "Uzbekistan",
+            "Bahrain",
+            "DPR Korea",
+            "Jordan"
+          ]
+        },
+        {
+          "name": "Group C",
+          "teams": [
+            "IR Iran",
+            "Syria",
+            "Kyrgyz Republic",
+            "China PR"
+          ]
+        },
+        {
+          "name": "Group D",
+          "teams": [
+            "Australia",
+            "Tajikistan",
+            "Iraq",
+            "Singapore"
+          ]
+        },
+        {
+          "name": "Group E",
+          "teams": [
+            "Korea Republic",
+            "United Arab Emirates",
+            "Vietnam",
+            "Yemen"
+          ]
+        },
+        {
+          "name": "Group F",
+          "teams": [
+            "Japan",
+            "Qatar",
+            "Thailand",
+            "Indonesia"
+          ]
+        }
+      ]
+    },
+    "china_status": "qualified",
+    "china_summary": "中国队以世预赛亚洲区第二阶段小组前二直接晋级 2027 沙特亚洲杯，抽签落位 C 组，同组为伊朗、叙利亚和吉尔吉斯斯坦。亚足联 2026-11-03 宣布将赛事改到 2027-12-23 至 2028-01-21（待国际足联批准），原定 1 月的中国队赛程作废，新赛程待公布。邵佳一执教的国足 11 月肇庆集训后热身 2 比 0 胜马来西亚、2 比 2 平巴林。",
+    "china_detail_scope": "group-draw",
+    "china_matches": [],
+    "china_group_stage": {
+      "group": "Group C",
+      "teams": [
+        "IR Iran",
+        "Syria",
+        "Kyrgyz Republic",
+        "China PR"
+      ],
+      "fixtures": []
+    },
+    "china_key_players": [],
+    "source_links": [
+      {
+        "label": "AFC: Saudi Arabia 2027 final draw results",
+        "url": "https://www.the-afc.com/en/national/afc_asian_cup.html/news/asiancup2027-road-to-glory-paved"
+      },
+      {
+        "label": "AFC: Yemen complete the Saudi Arabia 2027 cast",
+        "url": "https://www.the-afc.com/en/national/afc_asian_cup.html/news/yemen-complete-saudi-arabia-2027-cast"
+      },
+      {
+        "label": "AFC: Asian Cup 2027 dates update",
+        "url": "https://www.the-afc.com/en/national/afc_asian_cup.html/news/important-update-afc-asian-cup-saudi-arabia-2027%E2%84%A2"
+      },
+      {
+        "label": "AFC: match schedule finalised (superseded)",
+        "url": "https://www.the-afc.com/en/national/afc_asian_cup.html/news/match-schedule-finalised-asiancup2027"
+      },
+      {
+        "label": "AFC Asian Cup Saudi Arabia 2027 competition regulations",
+        "url": "https://assets.the-afc.com/downloads/tournament-regulations/AFC-Asian-Cup-Saudi-Arabia-2027%E2%84%A2-Competition-Regulations-20oct-upd.pdf"
+      },
+      {
+        "label": "Xinhua: Asian Cup moved to December 2027",
+        "url": "https://www.news.cn/sports/20261103/0eb42d6845d14f20a2ccad921b10a8bf/c.html"
+      },
+      {
+        "label": "CFA: China men's national team November camp",
+        "url": "https://www.thecfa.cn/jxtz/20261107/38401.html"
+      },
+      {
+        "label": "CFA: China beat Malaysia and drew Bahrain in November friendlies",
+        "url": "https://www.thecfa.cn:30785/xwen/20261118/38454.html"
+      }
+    ]
+  },
+  {
     "id": "afc-u23-2020",
     "confederation": "AFC",
     "competition_name": "AFC U23 Championship Thailand 2020",
@@ -5591,6 +5891,263 @@
         "source_url": "https://assets.the-afc.com/2026_AFC_U17_Asian_Cup/Finals/Download/Squad_Lists/AFC-U17-Asian-Cup-Saudi-Arabia-2026---Final-Squad-Lists.pdf",
         "source_checked_at": "2026-07-19",
         "note": "Iran did not participate in the AFC U17 Asian Cup 2026 finals; no inferred roster is created."
+      }
+    ]
+  },
+  {
+    "id": "afc-u17-2027",
+    "confederation": "AFC",
+    "competition_name": "AFC U17 Asian Cup Uzbekistan 2027",
+    "level": "u17",
+    "edition_label": "2027",
+    "source_version": [
+      {
+        "type": "afc-tournament-home",
+        "label": "AFC Executive Committee: Uzbekistan to host the AFC U17 Asian Cup 2027",
+        "url": "https://www.the-afc.com/en/about_afc/committees.html/news/japan-to-host-afc-u23-asian-cup-2028%E2%84%A2",
+        "fields": [
+          "competition_identity",
+          "host"
+        ]
+      },
+      {
+        "type": "afc-match-schedule",
+        "label": "AFC U17 2027 qualifiers draw results and match schedule",
+        "url": "https://assets.the-afc.com/2027_AFC_U17_Asian_Cup/Download/AFC-U17-Asian-Cup-Uzbekistan-2027-Qualifiers---Draw-Results-&-Match-Schedule.pdf",
+        "fields": [
+          "qualifiers"
+        ]
+      },
+      {
+        "type": "afc-tournament-home",
+        "label": "AFC: Uzbekistan 2027 cast finalised",
+        "url": "https://www.the-afc.com/en/national/afc_u17_asian_cup.html/news/uzbekistan-2027-cast-finalised",
+        "fields": [
+          "participants",
+          "date_range",
+          "final_draw"
+        ]
+      }
+    ],
+    "source_checked_at": "2026-12-12",
+    "source_conflict_note": "The AFC Executive Committee moved hosting from Saudi Arabia to Uzbekistan on 2026-07-30. The AFC article of 2026-11-21 gives 13-29 May 2027, while the qualifiers draw article of 2026-08-27 said 12-29 May; dates stay provisional until the AFC match schedule is published. All 16 finalists are confirmed; the final draw (scheduled for 2027-02-18) is pending. Per-team confirmed_at is omitted because the AFC confirmed the field collectively when the qualifiers ended on 2026-11-20.",
+    "host": "Uzbekistan",
+    "date_range": {
+      "start": "2027-05-13",
+      "end": "2027-05-29"
+    },
+    "date_precision": "provisional",
+    "status": "upcoming",
+    "champion": null,
+    "runner_up": null,
+    "participants": {
+      "status": "complete",
+      "teams": [
+        {
+          "team": "Uzbekistan",
+          "entry_status": "host",
+          "qualification_route": "Host nation"
+        },
+        {
+          "team": "Australia",
+          "entry_status": "qualified",
+          "qualification_route": "Automatic entry as an AFC representative at the FIFA U-17 World Cup Qatar 2026"
+        },
+        {
+          "team": "China PR",
+          "entry_status": "qualified",
+          "qualification_route": "Automatic entry as an AFC representative at the FIFA U-17 World Cup Qatar 2026"
+        },
+        {
+          "team": "Japan",
+          "entry_status": "qualified",
+          "qualification_route": "Automatic entry as an AFC representative at the FIFA U-17 World Cup Qatar 2026"
+        },
+        {
+          "team": "Korea Republic",
+          "entry_status": "qualified",
+          "qualification_route": "Automatic entry as an AFC representative at the FIFA U-17 World Cup Qatar 2026"
+        },
+        {
+          "team": "Qatar",
+          "entry_status": "qualified",
+          "qualification_route": "Automatic entry as an AFC representative at the FIFA U-17 World Cup Qatar 2026"
+        },
+        {
+          "team": "Saudi Arabia",
+          "entry_status": "qualified",
+          "qualification_route": "Automatic entry as an AFC representative at the FIFA U-17 World Cup Qatar 2026"
+        },
+        {
+          "team": "Tajikistan",
+          "entry_status": "qualified",
+          "qualification_route": "Automatic entry as an AFC representative at the FIFA U-17 World Cup Qatar 2026"
+        },
+        {
+          "team": "Vietnam",
+          "entry_status": "qualified",
+          "qualification_route": "Automatic entry as an AFC representative at the FIFA U-17 World Cup Qatar 2026"
+        },
+        {
+          "team": "Indonesia",
+          "entry_status": "qualified",
+          "qualification_route": "AFC U17 Asian Cup 2027 Qualifiers Group A winner"
+        },
+        {
+          "team": "Iraq",
+          "entry_status": "qualified",
+          "qualification_route": "AFC U17 Asian Cup 2027 Qualifiers Group B winner"
+        },
+        {
+          "team": "Syria",
+          "entry_status": "qualified",
+          "qualification_route": "AFC U17 Asian Cup 2027 Qualifiers Group C winner"
+        },
+        {
+          "team": "IR Iran",
+          "entry_status": "qualified",
+          "qualification_route": "AFC U17 Asian Cup 2027 Qualifiers Group D winner"
+        },
+        {
+          "team": "India",
+          "entry_status": "qualified",
+          "qualification_route": "AFC U17 Asian Cup 2027 Qualifiers Group E winner"
+        },
+        {
+          "team": "Yemen",
+          "entry_status": "qualified",
+          "qualification_route": "AFC U17 Asian Cup 2027 Qualifiers Group F winner"
+        },
+        {
+          "team": "Lebanon",
+          "entry_status": "qualified",
+          "qualification_route": "AFC U17 Asian Cup 2027 Qualifiers Group G winner"
+        }
+      ]
+    },
+    "final_draw": {
+      "status": "pending",
+      "groups": []
+    },
+    "qualifiers": [
+      {
+        "phase": "Qualification Phase",
+        "status": "drawn",
+        "date_range": {
+          "start": "2026-11-08",
+          "end": "2026-11-20"
+        },
+        "format_note": "Seven centralised groups of five; group winners join the host and the eight automatic entrants. The finals use four groups of four, and the top eight qualify for the FIFA U-17 World Cup Qatar 2027.",
+        "groups": [
+          {
+            "name": "Group A",
+            "host": "Yangon, Myanmar",
+            "teams": [
+              "Indonesia",
+              "Myanmar",
+              "Afghanistan",
+              "Philippines",
+              "Cambodia"
+            ]
+          },
+          {
+            "name": "Group B",
+            "host": "Buriram, Thailand",
+            "teams": [
+              "Thailand",
+              "Iraq",
+              "Hong Kong, China",
+              "Chinese Taipei",
+              "Maldives"
+            ]
+          },
+          {
+            "name": "Group C",
+            "host": "Abu Dhabi, United Arab Emirates",
+            "teams": [
+              "United Arab Emirates",
+              "Bangladesh",
+              "Syria",
+              "Bhutan",
+              "Macau"
+            ]
+          },
+          {
+            "name": "Group D",
+            "host": "Vientiane, Laos",
+            "teams": [
+              "IR Iran",
+              "Laos",
+              "Jordan",
+              "Pakistan",
+              "Sri Lanka"
+            ]
+          },
+          {
+            "name": "Group E",
+            "host": "Kuala Lumpur, Malaysia",
+            "teams": [
+              "India",
+              "Malaysia",
+              "Palestine",
+              "Singapore",
+              "Guam"
+            ]
+          },
+          {
+            "name": "Group F",
+            "host": "Bishkek, Kyrgyz Republic",
+            "teams": [
+              "Yemen",
+              "Turkmenistan",
+              "Kyrgyz Republic",
+              "Mongolia",
+              "Northern Mariana Islands"
+            ]
+          },
+          {
+            "name": "Group G",
+            "host": "Salalah, Oman",
+            "teams": [
+              "Oman",
+              "Kuwait",
+              "Bahrain",
+              "Lebanon",
+              "Brunei Darussalam"
+            ]
+          }
+        ]
+      }
+    ],
+    "china_status": "qualified",
+    "china_summary": "中国 U17（2010 年龄段）凭 2026 U17 亚洲杯亚军、作为亚足联代表参加 2026 卡塔尔 U17 世界杯的身份，直接获得 2027 乌兹别克斯坦 U17 亚洲杯资格，免踢预选赛。决赛圈 16 队已全部确定，抽签定于 2027-02-18；前八名获得 2027 卡塔尔 U17 世界杯资格。该年龄段 U16 由张耀坤执教，2026 年 10 至 11 月在多哈海湾杯 5 战 2 胜 1 平 2 负，半决赛 0 比 4 负埃及。",
+    "china_detail_scope": "none",
+    "china_matches": [],
+    "china_key_players": [],
+    "source_links": [
+      {
+        "label": "AFC: Uzbekistan to host the AFC U17 Asian Cup 2027",
+        "url": "https://www.the-afc.com/en/about_afc/committees.html/news/japan-to-host-afc-u23-asian-cup-2028%E2%84%A2"
+      },
+      {
+        "label": "AFC: Uzbekistan 2027 hopefuls discover qualification path",
+        "url": "https://www.the-afc.com/en/national/afc_u17_asian_cup.html/news/uzbekistan-2027-hopefuls-discover-qualification-path"
+      },
+      {
+        "label": "AFC U17 2027 qualifiers draw results and match schedule",
+        "url": "https://assets.the-afc.com/2027_AFC_U17_Asian_Cup/Download/AFC-U17-Asian-Cup-Uzbekistan-2027-Qualifiers---Draw-Results-&-Match-Schedule.pdf"
+      },
+      {
+        "label": "AFC: Uzbekistan 2027 cast finalised",
+        "url": "https://www.the-afc.com/en/national/afc_u17_asian_cup.html/news/uzbekistan-2027-cast-finalised"
+      },
+      {
+        "label": "CFA: China U16 sixth camp notice",
+        "url": "https://www.thecfa.cn/jxtz/20261002/38245.html"
+      },
+      {
+        "label": "CFA: China U16 at the Gulf Cup in Doha",
+        "url": "https://www.thecfa.cn/zhongguozhidui/20261102/38360.html"
       }
     ]
   },
@@ -23296,10 +23853,42 @@
         "fields": [
           "date_range"
         ]
+      },
+      {
+        "type": "fifa-report",
+        "label": "FIFA: Spain, Germany, Ukraine and Croatia qualify",
+        "url": "https://www.fifa.com/en/news/articles/spain-germany-ukraine-croatia-qualify",
+        "fields": [
+          "participants"
+        ]
+      },
+      {
+        "type": "fifa-report",
+        "label": "FIFA: Costa Rica and USA qualify",
+        "url": "https://www.fifa.com/en/news/articles/costa-rica-usa-qualify-fifa-u20-world-cup-2027",
+        "fields": [
+          "participants"
+        ]
+      },
+      {
+        "type": "fifa-report",
+        "label": "FIFA: Canada and Mexico qualify",
+        "url": "https://www.fifa.com/en/news/articles/canada-mexico-qualify-fifa-u20-world-cup-azerbaijan-uzbekistan-2027",
+        "fields": [
+          "participants"
+        ]
+      },
+      {
+        "type": "fifa-report",
+        "label": "FIFA: New Zealand and Tahiti qualify",
+        "url": "https://www.fifa.com/en/news/articles/new-zealand-tahiti-qualify",
+        "fields": [
+          "participants"
+        ]
       }
     ],
-    "source_checked_at": "2026-11-13",
-    "source_conflict_note": "Co-hosts and dates (17 September to 9 October 2027, set by the Bureau of the FIFA Council on 2026-10-22) are confirmed; qualified finalists and groups remain pending.",
+    "source_checked_at": "2026-12-12",
+    "source_conflict_note": "Co-hosts and dates (17 September to 9 October 2027, set by the Bureau of the FIFA Council on 2026-10-22) are confirmed. FIFA has confirmed 10 qualified teams from UEFA, Concacaf and OFC; confirmed_at uses the FIFA article publication date (UTC). Denmark, which beat Italy on penalties in the UEFA play-off, goes to the FIFA U-20 World Cup Play-off Tournament and is not listed. CONMEBOL (Colombia, 22 January - 7 February 2027), CAF (Ghana, February - March 2027) and AFC (AFC U20 Asian Cup, Hangzhou, 24 March - 10 April 2027) qualifiers remain pending, as do the play-off tournament and the final draw.",
     "host": "Azerbaijan / Uzbekistan",
     "date_range": {
       "start": "2027-09-17",
@@ -23319,6 +23908,66 @@
         {
           "team": "Uzbekistan",
           "entry_status": "host"
+        },
+        {
+          "team": "Spain",
+          "entry_status": "qualified",
+          "qualification_route": "UEFA European Under-19 Championship 2026 semi-finalist (champion)",
+          "confirmed_at": "2026-07-10"
+        },
+        {
+          "team": "Germany",
+          "entry_status": "qualified",
+          "qualification_route": "UEFA European Under-19 Championship 2026 semi-finalist (runner-up)",
+          "confirmed_at": "2026-07-10"
+        },
+        {
+          "team": "Ukraine",
+          "entry_status": "qualified",
+          "qualification_route": "UEFA European Under-19 Championship 2026 semi-finalist",
+          "confirmed_at": "2026-07-10"
+        },
+        {
+          "team": "Croatia",
+          "entry_status": "qualified",
+          "qualification_route": "UEFA European Under-19 Championship 2026 semi-finalist",
+          "confirmed_at": "2026-07-10"
+        },
+        {
+          "team": "Costa Rica",
+          "entry_status": "qualified",
+          "qualification_route": "Concacaf Under-20 Championship 2026 quarter-final winner",
+          "confirmed_at": "2026-08-04"
+        },
+        {
+          "team": "USA",
+          "entry_status": "qualified",
+          "qualification_route": "Concacaf Under-20 Championship 2026 quarter-final winner",
+          "confirmed_at": "2026-08-04"
+        },
+        {
+          "team": "Canada",
+          "entry_status": "qualified",
+          "qualification_route": "Concacaf Under-20 Championship 2026 quarter-final winner",
+          "confirmed_at": "2026-08-05"
+        },
+        {
+          "team": "Mexico",
+          "entry_status": "qualified",
+          "qualification_route": "Concacaf Under-20 Championship 2026 quarter-final winner",
+          "confirmed_at": "2026-08-05"
+        },
+        {
+          "team": "New Zealand",
+          "entry_status": "qualified",
+          "qualification_route": "OFC U-19 Men's Championship 2026 semi-final winner",
+          "confirmed_at": "2026-09-10"
+        },
+        {
+          "team": "Tahiti",
+          "entry_status": "qualified",
+          "qualification_route": "OFC U-19 Men's Championship 2026 semi-final winner",
+          "confirmed_at": "2026-09-10"
         }
       ]
     },
@@ -23327,7 +23976,7 @@
       "groups": []
     },
     "china_status": "preparation",
-    "china_summary": "2027 世青赛由阿塞拜疆和乌兹别克斯坦合办，国际足联已确定赛期为 2027-09-17 至 2027-10-09；中国队需经 2027 U20 亚洲杯争取资格，参赛名单和分组待官方公布。",
+    "china_summary": "2027 世青赛由阿塞拜疆和乌兹别克斯坦合办，赛期 2027-09-17 至 2027-10-09；24 支决赛圈球队中已确定 12 支（2 个东道主 + 欧洲 4 队、中北美 4 队、大洋洲 2 队）。中国队需经 2027 年 3 月杭州 U20 亚洲杯争取资格，分组待抽签。",
     "china_detail_scope": "none",
     "china_matches": [],
     "china_key_players": [],
@@ -23339,6 +23988,22 @@
       {
         "label": "FIFA: Bureau of the Council sets the U-20 World Cup 2027 dates",
         "url": "https://inside.fifa.com/en/news/bureau-council-key-decisions"
+      },
+      {
+        "label": "FIFA: Spain, Germany, Ukraine and Croatia qualify",
+        "url": "https://www.fifa.com/en/news/articles/spain-germany-ukraine-croatia-qualify"
+      },
+      {
+        "label": "FIFA: Costa Rica and USA qualify",
+        "url": "https://www.fifa.com/en/news/articles/costa-rica-usa-qualify-fifa-u20-world-cup-2027"
+      },
+      {
+        "label": "FIFA: Canada and Mexico qualify",
+        "url": "https://www.fifa.com/en/news/articles/canada-mexico-qualify-fifa-u20-world-cup-azerbaijan-uzbekistan-2027"
+      },
+      {
+        "label": "FIFA: New Zealand and Tahiti qualify",
+        "url": "https://www.fifa.com/en/news/articles/new-zealand-tahiti-qualify"
       }
     ]
   },

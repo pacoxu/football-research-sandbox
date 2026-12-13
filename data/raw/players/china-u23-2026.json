@@ -526,6 +526,15 @@
         "goals": null,
         "minutes": null,
         "note": "新华社转录的亚运会官方23人名单列入；中国足协同日24人集训通知继续列入。"
+      },
+      {
+        "label": "2026 国家队第五期集训",
+        "team": "China PR",
+        "squad_status": "selected",
+        "appearances": null,
+        "goals": null,
+        "minutes": null,
+        "note": "中国足协 2026-11-07 通知列其以英格兰伍尔弗汉普顿流浪者足球俱乐部球员身份入选国家队第五期集训（肇庆，11 月 9–18 日）。"
       }
     ],
     "external_links": [
@@ -568,13 +577,47 @@
         "type": "news",
         "label": "Xinhua official 23-player Asian Games roster",
         "url": "https://www.xinhuanet.com/sports/20260901/cf20df167b9f48aabb679a2ee43a4c7b/c.html"
+      },
+      {
+        "type": "official",
+        "label": "CFA senior fifth camp notice",
+        "url": "https://www.thecfa.cn/jxtz/20261107/38401.html"
+      },
+      {
+        "type": "match",
+        "label": "Wolves U21 report: Wolves 6-1 Preston North End",
+        "url": "https://www.wolves.co.uk/news/academy/2026-11-23-u21-report-wolves-x-x-preston-north-end/"
       }
     ],
     "verification": {
       "status": "verified",
-      "last_checked": "2026-07-26",
-      "notes": "2026-01-30 狼队官方确认永久签下徐彬，2026-03-20 中国足协通知记录其巴恩斯利外租，2026-06-06 狼队留队名单继续将其列为 24 岁以下合同球员。当前按租借结束后回到狼队合同体系处理，2026/27 一线队、U21 或再次外租安排待确认。"
-    }
+      "last_checked": "2026-12-12",
+      "notes": "2026-01-30 狼队官方确认永久签下徐彬，2026-03-20 中国足协通知记录其巴恩斯利外租，2026-06-06 狼队留队名单继续将其列为 24 岁以下合同球员。当前按租借结束后回到狼队合同体系处理，2026/27 一线队、U21 或再次外租安排待确认。 2026-12-12 复核：中国足协 2026-11-07 国家队第五期集训通知写作英格兰伍尔弗汉普顿流浪者足球俱乐部；狼队官网 11-23 U21 战报显示其在英超杯对普雷斯顿首发并于第 58 分钟被换下。U21 出场不等同一线队出场。"
+    },
+    "source_layers": [
+      {
+        "checked_at": "2026-12-12",
+        "fields": [
+          "registration_club"
+        ],
+        "type": "national-fa-profile",
+        "label": "CFA senior fifth camp notice",
+        "url": "https://www.thecfa.cn/jxtz/20261107/38401.html",
+        "confidence": "high",
+        "claim": "The official November 2026 CFA senior call-up records Xu Bin's organization as Wolverhampton Wanderers (英格兰伍尔弗汉普顿流浪者足球俱乐部)."
+      },
+      {
+        "checked_at": "2026-12-12",
+        "fields": [
+          "registration_club"
+        ],
+        "type": "match-report",
+        "label": "Wolves U21 report: Wolves 6-1 Preston North End",
+        "url": "https://www.wolves.co.uk/news/academy/2026-11-23-u21-report-wolves-x-x-preston-north-end/",
+        "confidence": "high",
+        "claim": "Wolves' official report on the 23 November 2026 Premier League Cup match lists Xu Bin in the U21 starting XI, replaced in the 58th minute of a 6-1 win over Preston North End."
+      }
+    ]
   },
   {
     "id": "cn-xiang-yuwang-2003",
@@ -1213,8 +1256,8 @@
       "name": "FC Den Bosch",
       "country": "Netherlands",
       "organization_type": "professional-club-unspecified",
-      "status": "tournament-snapshot",
-      "as_of": "2025-12-30"
+      "status": "current",
+      "note": "FC Den Bosch 官网宣布从陕西联合续租王博豪一个赛季（2026/27）。"
     },
     "training_pathway": [
       {
@@ -1223,6 +1266,13 @@
         "country": "Netherlands",
         "note": "AFC U23 2026 终报名表列为当前俱乐部。",
         "organization_type": "professional-club-unspecified"
+      },
+      {
+        "stage_label": "2026/27 邓博施续租",
+        "organization": "FC Den Bosch",
+        "country": "Netherlands",
+        "organization_type": "professional-club-unspecified",
+        "note": "FC Den Bosch 官网宣布从陕西联合续租一个赛季；俱乐部称其 2025/26 赛季正式比赛 19 场（联赛 17 场、杯赛 2 场）。"
       }
     ],
     "focus_tags": [
@@ -1284,13 +1334,31 @@
         "type": "transfermarkt",
         "label": "Transfermarkt profile",
         "url": "https://www.transfermarkt.com/bohao-wang/profil/spieler/1155374"
+      },
+      {
+        "type": "official",
+        "label": "FC Den Bosch loan extension announcement",
+        "url": "https://www.fcdenbosch.nl/bohao-wang-ook-dit-seizoen-in-de-vliert/"
       }
     ],
     "verification": {
       "status": "verified",
-      "last_checked": "2026-06-27",
-      "notes": "FC Den Bosch 2025-08-14 官方公告确认王博豪租借加盟；截至 2026-06-27 仍可在俱乐部一线队名单中检索到，作为当前荷乙留洋样本保留。"
-    }
+      "last_checked": "2026-12-12",
+      "notes": "FC Den Bosch 2025-08-14 官方公告确认王博豪租借加盟；截至 2026-06-27 仍可在俱乐部一线队名单中检索到，作为当前荷乙留洋样本保留。 2026-12-12 复核：FC Den Bosch 官网续租公告确认其 2026/27 赛季继续效力邓博施，注册口径由 AFC 报名快照改为 current。"
+    },
+    "source_layers": [
+      {
+        "checked_at": "2026-12-12",
+        "fields": [
+          "registration_club"
+        ],
+        "type": "club-profile",
+        "label": "FC Den Bosch loan extension announcement",
+        "url": "https://www.fcdenbosch.nl/bohao-wang-ook-dit-seizoen-in-de-vliert/",
+        "confidence": "high",
+        "claim": "FC Den Bosch announced that Bohao Wang's loan from Shaanxi Union was extended for the 2026/27 season."
+      }
+    ]
   },
   {
     "id": "cn-yang-haoyu-2006",
@@ -1657,6 +1725,15 @@
         "goals": null,
         "minutes": null,
         "note": "新华社转录的亚运会官方23人名单列入；中国足协同日24人集训通知继续列入。"
+      },
+      {
+        "label": "2026 国家队第五期集训",
+        "team": "China PR",
+        "squad_status": "selected",
+        "appearances": null,
+        "goals": null,
+        "minutes": null,
+        "note": "中国足协 2026-11-07 通知列其以青岛西海岸足球俱乐部球员身份入选国家队第五期集训。"
       }
     ],
     "external_links": [
@@ -1694,13 +1771,31 @@
         "type": "news",
         "label": "Xinhua official 23-player Asian Games roster",
         "url": "https://www.xinhuanet.com/sports/20260901/cf20df167b9f48aabb679a2ee43a4c7b/c.html"
+      },
+      {
+        "type": "official",
+        "label": "CFA senior fifth camp notice",
+        "url": "https://www.thecfa.cn/jxtz/20261107/38401.html"
       }
     ],
     "verification": {
       "status": "verified",
-      "last_checked": "2026-07-19",
-      "notes": "AFC U23 终报名表校对基础信息与当前俱乐部；新华社人物稿直接支撑 2016 年进入马竞青训、2023 年签职业合同并转往科尔内利亚、2025 年初回国加盟青岛西海岸的时间线。"
-    }
+      "last_checked": "2026-12-12",
+      "notes": "AFC U23 终报名表校对基础信息与当前俱乐部；新华社人物稿直接支撑 2016 年进入马竞青训、2023 年签职业合同并转往科尔内利亚、2025 年初回国加盟青岛西海岸的时间线。 2026-12-12 复核：中国足协 2026-11-07 国家队第五期集训通知写作青岛西海岸足球俱乐部。"
+    },
+    "source_layers": [
+      {
+        "checked_at": "2026-12-12",
+        "fields": [
+          "registration_club"
+        ],
+        "type": "national-fa-profile",
+        "label": "CFA senior fifth camp notice",
+        "url": "https://www.thecfa.cn/jxtz/20261107/38401.html",
+        "confidence": "high",
+        "claim": "The official November 2026 CFA senior call-up records Li Hao's organization as Qingdao West Coast FC (青岛西海岸足球俱乐部)."
+      }
+    ]
   },
   {
     "id": "cn-bao-shimeng-2003",
@@ -2455,6 +2550,15 @@
         "goals": null,
         "minutes": null,
         "note": "新华社转录的亚运会官方23人名单列入；中国足协同日24人集训通知继续列入。"
+      },
+      {
+        "label": "2026 国家队第五期集训",
+        "team": "China PR",
+        "squad_status": "selected",
+        "appearances": null,
+        "goals": null,
+        "minutes": null,
+        "note": "中国足协 2026-11-07 通知列其以上海海港足球俱乐部球员身份入选国家队第五期集训。"
       }
     ],
     "external_links": [
@@ -2527,12 +2631,46 @@
         "type": "news",
         "label": "Xinhua official 23-player Asian Games roster",
         "url": "https://www.xinhuanet.com/sports/20260901/cf20df167b9f48aabb679a2ee43a4c7b/c.html"
+      },
+      {
+        "type": "official",
+        "label": "CFA senior fifth camp notice",
+        "url": "https://www.thecfa.cn/jxtz/20261107/38401.html"
+      },
+      {
+        "type": "match",
+        "label": "CFA report: 2026 FA Cup final",
+        "url": "https://www.thecfa.cn/zuxiebei/20261207/38560.html"
       }
     ],
     "verification": {
       "status": "verified",
-      "last_checked": "2026-07-11",
-      "notes": "中国足协 U20、U22、U23 及成年国家队通知与战报可以连续拼出其从西班牙奥斯皮塔莱特、青岛西海岸到上海海港，再到成年国家队考察线的时间轴。Transfermarkt 与 Sofascore 可交叉校验生日、巴塞罗那出生地、右脚和右边后卫定位。公开身高口径在 175cm 与 182cm 间存在差异，因此当前不硬填高度字段。 已追加 AFC U20 2025 final registration 作为 2025 年龄段国字号名单来源；该赛事 appearances/minutes 已由四场官方 Match Summary 汇总。"
-    }
+      "last_checked": "2026-12-12",
+      "notes": "中国足协 U20、U22、U23 及成年国家队通知与战报可以连续拼出其从西班牙奥斯皮塔莱特、青岛西海岸到上海海港，再到成年国家队考察线的时间轴。Transfermarkt 与 Sofascore 可交叉校验生日、巴塞罗那出生地、右脚和右边后卫定位。公开身高口径在 175cm 与 182cm 间存在差异，因此当前不硬填高度字段。 已追加 AFC U20 2025 final registration 作为 2025 年龄段国字号名单来源；该赛事 appearances/minutes 已由四场官方 Match Summary 汇总。 2026-12-12 复核：中国足协 2026-11-07 国家队第五期集训通知写作上海海港足球俱乐部；足协杯决赛官方战报写到第 14 分钟杨希门前上抢、李帅破门。本轮未汇总国内赛季出场数据。"
+    },
+    "source_layers": [
+      {
+        "checked_at": "2026-12-12",
+        "fields": [
+          "registration_club"
+        ],
+        "type": "national-fa-profile",
+        "label": "CFA senior fifth camp notice",
+        "url": "https://www.thecfa.cn/jxtz/20261107/38401.html",
+        "confidence": "high",
+        "claim": "The official November 2026 CFA senior call-up records Yang Xi's organization as Shanghai Port FC (上海海港足球俱乐部)."
+      },
+      {
+        "checked_at": "2026-12-12",
+        "fields": [
+          "registration_club"
+        ],
+        "type": "match-report",
+        "label": "CFA report: 2026 FA Cup final",
+        "url": "https://www.thecfa.cn/zuxiebei/20261207/38560.html",
+        "confidence": "high",
+        "claim": "The CFA's 2026 FA Cup final report names Yang Xi in Shanghai Port's 14th-minute opening goal move against Yunnan Yukun."
+      }
+    ]
   }
 ]

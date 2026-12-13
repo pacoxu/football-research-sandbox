@@ -1024,19 +1024,27 @@
     }
   },
   "cn-wan-xiang-2009": {
+    "native": "万项",
     "native_verification": {
-      "status": "unresolved",
-      "language_tag": null,
-      "checked_at": "2026-07-19",
-      "sources": [],
-      "attempts": [
+      "status": "verified",
+      "language_tag": "zh-Hans",
+      "checked_at": "2026-12-12",
+      "sources": [
         {
-          "label": "Chinese Football Association national-team and registration archives",
-          "url": "https://www.thecfa.cn/",
-          "checked_at": "2026-07-19"
+          "type": "national-fa-profile",
+          "label": "CFA U17 seventh camp notice",
+          "url": "https://www.thecfa.cn/jxtz/20261028/38339.html",
+          "checked_at": "2026-12-12",
+          "confidence": "high",
+          "fields": [
+            "names.native",
+            "names.zh"
+          ],
+          "claim": "CFA U17 seventh camp notice confirms the official local-script spelling 万项 for Wan Xiang."
         }
       ],
-      "notes": "No independent official source captured an unambiguous local spelling for this player. The registered Latin name remains in use; no transliteration is inferred."
+      "attempts": [],
+      "notes": "Local spelling is retained only because an independent association, league, club, school, or government source is attached."
     }
   },
   "cn-wang-bohao-2005": {

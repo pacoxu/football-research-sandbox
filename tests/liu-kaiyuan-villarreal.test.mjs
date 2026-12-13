@@ -24,6 +24,6 @@ test("keeps Liu Kaiyuan's Juvenil C listing separate from a completed 2026/27 fi
     links.get("El Balón Kaiyuan Liu player page"),
     "https://www.elbalondelacomunitat.es/jugador/29886797"
   );
-  assert.equal(liu.verification.last_checked, "2026-09-02");
+  assert.equal(liu.verification.last_checked, "2026-12-12");
   assert.match(liu.verification.notes, /不能写成新赛季竞赛许可证已完成/);
 });

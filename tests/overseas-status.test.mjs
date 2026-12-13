@@ -116,13 +116,13 @@ test("accepts returned, trial-watch, and pending-effective evidence", () => {
   );
 });
 
-test("keeps the China overseas dataset at 16 active registrations and 5 returned players", async () => {
+test("keeps the China overseas dataset at 14 active registrations and 7 returned players", async () => {
   const dataset = await loadDataset();
   assert.deepEqual(countOverseasStatuses(dataset.players), {
-    "active-registered": 16,
+    "active-registered": 14,
     "pending-effective": 0,
     "trial-watch": 1,
-    returned: 5,
+    returned: 7,
     "historical-only": 0
   });
   const watched = dataset.players.filter((player) => player.overseas_status === "trial-watch");
