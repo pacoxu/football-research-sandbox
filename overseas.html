@@ -8,7 +8,7 @@
       name="description"
       content="查看中日韩当前留洋样本、联赛层级对比与历史记录。"
     />
-    <link rel="stylesheet" href="./assets/styles.css?v=20260725-friend-links" />
+    <link rel="stylesheet" href="./assets/styles.css?v=20261213-overseas-review" />
   </head>
   <body data-page="overseas">
     <div class="site-shell">
@@ -110,6 +110,11 @@
             <p id="overseasTeamLevelNotice" class="section-notice" hidden></p>
             <div id="overseasCurrentPlayers" class="player-card-grid"></div>
             <div id="overseasCurrentEmptyState" class="empty-state" hidden data-i18n="overseas.current.empty">当前筛选条件下没有匹配的现役留洋样本。</div>
+            <details id="overseasReviewDetails" class="youth-team-details" hidden>
+              <summary id="overseasReviewSummary"></summary>
+              <p id="overseasReviewNote" class="small-note"></p>
+              <div id="overseasReviewPlayers" class="player-card-grid"></div>
+            </details>
           </article>
 
           <article class="content-panel">
@@ -251,6 +256,6 @@
       </footer>
     </div>
 
-    <script type="module" src="./assets/app.js?v=20261004-youth-disputes"></script>
+    <script type="module" src="./assets/app.js?v=20261213-overseas-review"></script>
   </body>
 </html>

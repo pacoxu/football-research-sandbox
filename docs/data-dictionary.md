@@ -303,6 +303,10 @@ loader 在内存数据中保留 `name_verification` 供质量统计使用，并�
 
 `big_five_appearance_checklist.entries[].featured_record_id` 必须指向同一国家的 `featured_records[].id`。checklist 的 `appearances` 和 `goals` 只统计五大联赛顶级联赛正式比赛；featured record 可在 `notes` 中说明杯赛、梯队或低级别经历，但不得并入该数字。
 
+`featured_records[]` 中只有 `active_abroad: true` 的记录算“现役留洋”；缺省或 `false` 都视为历史记录。同一国家同一球员（按 `local_name`）最多一条现役记录，`club` 只写一家当前俱乐部，不用 “A / B” 汇总多段经历；转会后把旧记录改为 `active_abroad: false`，在 `notes` 写明去向、在 `verification.notes` 写明与哪条现役记录冲突，再新增一条当季记录。现役记录必须有 `verification.last_checked`（ISO 日期）和 `verification.notes`（核对依据）。日韩现役记录若核对日期不晚于 `europe-top-leagues-japan-korea.json` 的 `checked_at`，俱乐部须与该数据集一致。`appearance_label`、`summary`、`status`、`notes` 会展示给读者，不写编辑流程说明；内部备注放在不展示的 `editorial_notes` 字符串数组中。
+
+留洋专页以 `overview.generated_at` 为参照日：俱乐部最后确认日期超过 12 个月或缺失的现役样本，移入“待复核”折叠区，不计入当前样本和各国统计。球员档案的确认日期取 `source_layers` 中覆盖 `registration_club` 的最新 `checked_at`，否则取 `verification.last_checked`；`registration_club.status` 为 `tournament-snapshot` 时只取赛事快照的 `as_of`。卡片上的“国内出身”只显示本国俱乐部或青训机构，国字号梯队不算；没有记录时不显示该行。
+
 历史试训记录使用 `historical-trial-only`，只说明曾发生训练或试训，不代表签约、注册或正式比赛经历。若俱乐部与国内报道对“训练/试训”用词不同，应在 `summary` 保留口径差异。
 
 归化球员专题不并入 `verified_records` 或当前留洋人数。`china_team_status` 仅允许 `senior-capped`、`senior-squad`；前者须有成年国家队比赛证据，后者只表示中国足协正式征召。`naturalization_path` 区分 `heritage` 与 `non-heritage`。`career_segments[].phase` 标明归化前、归化后海外阶段或原成长体系回归，避免把出生国职业履历误写成“从中国出发留洋”。仅有中国国籍或俱乐部注册、尚无中国成年队出场或正式征召证据的案例不进入主名单。

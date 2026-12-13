@@ -7,7 +7,13 @@ import {
   OVERSEAS_STATUSES
 } from "../scripts/lib/overseas-status.mjs";
 import { loadDataset } from "../scripts/lib/data-loader.mjs";
-import { inferOverseasBucket } from "../assets/overseas-registration.js";
+import {
+  getRegistrationCheckedAt,
+  inferOverseasBucket,
+  isActiveOverseasRecord,
+  isNationalTeamStep,
+  isOverseasCheckStale
+} from "../assets/overseas-registration.js";
 
 test("counts every overseas status without mixing countries", () => {
   const players = OVERSEAS_STATUSES.map((overseas_status, index) => ({
@@ -163,4 +169,38 @@ test("keeps the China overseas dataset at 14 active registrations and 7 returned
     watched.map((player) => player.id),
     ["cn-huang-zijie-2009"]
   );
+});
+
+test("treats only explicit active_abroad records as current", () => {
+  assert.equal(isActiveOverseasRecord({ active_abroad: true }), true);
+  assert.equal(isActiveOverseasRecord({ active_abroad: false }), false);
+  assert.equal(isActiveOverseasRecord({}), false);
+});
+
+test("marks club checks older than 12 months, or undated, for review", () => {
+  assert.equal(isOverseasCheckStale("2025-12-13", "2026-12-13"), false);
+  assert.equal(isOverseasCheckStale("2025-12-12", "2026-12-13"), true);
+  assert.equal(isOverseasCheckStale(null, "2026-12-13"), true);
+});
+
+test("dates tournament snapshots by the tournament, not by later source re-checks", () => {
+  const layers = [
+    { fields: ["registration_club"], checked_at: "2026-07-12" },
+    { fields: ["registration_club"], checked_at: "2026-09-01" },
+    { fields: ["position"], checked_at: "2026-11-30" }
+  ];
+  assert.equal(
+    getRegistrationCheckedAt({ registration_club: { status: "tournament-snapshot", as_of: "2025-02-12" }, source_layers: layers }),
+    "2025-02-12"
+  );
+  assert.equal(getRegistrationCheckedAt({ registration_club: {}, source_layers: layers }), "2026-09-01");
+  assert.equal(
+    getRegistrationCheckedAt({ registration_club: {}, verification: { last_checked: "2026-03-01" } }),
+    "2026-03-01"
+  );
+});
+
+test("does not treat a national youth team as a home-country club origin", () => {
+  assert.equal(isNationalTeamStep({ organization: "China PR U16" }, "China PR"), true);
+  assert.equal(isNationalTeamStep({ organization: "Andijon U21" }, "Uzbekistan"), false);
 });

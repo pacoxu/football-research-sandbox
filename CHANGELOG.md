@@ -7,6 +7,7 @@ This project tracks research data, so changelog entries should separate code cha
 ## 2026-12-13
 
 - Corrected overseas registration counts and league buckets: Iranian domestic registrations no longer count as foreign, unconfirmed regions and league tiers stay unconfirmed, and the 2025/26 Calahorra and Hougang United snapshots use their documented league contexts.
+- Cleaned up the overseas page's current list: each player now has at most one current record naming a single club, with 18 Japan/Korea 2026-27 moves recorded and 19 older records kept as history. Players whose club was last confirmed more than 12 months ago move into a collapsed "needs review" section, the empty "来源：待补" line is gone (cards show a home-country origin only when one is known), and editorial notes are moved out of reader-facing text into `editorial_notes`. Validation now enforces these rules.
 
 ## 2026-11-13 (U17 World Cup topic)
 
