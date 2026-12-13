@@ -100,7 +100,7 @@ test("tracks all Round-of-32 results at the update cutoff", async () => {
   const tournament = await loadTournament();
   const results = tournament.knockout_update.round_of_32_results;
 
-  assert.equal(tournament.knockout_update.checked_at, "2026-12-05");
+  assert.equal(tournament.knockout_update.checked_at, "2026-12-12");
   assert.equal(results.length, 16);
   assert.deepEqual(
     results.map(({ home, away, score, penalty_score, winner }) => [home, away, score, penalty_score ?? null, winner]),
@@ -152,16 +152,33 @@ test("records every Round-of-16 fixture and the dedicated U17 page", async () =>
     ["played", "2-0", "Mali"], ["played", "0-1", "Senegal"],
     ["played", "2-1", "Japan"], ["played", "0-1", "France"]
   ]);
-  assert.deepEqual(tournament.knockout_update.quarter_final_matches.map(({ date, home, away, status }) => [date, home, away, status]), [
-    ["2026-12-07", "Spain", "Argentina", "scheduled"],
-    ["2026-12-07", "Italy", "Brazil", "scheduled"],
-    ["2026-12-07", "Mali", "Senegal", "scheduled"],
-    ["2026-12-07", "Japan", "France", "scheduled"]
+  assert.deepEqual(tournament.knockout_update.quarter_final_matches.map(({ date, home, away, status, score, penalty_score, winner }) => [date, home, away, status, score, penalty_score ?? null, winner ?? null]), [
+    ["2026-12-07", "Spain", "Argentina", "played", "2-2", "4-3", "Spain"],
+    ["2026-12-07", "Italy", "Brazil", "played", "0-0", "3-2", "Italy"],
+    ["2026-12-07", "Mali", "Senegal", "played", "2-2", "5-6", "Senegal"],
+    ["2026-12-07", "Japan", "France", "played", "0-1", null, "France"]
   ]);
+  assert.deepEqual(
+    tournament.knockout_update.semi_final_matches.map(({ home, away, score, penalty_score, winner }) => [
+      home, away, score, penalty_score ?? null, winner
+    ]),
+    [["Spain", "Senegal", "0-0", "4-2", "Spain"], ["France", "Italy", "0-3", null, "Italy"]]
+  );
+  assert.deepEqual(
+    tournament.knockout_update.final_stage_matches.map(({ date, home, away, status, venue }) => [
+      date, home, away, status, venue
+    ]),
+    [
+      ["2026-12-13", "Senegal", "France", "scheduled", "Aspire Zone Pitch 2"],
+      ["2026-12-13", "Spain", "Italy", "scheduled", "Ahmad Bin Ali Stadium"]
+    ]
+  );
   assert.ok(focus.includes('"id": "fifa-u17-world-cup-2026"'));
   assert.match(tournamentsPage, /卡塔尔 U17 世界杯专题/);
   assert.match(page, /id="u17RoundOf16"/);
   assert.match(page, /id="u17QuarterFinals"/);
+  assert.match(page, /id="u17SemiFinals"/);
+  assert.match(page, /id="u17FinalStage"/);
   assert.match(page, /id="u17RoundOf32"/);
   assert.match(app, /function renderU17WorldCupPage\(/);
 });

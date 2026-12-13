@@ -14056,10 +14056,10 @@
       "source_url": "https://www.news.cn/sports/20261202/08487336df474f2eb52b1a9199aebea7/c.html"
     },
     "knockout_update": {
-      "checked_at": "2026-12-05",
+      "checked_at": "2026-12-12",
       "scope_note": {
-        "zh": "截至北京时间 2026 年 12 月 5 日，16 强赛全部结束，八强为意大利、阿根廷、巴西、西班牙、马里、塞内加尔、日本和法国；日本是唯一晋级的亚洲球队。点球比分单独标注。",
-        "en": "As of 5 December 2026 Beijing time, all Round-of-16 matches are complete. Italy, Argentina, Brazil, Spain, Mali, Senegal, Japan and France reached the quarter-finals; Japan are the sole Asian team. Penalty shoot-out scores are shown separately."
+        "zh": "截至北京时间 2026 年 12 月 12 日，半决赛已结束：西班牙点球 4 比 2 淘汰塞内加尔，意大利 3 比 0 胜法国。12 月 13 日塞内加尔与法国争季军，西班牙与意大利争冠；比赛日期均为卡塔尔当地日期。",
+        "en": "As of 12 December 2026 Beijing time, the semi-finals are complete: Spain beat Senegal 4-2 on penalties after a 0-0 draw, and Italy defeated France 3-0. Senegal meet France for third place and Spain face Italy in the final on 13 December in Qatar."
       },
       "round_of_32_results": [
         { "date": "2026-11-30", "home": "Croatia", "away": "Uruguay", "score": "2-2", "penalty_score": "6-5", "winner": "Croatia" },
@@ -14090,10 +14090,18 @@
         { "date": "2026-12-04", "home": "Serbia", "away": "France", "status": "played", "score": "0-1", "winner": "France" }
       ],
       "quarter_final_matches": [
-        { "date": "2026-12-07", "home": "Spain", "away": "Argentina", "status": "scheduled" },
-        { "date": "2026-12-07", "home": "Italy", "away": "Brazil", "status": "scheduled" },
-        { "date": "2026-12-07", "home": "Mali", "away": "Senegal", "status": "scheduled" },
-        { "date": "2026-12-07", "home": "Japan", "away": "France", "status": "scheduled" }
+        { "date": "2026-12-07", "home": "Spain", "away": "Argentina", "status": "played", "score": "2-2", "penalty_score": "4-3", "winner": "Spain" },
+        { "date": "2026-12-07", "home": "Italy", "away": "Brazil", "status": "played", "score": "0-0", "penalty_score": "3-2", "winner": "Italy" },
+        { "date": "2026-12-07", "home": "Mali", "away": "Senegal", "status": "played", "score": "2-2", "penalty_score": "5-6", "winner": "Senegal" },
+        { "date": "2026-12-07", "home": "Japan", "away": "France", "status": "played", "score": "0-1", "winner": "France" }
+      ],
+      "semi_final_matches": [
+        { "date": "2026-12-10", "home": "Spain", "away": "Senegal", "status": "played", "score": "0-0", "penalty_score": "4-2", "winner": "Spain" },
+        { "date": "2026-12-10", "home": "France", "away": "Italy", "status": "played", "score": "0-3", "winner": "Italy" }
+      ],
+      "final_stage_matches": [
+        { "date": "2026-12-13", "home": "Senegal", "away": "France", "status": "scheduled", "venue": "Aspire Zone Pitch 2" },
+        { "date": "2026-12-13", "home": "Spain", "away": "Italy", "status": "scheduled", "venue": "Ahmad Bin Ali Stadium" }
       ],
       "sources": [
         { "label": "FIFA: Round-of-32 fixtures and China PR v Serbia", "url": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed" },
@@ -14101,6 +14109,11 @@
         { "label": "FIFA: 1 December Round-of-32 highlights", "url": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/round-of-32-day-two-round-up-doha" },
         { "label": "FIFA: 3 December Round-of-16 results", "url": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/articles/espana-argentina-mundial-sub-17" },
         { "label": "FIFA: 4 December Round-of-16 results", "url": "https://www.fifa.com/ar/tournaments/mens/u17worldcup/qatar-2026/articles/last-16-day-two-round-up-doha-ar" },
+        { "label": "FIFA: quarter-final results", "url": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/articles/cuartos-de-final-argentina-espana-video-goles-highlights" },
+        { "label": "FIFA: official scores and fixtures", "url": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/scores-fixtures" },
+        { "label": "FIFA: semi-final results and final preview", "url": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/final-preview-doha" },
+        { "label": "FIFA: Spain v Italy final preview", "url": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/spain-italy-final" },
+        { "label": "FIFA Training Centre: knockout match report hub", "url": "https://www.fifatrainingcentre.com/en/game/tournaments/fu17wc/2026/match-report-hub-knockout-stage-u17.php" },
         { "label": "Olympics: quarter-final fixtures", "url": "https://www.olympics.com/es/noticias/cuartos-final-mundial-sub-17-futbol-2026" },
         { "label": "Olympics: Japan results and quarter-final", "url": "https://www.olympics.com/ja/news/fifa-u17-world-cup-qatar-2026-results" },
         { "label": "Xinhua: China PR 2-4 Serbia Round-of-32 report", "url": "https://www.news.cn/sports/20261202/08487336df474f2eb52b1a9199aebea7/c.html" },
@@ -20380,10 +20393,27 @@
         "fields": [
           "venues"
         ]
+      },
+      {
+        "type": "afc-final-draw",
+        "label": "AFC: China 2027 final draw results",
+        "url": "https://www.the-afc.com/en/national/afc_u20_asian_cup.html/news/china-2027-hopefuls-discover-challengers",
+        "fields": [
+          "participants",
+          "final_draw"
+        ]
+      },
+      {
+        "type": "cfa-match-schedule",
+        "label": "CFA: China 2027 final tournament schedule",
+        "url": "https://www.thecfa.cn/qtxw/20261209/38567.html",
+        "fields": [
+          "china_group_stage"
+        ]
       }
     ],
-    "source_checked_at": "2026-11-13",
-    "source_conflict_note": "China PR is recorded as host, not inferred as a qualified finalist. The 44 qualifier entrants remain separate from the partial finals participant list. Finals dates (2027-03-24 to 2027-04-10, Hangzhou, 16 teams, 31 matches) come from the host-city government relaying the CFA/AFC calendar; qualifier outcomes and the finals draw are not yet captured.",
+    "source_checked_at": "2026-12-12",
+    "source_conflict_note": "The AFC's 8 December final draw confirms all 16 finalists and four groups. China PR retains entry_status host; the draw does not change its host status. The CFA's 9 December schedule confirms China's three group fixtures and kick-off times.",
     "competition_name_history": [
       {
         "name": "AFC U20 Asian Cup",
@@ -20401,17 +20431,34 @@
     "champion": null,
     "runner_up": null,
     "participants": {
-      "status": "partial",
+      "status": "complete",
       "teams": [
-        {
-          "team": "China PR",
-          "entry_status": "host"
-        }
+        { "team": "China PR", "entry_status": "host" },
+        { "team": "IR Iran", "entry_status": "participant" },
+        { "team": "Tajikistan", "entry_status": "participant" },
+        { "team": "Malaysia", "entry_status": "participant" },
+        { "team": "Saudi Arabia", "entry_status": "participant" },
+        { "team": "Uzbekistan", "entry_status": "participant" },
+        { "team": "Indonesia", "entry_status": "participant" },
+        { "team": "Lebanon", "entry_status": "participant" },
+        { "team": "Korea Republic", "entry_status": "participant" },
+        { "team": "Iraq", "entry_status": "participant" },
+        { "team": "Thailand", "entry_status": "participant" },
+        { "team": "DPR Korea", "entry_status": "participant" },
+        { "team": "Japan", "entry_status": "participant" },
+        { "team": "Jordan", "entry_status": "participant" },
+        { "team": "Oman", "entry_status": "participant" },
+        { "team": "India", "entry_status": "participant" }
       ]
     },
     "final_draw": {
-      "status": "pending",
-      "groups": []
+      "status": "complete",
+      "groups": [
+        { "name": "Group A", "teams": ["China PR", "IR Iran", "Tajikistan", "Malaysia"] },
+        { "name": "Group B", "teams": ["Saudi Arabia", "Uzbekistan", "Indonesia", "Lebanon"] },
+        { "name": "Group C", "teams": ["Korea Republic", "Iraq", "Thailand", "DPR Korea"] },
+        { "name": "Group D", "teams": ["Japan", "Jordan", "Oman", "India"] }
+      ]
     },
     "qualifiers": [
       {
@@ -20548,9 +20595,39 @@
       }
     ],
     "china_status": "host",
-    "china_summary": "中国队以东道主身份参加 2027 U20 亚洲杯，决赛圈 2027-03-24 至 2027-04-10 在杭州举行；其余球队和分组待官方公布。",
-    "china_detail_scope": "none",
+    "china_summary": "中国 U20 将以东道主身份参加 2027 年 3 月 24 日至 4 月 10 日在杭州举行的 U20 亚洲杯。中国队落位 A 组，同组对手为伊朗、塔吉克斯坦和马来西亚；三场小组赛均在黄龙体育中心体育场进行，北京时间 19:30 开球。",
+    "china_detail_scope": "group-fixtures",
     "china_matches": [],
+    "china_group_stage": {
+      "group": "Group A",
+      "teams": ["China PR", "IR Iran", "Tajikistan", "Malaysia"],
+      "fixtures": [
+        {
+          "date": "2027-03-24",
+          "opponent": "Malaysia",
+          "status": "scheduled",
+          "kickoff_local": "19:30",
+          "kickoff_beijing": "2027-03-24 19:30",
+          "venue": "Huanglong Sports Centre Stadium"
+        },
+        {
+          "date": "2027-03-27",
+          "opponent": "Tajikistan",
+          "status": "scheduled",
+          "kickoff_local": "19:30",
+          "kickoff_beijing": "2027-03-27 19:30",
+          "venue": "Huanglong Sports Centre Stadium"
+        },
+        {
+          "date": "2027-03-30",
+          "opponent": "IR Iran",
+          "status": "scheduled",
+          "kickoff_local": "19:30",
+          "kickoff_beijing": "2027-03-30 19:30",
+          "venue": "Huanglong Sports Centre Stadium"
+        }
+      ]
+    },
     "china_key_players": [],
     "source_links": [
       {
@@ -20568,6 +20645,14 @@
       {
         "label": "Hangzhou venue inspection for the 2027 AFC U20 Asian Cup",
         "url": "https://www.ehangzhou.gov.cn/2026-08/17/c_298710.htm"
+      },
+      {
+        "label": "AFC: China 2027 final draw results",
+        "url": "https://www.the-afc.com/en/national/afc_u20_asian_cup.html/news/china-2027-hopefuls-discover-challengers"
+      },
+      {
+        "label": "CFA: China 2027 final tournament schedule",
+        "url": "https://www.thecfa.cn/qtxw/20261209/38567.html"
       }
     ]
   },
