@@ -13,18 +13,18 @@
   },
   "coverage_summary": {
     "dataset_count": 10,
-    "record_count": 987,
-    "stale_records": 172,
-    "needs_review_records": 348
+    "record_count": 991,
+    "stale_records": 151,
+    "needs_review_records": 349
   },
   "freshness": {
     "as_of": "2026-12-12",
-    "audited_records": 1293,
-    "overdue": 696,
+    "audited_records": 1300,
+    "overdue": 673,
     "by_window": {
-      "30": 130,
+      "30": 108,
       "90": 539,
-      "180": 27
+      "180": 26
     }
   },
   "datasets": [
@@ -36,11 +36,11 @@
       },
       "record_count": 574,
       "quality": {
-        "complete": 68,
+        "complete": 100,
         "mixed": 1,
-        "partial": 56,
-        "needs-review": 312,
-        "stale": 137,
+        "partial": 40,
+        "needs-review": 313,
+        "stale": 120,
         "excluded": 0
       },
       "source_tiers": {
@@ -54,17 +54,17 @@
       },
       "checked_at": {
         "oldest": "2026-05-22",
-        "newest": "2026-12-09"
+        "newest": "2026-12-12"
       },
-      "overdue_records": 137,
+      "overdue_records": 120,
       "missing_fields": [
         {
           "field": "names.native_verified",
-          "count": 210
+          "count": 185
         },
         {
           "field": "source_layers",
-          "count": 54
+          "count": 49
         }
       ]
     },
@@ -74,17 +74,17 @@
         "zh": "当前赛事",
         "en": "Current tournaments"
       },
-      "record_count": 27,
+      "record_count": 29,
       "quality": {
-        "complete": 9,
+        "complete": 11,
         "mixed": 0,
-        "partial": 6,
+        "partial": 10,
         "needs-review": 0,
-        "stale": 12,
+        "stale": 8,
         "excluded": 0
       },
       "source_tiers": {
-        "1": 16,
+        "1": 18,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -96,7 +96,7 @@
         "oldest": "2026-05-22",
         "newest": "2026-12-12"
       },
-      "overdue_records": 12,
+      "overdue_records": 8,
       "missing_fields": []
     },
     {
@@ -105,11 +105,11 @@
         "zh": "赛事档案",
         "en": "Tournament archive"
       },
-      "record_count": 75,
+      "record_count": 77,
       "quality": {
         "complete": 0,
         "mixed": 0,
-        "partial": 75,
+        "partial": 77,
         "needs-review": 0,
         "stale": 0,
         "excluded": 0
@@ -119,9 +119,9 @@
         "2": 0,
         "3": 0,
         "4": 0,
-        "5": 58,
+        "5": 59,
         "6": 0,
-        "unclassified": 17
+        "unclassified": 18
       },
       "checked_at": {
         "oldest": "2026-06-28",

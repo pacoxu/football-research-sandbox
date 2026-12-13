@@ -60,6 +60,15 @@
         "goals": null,
         "minutes": null,
         "note": "伯恩利 2026-06-05 官方确认张家鸣加入 U21；7 月季前赛已经连续获得出场并取得进球。2026-10-03 复核注册未变。公开聚合库写 PL2 两场出场，未写入 raw。"
+      },
+      {
+        "label": "2026 中国 U19 第五期集训",
+        "team": "China PR U19",
+        "squad_status": "selected",
+        "appearances": null,
+        "goals": null,
+        "minutes": null,
+        "note": "中国足协 2026-11-06 通知列其以伯恩利足球俱乐部球员身份入选 U19 第五期集训。"
       }
     ],
     "external_links": [
@@ -92,13 +101,31 @@
         "type": "official",
         "label": "Burnley U21 pre-season report",
         "url": "https://www.burnleyfootballclub.com/media-article/u21s-pre-season-continues-at-flixton-fc"
+      },
+      {
+        "type": "official",
+        "label": "CFA U19 fifth camp notice",
+        "url": "https://www.thecfa.cn/jxtz/20261106/38393.html"
       }
     ],
     "verification": {
       "status": "verified",
-      "last_checked": "2026-10-03",
-      "notes": "2026-10-03 复核：伯恩利 2026-06-05 官方公告仍是当前 U21 注册依据；WorldFootball 列出 2026/27 Premier League 2 两场出场、0 球，但不是俱乐部官方技术统计，因此 appearances 继续为 null。"
-    }
+      "last_checked": "2026-12-12",
+      "notes": "2026-10-03 复核：伯恩利 2026-06-05 官方公告仍是当前 U21 注册依据；WorldFootball 列出 2026/27 Premier League 2 两场出场、0 球，但不是俱乐部官方技术统计，因此 appearances 继续为 null。 2026-12-12 复核：中国足协 2026-11-06 U19 第五期集训通知将其所属单位写作伯恩利足球俱乐部，与 U21 注册一致。"
+    },
+    "source_layers": [
+      {
+        "checked_at": "2026-12-12",
+        "fields": [
+          "registration_club"
+        ],
+        "type": "national-fa-profile",
+        "label": "CFA U19 fifth camp notice",
+        "url": "https://www.thecfa.cn/jxtz/20261106/38393.html",
+        "confidence": "high",
+        "claim": "The official November 2026 CFA U19 call-up records Zhang Jiaming's organization as Burnley FC (伯恩利足球俱乐部)."
+      }
+    ]
   },
   {
     "id": "cn-lin-zihao-2007",
@@ -178,19 +205,24 @@
         "type": "news",
         "label": "Sina report on Serbian overseas move",
         "url": "https://sports.sina.cn/2026-03-02/detail-inhpqvai4575294.d.html?from=qudao"
+      },
+      {
+        "type": "news",
+        "label": "Dongqiudi: Hubei Istar confirms Lin Zihao loan to FK Vozdovac",
+        "url": "https://beta.dongqiudi.com/articles/6108315.html"
       }
     ],
     "verification": {
       "status": "verified",
-      "last_checked": "2026-10-03",
-      "notes": "当前一线队注册以沃日多瓦茨官网新援公告为准；Transfermarkt 同步写 on loan from Hubei Istar to FK Vozdovac until 2027-06-30。U19 出场不再作为当前注册。"
+      "last_checked": "2026-12-12",
+      "notes": "当前一线队注册以沃日多瓦茨官网新援公告为准；Transfermarkt 同步写 on loan from Hubei Istar to FK Vozdovac until 2027-06-30。U19 出场不再作为当前注册。 2026-12-12 复核：沃日多瓦茨官网签约公告仍可访问；湖北青年星 2026-08-01 也官宣租借其至沃日多瓦茨一线队。Transfermarkt 本轮无法访问，未刷新该层。"
     },
     "source_layers": [
       {
         "type": "club-profile",
         "label": "FK Vozdovac first-team signing announcement",
         "url": "https://www.fkvozdovac.rs/fk-vozdovac-predstavio-cetiri-nova-pojacanja-pred-pocetak-sezone/",
-        "checked_at": "2026-10-03",
+        "checked_at": "2026-12-12",
         "confidence": "high",
         "claim": "The club announced Lin Zihao as a first-team signing on loan from Hubei Istar.",
         "fields": [
@@ -410,13 +442,36 @@
         "label": "Sina: Espanyol Juvenil B debut goal",
         "url": "https://sports.sina.cn/2026-09-21/detail-inisqkzy8924257.d.html",
         "checked_at": "2026-09-26"
+      },
+      {
+        "type": "match",
+        "label": "FCF match sheet: Espanyol B 7-2 UE Quart",
+        "url": "https://www.fcf.cat/ca/partit/2026-2027/lliga-nacional-juvenil/grup-7/jornada-10/espanyol-rcd-b-nj-vs-quart-ue-a-nj"
+      },
+      {
+        "type": "stats",
+        "label": "Playmakerstats profile",
+        "url": "https://www.playmakerstats.com/player/mengyang-lyu/3296154"
       }
     ],
     "verification": {
       "status": "verified",
-      "last_checked": "2026-09-26",
-      "notes": "出生日期、徐州出身、双胞胎兄弟与清华附中节点可由 Baidu Baike 条目及其引用稿件交叉校对；西班牙早期三段履历可由 FutbolBase 履历页补齐；2025/26 欧罗巴数据保留为赛季历史。当前注册改为 RCD Espanyol Juvenil B，依据是俱乐部 2026-09-15 中文官网公告，FCF 同周新闻确认该青年B队参加 2026/27 Lliga Nacional Juvenil。首秀进球有多条独立报道一致，但替补分钟有 57 与 58 两种写法，且尚未核到联赛技术表，所以只记 1 次出场、1 球，页面重点句不写死分钟。2026-10-14 复核仍是青年B队，不是成年 B 队。通用检索里还会混入 Lu / Lv / Lyu 三种拼写，本条继续以生日、中文名和加泰注册路径锁定。"
-    }
+      "last_checked": "2026-12-12",
+      "notes": "出生日期、徐州出身、双胞胎兄弟与清华附中节点可由 Baidu Baike 条目及其引用稿件交叉校对；西班牙早期三段履历可由 FutbolBase 履历页补齐；2025/26 欧罗巴数据保留为赛季历史。当前注册改为 RCD Espanyol Juvenil B，依据是俱乐部 2026-09-15 中文官网公告，FCF 同周新闻确认该青年B队参加 2026/27 Lliga Nacional Juvenil。首秀进球有多条独立报道一致，但替补分钟有 57 与 58 两种写法，且尚未核到联赛技术表，所以只记 1 次出场、1 球，页面重点句不写死分钟。2026-10-14 复核仍是青年B队，不是成年 B 队。通用检索里还会混入 Lu / Lv / Lyu 三种拼写，本条继续以生日、中文名和加泰注册路径锁定。 2026-12-12 复核：加泰足协 11-21 青年全国联赛第 7 组第 10 轮比赛单（西班牙人 B 7-2 Quart）列其替补并于第 72 分钟登场，注册仍为西班牙人青年B队。playmakerstats 列其 2026/27 共 10 场 352 分钟 1 球，但不是官方技术统计，不覆盖 appearances。"
+    },
+    "source_layers": [
+      {
+        "checked_at": "2026-12-12",
+        "fields": [
+          "registration_club"
+        ],
+        "type": "match-report",
+        "label": "FCF match sheet: Espanyol B 7-2 UE Quart",
+        "url": "https://www.fcf.cat/ca/partit/2026-2027/lliga-nacional-juvenil/grup-7/jornada-10/espanyol-rcd-b-nj-vs-quart-ue-a-nj",
+        "confidence": "high",
+        "claim": "The Catalan federation match sheet for the 21 November 2026 Lliga Nacional Juvenil match lists LYU MENGYANG in the RCD Espanyol B squad, entering as a 72nd-minute substitute."
+      }
+    ]
   },
   {
     "id": "cn-liu-kaiyuan-2010",
@@ -537,6 +592,15 @@
         "goals": null,
         "minutes": null,
         "note": "2026-09-02 的球队页列入 KAIYUAN LIU；同日个人页仍显示 2026/27 暂无 ficha。该记录只表示公开名单归属观察，不代表正式注册、首轮报名或出场。"
+      },
+      {
+        "label": "2026 中国 U16 第六期集训",
+        "team": "China PR U16",
+        "squad_status": "selected",
+        "appearances": null,
+        "goals": null,
+        "minutes": null,
+        "note": "中国足协 2026-10-02 通知列其以比利亚雷亚尔足球俱乐部球员身份入选 U16 第六期集训。"
       }
     ],
     "external_links": [
@@ -628,13 +692,31 @@
         "url": "https://www.elbalondelacomunitat.es/jugador/29886797",
         "checked_at": "2026-09-02",
         "note": "个人页给出 2025/26 Cadete A 的 30 场、1355 分钟、4 球和 20 次首发数据，同时显示 2026/27 暂无 ficha；这是当前新赛季注册判断的关键限制。"
+      },
+      {
+        "type": "official",
+        "label": "CFA U16 sixth camp notice",
+        "url": "https://www.thecfa.cn/jxtz/20261002/38245.html"
       }
     ],
     "verification": {
       "status": "verified",
-      "last_checked": "2026-09-02",
-      "notes": "Transfermarkt 可核生日、泉州出生地、身高、位置、FC Villarreal Youth 与 China U16 身份；中国足协 2026-03-12 通知继续以比利亚雷亚尔足球俱乐部口径列名；Villarreal CF 2026-06-04 官宣续约，确认其继续留在俱乐部青训体系。泉州地方报道补强重庆卓立、中国足球小将、欧罗巴到比利亚雷亚尔的成长线。欧罗巴阶段公开进球数据存在 13 场 14 球与 11 场 12 球两种口径，因此这里只保留其下半程爆发这一稳定结论，并把 2025 年签约曝光与 2025-09-09 数据库注册时间分开表述。2026-09-02 的 El Balón 球队页把 KAIYUAN LIU 列入 Villarreal Juvenil C 的 21 人名单，但个人页仍明确显示 2026/27 暂无 ficha；因此 Juvenil C 只记为公开名单观察，不能写成新赛季竞赛许可证已完成。青年欧冠方面，UEFA 已确认比利亚雷亚尔进入 2026/27 赛事，刘凯源按 2010 年出生日期满足年龄规则；但赛季名单和逐场名单均未出现官方公开确认，所以本站仍只标记为参赛观察，不记为已报名或已出场。"
-    }
+      "last_checked": "2026-12-12",
+      "notes": "Transfermarkt 可核生日、泉州出生地、身高、位置、FC Villarreal Youth 与 China U16 身份；中国足协 2026-03-12 通知继续以比利亚雷亚尔足球俱乐部口径列名；Villarreal CF 2026-06-04 官宣续约，确认其继续留在俱乐部青训体系。泉州地方报道补强重庆卓立、中国足球小将、欧罗巴到比利亚雷亚尔的成长线。欧罗巴阶段公开进球数据存在 13 场 14 球与 11 场 12 球两种口径，因此这里只保留其下半程爆发这一稳定结论，并把 2025 年签约曝光与 2025-09-09 数据库注册时间分开表述。2026-09-02 的 El Balón 球队页把 KAIYUAN LIU 列入 Villarreal Juvenil C 的 21 人名单，但个人页仍明确显示 2026/27 暂无 ficha；因此 Juvenil C 只记为公开名单观察，不能写成新赛季竞赛许可证已完成。青年欧冠方面，UEFA 已确认比利亚雷亚尔进入 2026/27 赛事，刘凯源按 2010 年出生日期满足年龄规则；但赛季名单和逐场名单均未出现官方公开确认，所以本站仍只标记为参赛观察，不记为已报名或已出场。 2026-12-12 复核：中国足协 2026-10-02 U16 第六期集训通知仍将其所属单位写作比利亚雷亚尔足球俱乐部；本轮未重新核对 Juvenil C ficha。"
+    },
+    "source_layers": [
+      {
+        "checked_at": "2026-12-12",
+        "fields": [
+          "registration_club"
+        ],
+        "type": "national-fa-profile",
+        "label": "CFA U16 sixth camp notice",
+        "url": "https://www.thecfa.cn/jxtz/20261002/38245.html",
+        "confidence": "high",
+        "claim": "The official October 2026 CFA call-up records Liu Kaiyuan's organization as Villarreal CF (比利亚雷亚尔足球俱乐部)."
+      }
+    ]
   },
   {
     "id": "cn-zhang-lindong-2010",
@@ -648,9 +730,11 @@
     "height_cm": null,
     "weight_kg": null,
     "registration_club": {
-      "name": "DAMM CF",
+      "name": "CE L'Hospitalet",
       "country": "Spain",
-      "organization_type": "professional-club-unspecified"
+      "organization_type": "professional-club-unspecified",
+      "status": "current",
+      "note": "中国足协 2026-09-11 U16 第五期集训通知写作奥斯皮塔莱特足球俱乐部，playmakerstats 也列其为 CE L'Hospitalet 2026/27 U19 球员；两源一致后替换此前的达姆注册。"
     },
     "training_pathway": [
       {
@@ -694,7 +778,20 @@
         "stage_label": "2026 中国U16第五期集训归属口径",
         "organization": "China PR U16",
         "country": "China",
-        "note": "中国足协 2026-09-11 通知将其所属单位写作奥斯皮塔莱特足球俱乐部。该口径只证明本期集训名单上的单位写法，不能单独取代达姆注册。"
+        "note": "中国足协 2026-09-11 通知将其所属单位写作奥斯皮塔莱特足球俱乐部；2026-12-12 已由 playmakerstats 2026/27 U19 资料交叉确认。"
+      },
+      {
+        "stage_label": "2026/27 奥斯皮塔莱特U19",
+        "organization": "CE L'Hospitalet",
+        "country": "Spain",
+        "organization_type": "professional-club-unspecified",
+        "pathway_meta": [
+          {
+            "zh": "加泰优先青年联赛",
+            "en": "Preferent Juvenil"
+          }
+        ],
+        "note": "足协第五期通知与 playmakerstats 均指向奥斯皮塔莱特；后者列其 2026/27 U19 在加泰优先青年联赛 1 场 90 分钟。该数据库不是联赛官方技术统计，出场数只作参考。"
       }
     ],
     "focus_tags": [
@@ -735,12 +832,12 @@
       {
         "competition_id": "china-overseas-2026",
         "label": "2026 中国现役留洋跟踪",
-        "team": "DAMM CF",
+        "team": "CE L'Hospitalet",
         "squad_status": "registered",
         "appearances": null,
         "goals": null,
         "minutes": null,
-        "note": "截至 2026-05-22，当前更稳妥的口径是仍在西班牙达姆青训体系内，属于中国足球小将 2010 线旅西代表样本之一。"
+        "note": "2026-12-12 更新：中国足协 2026-09-11 通知与 playmakerstats 2026/27 资料均指向奥斯皮塔莱特（U19），当前注册改为 CE L'Hospitalet；2024–2026 达姆阶段保留为历史路径。"
       },
       {
         "label": "2026 中国 U17 第四期集训公开名单",
@@ -760,7 +857,7 @@
         "appearances": null,
         "goals": null,
         "minutes": null,
-        "note": "中国足协 2026-09-11 通知列入第五期 33 人名单，所属单位写作奥斯皮塔莱特足球俱乐部。这与档案里截至 2026-05-22 的达姆注册冲突。在缺少俱乐部或联赛注册页之前，不覆盖 registration_club。和平杯对吉尔吉斯斯坦的足协战报没有点名他出场。"
+        "note": "中国足协 2026-09-11 通知列入第五期 33 人名单，所属单位写作奥斯皮塔莱特足球俱乐部。2026-12-12 已由 playmakerstats 2026/27 U19 资料交叉确认，registration_club 改为 CE L'Hospitalet。和平杯对吉尔吉斯斯坦的足协战报没有点名他出场。"
       }
     ],
     "external_links": [
@@ -811,13 +908,47 @@
         "url": "https://www.xiaojiangfc.com/players/zhang-lintong/",
         "checked_at": "2026-07-25",
         "note": "二次公开资料索引；可补充项目身份与成长线索，但不单独作为当前注册、完整出生日期或正式比赛数据的强证明。"
+      },
+      {
+        "type": "official",
+        "label": "CFA U16 fifth camp notice",
+        "url": "https://www.thecfa.cn/jxtz/20260911/38145.html"
+      },
+      {
+        "type": "stats",
+        "label": "Playmakerstats profile",
+        "url": "https://www.playmakerstats.com/player/lintong-zhang/3321234"
       }
     ],
     "verification": {
       "status": "mixed-source",
-      "last_checked": "2026-09-26",
-      "notes": "中国足球小将 2010 队身份、前腰 / 后腰 / 边前卫多位置口径，以及 2024 年加盟达姆的旅西主线，可由董路 / 直播吧年度总结与搜狐加盟报道交叉确认；2023 年底圣胡斯特竞技注册节点可由懂球帝报道补齐；2024 年 U14 第二期、赴韩国拉练与 2026 年 U16 第二期集训，可由体坛+、直播吧转述和足协正式通知连续拼出。生日 2010-02-25 当前主要来自 2026-02-25“16 周岁生日”的公开社媒口径，而不是足协正式注册页，因此这里保留日期但不把它表述为足协权威字段。 已追加 2026-06-27 中国 U17 第四期集训公开名单；该 later-camp-callup 不计入 AFC U17 2026 终报名 23 人。 2026-09-26 复核出现注册冲突：U16 第五期通知写奥斯皮塔莱特，既有档案写达姆。当前注册字段保持达姆，等待俱乐部或联赛注册页。"
-    }
+      "last_checked": "2026-12-12",
+      "notes": "中国足球小将 2010 队身份、前腰 / 后腰 / 边前卫多位置口径，以及 2024 年加盟达姆的旅西主线，可由董路 / 直播吧年度总结与搜狐加盟报道交叉确认；2023 年底圣胡斯特竞技注册节点可由懂球帝报道补齐；2024 年 U14 第二期、赴韩国拉练与 2026 年 U16 第二期集训，可由体坛+、直播吧转述和足协正式通知连续拼出。生日 2010-02-25 当前主要来自 2026-02-25“16 周岁生日”的公开社媒口径，而不是足协正式注册页，因此这里保留日期但不把它表述为足协权威字段。 已追加 2026-06-27 中国 U17 第四期集训公开名单；该 later-camp-callup 不计入 AFC U17 2026 终报名 23 人。 2026-09-26 复核出现注册冲突：U16 第五期通知写奥斯皮塔莱特，既有档案写达姆。当前注册字段保持达姆，等待俱乐部或联赛注册页。 2026-12-12 复核：playmakerstats 2026/27 资料列其为 CE L'Hospitalet U19（加泰优先青年联赛 1 场 90 分钟），与足协 U16 第五期通知一致，当前注册改为奥斯皮塔莱特。该数据库把国籍写作西班牙，不采用。2026-10-02 U16 第六期名单未列入张林峒。"
+    },
+    "source_layers": [
+      {
+        "checked_at": "2026-12-12",
+        "fields": [
+          "registration_club"
+        ],
+        "type": "national-fa-profile",
+        "label": "CFA U16 fifth camp notice",
+        "url": "https://www.thecfa.cn/jxtz/20260911/38145.html",
+        "confidence": "high",
+        "claim": "The official September 2026 CFA call-up records Zhang Lindong's organization as CE L'Hospitalet (奥斯皮塔莱特足球俱乐部)."
+      },
+      {
+        "checked_at": "2026-12-12",
+        "fields": [
+          "registration_club"
+        ],
+        "type": "league-registration",
+        "label": "Playmakerstats 2026/27 profile",
+        "url": "https://www.playmakerstats.com/player/lintong-zhang/3321234",
+        "confidence": "medium",
+        "claim": "The third-party player database lists Lintong Zhang with CE L'Hospitalet U19 in 2026/27, with one 90-minute Preferent Juvenil appearance."
+      }
+    ]
   },
   {
     "id": "cn-li-dongchen-2010",
@@ -831,10 +962,11 @@
     "height_cm": null,
     "weight_kg": null,
     "registration_club": {
-      "name": "Sant Cugat FC",
+      "name": "DAMM CF",
       "country": "Spain",
       "organization_type": "professional-club-unspecified",
-      "status": "current"
+      "status": "current",
+      "note": "中国足协 2026-10-02 U16 第六期集训通知将其所属单位写作达姆足球俱乐部；2026-03 通知仍为圣库加特。"
     },
     "training_pathway": [
       {
@@ -888,6 +1020,13 @@
         "organization": "China PR U16",
         "country": "China",
         "note": "中国足协 2026-03-12 第二期集训通知中，将其所属单位列为圣库加特足球俱乐部，队伍随后赴法国参加蒙太古杯。"
+      },
+      {
+        "stage_label": "2026/27 达姆节点",
+        "organization": "DAMM CF",
+        "country": "Spain",
+        "organization_type": "professional-club-unspecified",
+        "note": "中国足协 2026-10-02 U16 第六期集训通知将其所属单位写作达姆足球俱乐部，说明 2026/27 赛季已从圣库加特转到达姆；具体转会日期和所在梯队级别未核。"
       }
     ],
     "focus_tags": [
@@ -937,12 +1076,21 @@
       {
         "competition_id": "china-overseas-2026",
         "label": "2026 中国现役留洋跟踪",
-        "team": "Sant Cugat FC",
+        "team": "DAMM CF",
         "squad_status": "registered",
         "appearances": null,
         "goals": null,
         "minutes": null,
-        "note": "截至 2026-05-22，当前更稳妥的口径是已从欧罗巴转到圣库加特，属于中国足球小将 2010 线旅西后卫代表样本之一。"
+        "note": "2026-12-12 按中国足协 2026-10-02 U16 第六期集训通知更新：当前所属单位为达姆足球俱乐部；2025/26 圣库加特 U16A 保留为历史路径。"
+      },
+      {
+        "label": "2026 中国 U16 第六期集训",
+        "team": "China PR U16",
+        "squad_status": "selected",
+        "appearances": null,
+        "goals": null,
+        "minutes": null,
+        "note": "中国足协 2026-10-02 通知列其以达姆足球俱乐部球员身份入选 U16 第六期集训。"
       }
     ],
     "external_links": [
@@ -997,12 +1145,17 @@
         "url": "https://www.xiaojiangfc.com/players/li-dongchen/",
         "checked_at": "2026-07-25",
         "note": "二次公开资料索引；可补充项目身份与成长线索，但不单独作为当前注册、完整出生日期或正式比赛数据的强证明。"
+      },
+      {
+        "type": "official",
+        "label": "CFA U16 sixth camp notice",
+        "url": "https://www.thecfa.cn/jxtz/20261002/38245.html"
       }
     ],
     "verification": {
       "status": "verified",
-      "last_checked": "2026-10-03",
-      "notes": "中国足球小将 2010 队身份、地中海杯最佳阵容口径，以及旅西主线可由懂球帝专题稿、澎湃号与项目公开材料交叉确认；中国足协 2024-06-20、2024-09-24 和 2026-03-12 三份正式通知连续给出了“北京 -> 欧罗巴 -> 圣库加特”的报名归属变化。生日 2010-01-22 当前主要来自 Transfermarkt，而非足协或俱乐部官方注册页，因此这里保留日期但不把它表述为权威官方字段。位置方面，公开报道常把他写作左中卫或后防线球员，这里先按更稳妥的 Centre-Back 归档。 2026-10-03 复核：未见足协或俱乐部官方把当前注册从圣库加特改走的通知，因此保持 Sant Cugat FC。"
+      "last_checked": "2026-12-12",
+      "notes": "中国足球小将 2010 队身份、地中海杯最佳阵容口径，以及旅西主线可由懂球帝专题稿、澎湃号与项目公开材料交叉确认；中国足协 2024-06-20、2024-09-24 和 2026-03-12 三份正式通知连续给出了“北京 -> 欧罗巴 -> 圣库加特”的报名归属变化。生日 2010-01-22 当前主要来自 Transfermarkt，而非足协或俱乐部官方注册页，因此这里保留日期但不把它表述为权威官方字段。位置方面，公开报道常把他写作左中卫或后防线球员，这里先按更稳妥的 Centre-Back 归档。 2026-10-03 复核：未见足协或俱乐部官方把当前注册从圣库加特改走的通知，因此保持 Sant Cugat FC。 2026-12-12 复核：中国足协 2026-10-02 U16 第六期集训通知将其所属单位写作达姆足球俱乐部，当前注册改为 DAMM CF；圣库加特改为 2025/26 历史节点。"
     },
     "source_layers": [
       {
@@ -1015,6 +1168,17 @@
         "fields": [
           "registration_club"
         ]
+      },
+      {
+        "checked_at": "2026-12-12",
+        "fields": [
+          "registration_club"
+        ],
+        "type": "national-fa-profile",
+        "label": "CFA U16 sixth camp notice",
+        "url": "https://www.thecfa.cn/jxtz/20261002/38245.html",
+        "confidence": "high",
+        "claim": "The official October 2026 CFA call-up records Li Dongchen's organization as DAMM CF (达姆足球俱乐部)."
       }
     ]
   },
@@ -1103,7 +1267,7 @@
       {
         "type": "official",
         "label": "LAFC2 transfer announcement",
-        "url": "https://www.lafc.com/lafc2/"
+        "url": "https://www.lafc.com/lafc2/news/lafc2-transfers-goalkeeper-shaoziyang-liu-to-beijing-guoan-fc"
       },
       {
         "type": "official",
@@ -1123,8 +1287,21 @@
     ],
     "verification": {
       "status": "verified",
-      "last_checked": "2026-10-03",
-      "notes": "2026-10-03 复核：当前归属仍按回流北京国安记录，未见重新出国注册的官方公告。"
-    }
+      "last_checked": "2026-12-12",
+      "notes": "2026-10-03 复核：当前归属仍按回流北京国安记录，未见重新出国注册的官方公告。 2026-12-12 复核：LAFC2 官方转会公告确认其转会北京国安；未见其离开国安或再次出国注册的公告。"
+    },
+    "source_layers": [
+      {
+        "checked_at": "2026-12-12",
+        "fields": [
+          "registration_club"
+        ],
+        "type": "club-profile",
+        "label": "LAFC2 transfer announcement",
+        "url": "https://www.lafc.com/lafc2/news/lafc2-transfers-goalkeeper-shaoziyang-liu-to-beijing-guoan-fc",
+        "confidence": "high",
+        "claim": "LAFC2 announced the transfer of goalkeeper Shaoziyang Liu to Beijing Guoan FC of the Chinese Super League."
+      }
+    ]
   }
 ]

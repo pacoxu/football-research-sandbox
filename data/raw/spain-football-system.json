@@ -793,8 +793,8 @@
       "appearance_status": "appeared",
       "verification_status": "verified",
       "note": {
-        "zh": "奥斯皮塔莱特 U14A 替补登场完成旅西首秀，当前注册在圣库加特。",
-        "en": "Made his Spain debut from the bench for L'Hospitalet U14A; current registration is Sant Cugat."
+        "zh": "奥斯皮塔莱特 U14A 替补登场完成旅西首秀；之后经欧罗巴、圣库加特，2026/27 足协名单写作达姆。",
+        "en": "Made his Spain debut from the bench for L'Hospitalet U14A; he later went through Europa and Sant Cugat, and CFA's 2026/27 notice lists DAMM CF."
       }
     },
     {
@@ -809,8 +809,8 @@
       "appearance_status": "registered-no-appearance",
       "verification_status": "verified",
       "note": {
-        "zh": "2024 年加盟加泰青训俱乐部达姆。能确认梯队归属，具体 U16/U19 竞赛层级待继续拆。",
-        "en": "Joined Catalan academy club Damm in 2024. The academy link is confirmed; the exact U16/U19 league layer still needs splitting."
+        "zh": "2024 年加盟加泰青训俱乐部达姆。能确认梯队归属，具体 U16/U19 竞赛层级未拆。2026/27 足协名单和 playmakerstats 均已指向奥斯皮塔莱特，达姆为历史节点。",
+        "en": "Joined Catalan academy club Damm in 2024. The academy link is confirmed; the exact U16/U19 league layer was not split. CFA's 2026/27 notice and playmakerstats both point to L'Hospitalet, so Damm is now a past stage."
       }
     },
     {
@@ -889,8 +889,40 @@
       "appearance_status": "registered-no-appearance",
       "verification_status": "verified",
       "note": {
-        "zh": "当前注册圣库加特。公开总结有加泰 U16 荣誉联赛名单数据，稳定联赛层级仍待与 FCF 页完全对齐前先放待拆层。",
-        "en": "Current club is Sant Cugat. Public summaries mention Catalan U16 honour-league squad data, but the layer stays pending until it is fully aligned with the FCF page."
+        "zh": "2025/26 注册圣库加特。公开总结有加泰 U16 荣誉联赛名单数据，稳定联赛层级仍待与 FCF 页完全对齐前先放待拆层。2026/27 已转到达姆。",
+        "en": "Registered with Sant Cugat in 2025/26. Public summaries mention Catalan U16 honour-league squad data, but the layer stays pending until it is fully aligned with the FCF page. He moved to DAMM CF for 2026/27."
+      }
+    },
+    {
+      "id": "li-dongchen-damm",
+      "player_id": "cn-li-dongchen-2010",
+      "name": "Li Dongchen",
+      "local_name": "李东宸",
+      "layer_id": "club-academy-unspecified",
+      "club": "DAMM CF",
+      "season": "2026-2027",
+      "contract_type": "youth-formation",
+      "appearance_status": "registered-no-appearance",
+      "verification_status": "verified",
+      "note": {
+        "zh": "中国足协 2026-10-02 U16 第六期集训通知将其所属单位写作达姆足球俱乐部。梯队级别和出场未核，不写成荣誉联赛出场。",
+        "en": "CFA's 2 October 2026 U16 sixth-camp notice lists his club as DAMM CF. His team level and appearances are not checked, so no honour-league appearance is claimed."
+      }
+    },
+    {
+      "id": "zhang-lindong-hospitalet",
+      "player_id": "cn-zhang-lindong-2010",
+      "name": "Zhang Lindong",
+      "local_name": "张林峒",
+      "layer_id": "preferente-juvenil",
+      "club": "CE L'Hospitalet U19",
+      "season": "2026-2027",
+      "contract_type": "youth-formation",
+      "appearance_status": "appeared",
+      "verification_status": "mixed-source",
+      "note": {
+        "zh": "中国足协 2026-09-11 U16 第五期集训通知写作奥斯皮塔莱特。playmakerstats 列其 2026/27 U19 在加泰优先青年联赛 1 场 90 分钟；这不是 FCF 比赛单，场次只作下沿。",
+        "en": "CFA's 11 September 2026 U16 fifth-camp notice lists L'Hospitalet. Playmakerstats shows one 90-minute 2026/27 U19 appearance in Catalonia's Preferent Juvenil; this is not an FCF match sheet, so the count is a floor."
       }
     },
     {
@@ -1547,8 +1579,8 @@
         },
         "world_cup_camp": false,
         "note": {
-          "zh": "新浪 10 月 29 日报道称其未入选世少赛名单。",
-          "en": "Sina reported on 29 October that he missed the World Cup list."
+          "zh": "新浪 10 月 29 日报道称其未入选世少赛名单。11 月底媒体转述转会数据库称其以自由身加盟北京国安 U20，俱乐部未官宣，本站暂不改写注册。",
+          "en": "Sina reported on 29 October that he missed the World Cup list. In late November, media relaying a transfer database said he joined Beijing Guoan U20 on a free; the club has not announced it, so his registration is not changed here."
         }
       },
       {

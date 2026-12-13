@@ -636,7 +636,7 @@
   },
   {
     "id": "cn-chen-shihan-2005",
-    "overseas_status": "active-registered",
+    "overseas_status": "returned",
     "name": "Chen Shihan",
     "local_name": "Chen Shihan",
     "country": "China PR",
@@ -646,9 +646,12 @@
     "height_cm": 180,
     "weight_kg": 70,
     "registration_club": {
-      "name": "Union Rochefortoise FC",
-      "country": "Belgium",
-      "organization_type": "professional-club-unspecified"
+      "name": "Chengdu Rongcheng FC",
+      "country": "China",
+      "organization_type": "professional-club-unspecified",
+      "status": "current",
+      "joined_date": "2026-07-25",
+      "note": "成都蓉城 2026-07-25 通过官方微信宣布签下陈仕晗；俱乐部口径位置为边后卫。"
     },
     "training_pathway": [
       {
@@ -657,6 +660,13 @@
         "country": "Belgium",
         "note": "AFC U20 2025 final squad registration 将其列入中国队最终 23 人名单；当前先保留 AFC 英文注册名，中文名待 CFA 或俱乐部来源复核。",
         "organization_type": "professional-club-unspecified"
+      },
+      {
+        "stage_label": "2026/07 成都蓉城",
+        "organization": "Chengdu Rongcheng FC",
+        "country": "China",
+        "organization_type": "professional-club-unspecified",
+        "note": "成都蓉城 2026-07-25 官宣签约，当前注册回到中超。俱乐部写其为边后卫，AFC U20 2025 报名表写 Midfielder，主位置暂保留 AFC 口径。"
       }
     ],
     "focus_tags": [
@@ -692,12 +702,17 @@
         "type": "transfermarkt",
         "label": "Transfermarkt profile",
         "url": "https://www.transfermarkt.com/shihan-chen/profil/spieler/1178348"
+      },
+      {
+        "type": "news",
+        "label": "Cover News: Chengdu Rongcheng signs Chen Shihan",
+        "url": "https://news.qq.com/rain/a/20260725A07E4N00"
       }
     ],
     "verification": {
       "status": "verified",
-      "last_checked": "2026-07-11",
-      "notes": "基础字段来自 AFC U20 2025 final squad registration PDF，包括出生日期、位置、报名俱乐部、身高和体重；正赛 appearances/minutes 已由四场官方 Match Summary 汇总，中文名仍待官方或俱乐部来源补强。"
+      "last_checked": "2026-12-12",
+      "notes": "基础字段来自 AFC U20 2025 final squad registration PDF，包括出生日期、位置、报名俱乐部、身高和体重；正赛 appearances/minutes 已由四场官方 Match Summary 汇总，中文名“陈仕晗”目前只来自俱乐部官宣的媒体转述，足协或俱乐部原文仍待补强。 2026-12-12 回流复核：成都蓉城 2026-07-25 官宣签下陈仕晗（2005-05-21 生，与 AFC 报名表一致），当前注册改为成都蓉城，overseas_status 改为 returned。"
     }
   },
   {
@@ -766,7 +781,7 @@
   },
   {
     "id": "cn-sun-kangbo-2006",
-    "overseas_status": "active-registered",
+    "overseas_status": "returned",
     "name": "Sun Kangbo",
     "local_name": "Sun Kangbo",
     "country": "China PR",
@@ -776,9 +791,12 @@
     "height_cm": 180,
     "weight_kg": 72,
     "registration_club": {
-      "name": "FK Vozdovac",
-      "country": "Serbia",
-      "organization_type": "professional-club-unspecified"
+      "name": "Dalian Yingbo FC",
+      "country": "China",
+      "organization_type": "professional-club-unspecified",
+      "status": "current",
+      "joined_date": "2026-01-28",
+      "note": "大连英博 2026-01-28 官宣从辽宁铁人签下这名后卫；媒体转述的中文名为孙康博，足协原文拼写仍待核。"
     },
     "training_pathway": [
       {
@@ -787,6 +805,20 @@
         "country": "Serbia",
         "note": "AFC U20 2025 final squad registration 将其列入中国队最终 23 人名单；当前先保留 AFC 英文注册名，中文名待 CFA 或俱乐部来源复核。",
         "organization_type": "professional-club-unspecified"
+      },
+      {
+        "stage_label": "2025 辽宁铁人",
+        "organization": "Liaoning Tieren",
+        "country": "China",
+        "organization_type": "professional-club-unspecified",
+        "note": "大连英博官宣时称其为辽宁铁人后卫，说明 2025 年 AFC U20 报名后已回到国内；其在辽宁铁人的合同形式（转会或租借）本轮未核清。"
+      },
+      {
+        "stage_label": "2026/01 大连英博",
+        "organization": "Dalian Yingbo FC",
+        "country": "China",
+        "organization_type": "professional-club-unspecified",
+        "note": "大连英博 2026-01-28 官宣其加盟，当前注册回到中超，不再计入现役留洋样本。"
       }
     ],
     "focus_tags": [
@@ -822,12 +854,17 @@
         "type": "transfermarkt",
         "label": "Transfermarkt profile",
         "url": "https://www.transfermarkt.com/kangbo-sun/profil/spieler/1068102"
+      },
+      {
+        "type": "news",
+        "label": "Tencent News: Dalian Yingbo signs Sun Kangbo",
+        "url": "https://news.qq.com/rain/a/20260128A05O3Q00"
       }
     ],
     "verification": {
       "status": "verified",
-      "last_checked": "2026-07-11",
-      "notes": "基础字段来自 AFC U20 2025 final squad registration PDF，包括出生日期、位置、报名俱乐部、身高和体重；正赛 appearances/minutes 已由四场官方 Match Summary 汇总，中文名仍待官方或俱乐部来源补强。"
+      "last_checked": "2026-12-12",
+      "notes": "基础字段来自 AFC U20 2025 final squad registration PDF，包括出生日期、位置、报名俱乐部、身高和体重；正赛 appearances/minutes 已由四场官方 Match Summary 汇总，中文名“孙康博”目前只来自俱乐部官宣的媒体转述，足协或俱乐部原文仍待补强。 2026-12-12 回流复核：大连英博 2026-01-28 官宣从辽宁铁人签下孙康博（2006-08-19 生，河南郑州人，与 AFC 报名表生日一致），当前注册改为大连英博，overseas_status 改为 returned。"
     }
   },
   {
@@ -904,8 +941,8 @@
     ],
     "verification": {
       "status": "verified",
-      "last_checked": "2026-07-26",
-      "notes": "基础字段来自 AFC U20 2025 final squad registration PDF；马贝拉 2026-02-09 官方公告确认杜月徵外租重庆铜梁龙至 2026-12-31，因此当前注册俱乐部与 overseas_status 已按回流租借更新。"
+      "last_checked": "2026-12-12",
+      "notes": "基础字段来自 AFC U20 2025 final squad registration PDF；马贝拉 2026-02-09 官方公告确认杜月徵外租重庆铜梁龙至 2026-12-31，因此当前注册俱乐部与 overseas_status 已按回流租借更新。 2026-12-12 复核：马贝拉官网公告当前无法访问（503）；按既有公告，外租重庆铜梁龙至 2026-12-31，租借结束后的归属待俱乐部公告。"
     }
   },
   {

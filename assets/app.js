@@ -2864,7 +2864,44 @@ const COUNTRY_LABELS = {
     Uruguay: "乌拉圭",
     USA: "美国",
     Venezuela: "委内瑞拉",
-    Vietnam: "越南"
+    Vietnam: "越南",
+    Afghanistan: "阿富汗",
+    Azerbaijan: "阿塞拜疆",
+    Bahrain: "巴林",
+    Bangladesh: "孟加拉国",
+    Bhutan: "不丹",
+    "Brunei Darussalam": "文莱",
+    Cambodia: "柬埔寨",
+    "Chinese Taipei": "中国台北",
+    "DPR Korea": "朝鲜",
+    "Korea DPR": "朝鲜",
+    Guam: "关岛",
+    "Hong Kong, China": "中国香港",
+    India: "印度",
+    Iraq: "伊拉克",
+    Jordan: "约旦",
+    Kuwait: "科威特",
+    "Kyrgyz Republic": "吉尔吉斯斯坦",
+    Laos: "老挝",
+    Lebanon: "黎巴嫩",
+    Macau: "中国澳门",
+    Malaysia: "马来西亚",
+    Maldives: "马尔代夫",
+    Mongolia: "蒙古",
+    Myanmar: "缅甸",
+    Nepal: "尼泊尔",
+    "Northern Mariana Islands": "北马里亚纳群岛",
+    Oman: "阿曼",
+    Pakistan: "巴基斯坦",
+    Palestine: "巴勒斯坦",
+    Philippines: "菲律宾",
+    Singapore: "新加坡",
+    "Sri Lanka": "斯里兰卡",
+    Syria: "叙利亚",
+    Tahiti: "塔希提",
+    Turkmenistan: "土库曼斯坦",
+    Ukraine: "乌克兰",
+    Yemen: "也门"
   },
   en: {
     Australia: "Australia",
@@ -3086,7 +3123,8 @@ const TAG_LABELS = {
 
 const VERIFICATION_STATUS_LABELS = {
   verified: { zh: "已校验", en: "Verified" },
-  "mixed-source": { zh: "多源混合", en: "Mixed source" }
+  "mixed-source": { zh: "多源混合", en: "Mixed source" },
+  conflict: { zh: "来源冲突", en: "Source conflict" }
 };
 
 const DATA_QUALITY_STATUS_LABELS = {

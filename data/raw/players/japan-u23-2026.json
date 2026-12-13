@@ -313,10 +313,21 @@
         "checked_at": "2026-07-12",
         "confidence": "high",
         "fields": [
-          "tournament_participation",
-          "registration_club"
+          "tournament_participation"
         ],
-        "claim": "AFC final registration confirms Kaito Tsuchiya in the Japan u21 squad and records Fukushima United FC as the tournament registration organization."
+        "claim": "AFC final registration confirms Kaito Tsuchiya in Japan's final 23-player U23 squad."
+      },
+      {
+        "type": "national-fa-profile",
+        "label": "JFA AFC U23 Asian Cup squad",
+        "url": "https://www.jfa.jp/national_team/u23_2026/afc_u23_asiancup_2026/member.html",
+        "checked_at": "2026-12-05",
+        "confidence": "high",
+        "fields": [
+          "tournament_participation",
+          "tournament_club"
+        ],
+        "claim": "JFA's final-squad page lists Kaito Tsuchiya with Kawasaki Frontale for the AFC U23 Asian Cup."
       },
       {
         "type": "league-registration",
@@ -839,7 +850,7 @@
   {
     "id": "jp-ryunosuke-sato-2006",
     "name": "Ryunosuke Sato",
-    "local_name": "佐藤龙之介",
+    "local_name": "佐藤龍之介",
     "country": "Japan",
     "birth_date": "2006-10-16",
     "age_band": "u21",
@@ -1189,7 +1200,7 @@
   {
     "id": "jp-tokumo-kawai-2007",
     "name": "Tokumo Kawai",
-    "local_name": "川合德孟",
+    "local_name": "川合徳孟",
     "country": "Japan",
     "birth_date": "2007-03-03",
     "age_band": "u21",
@@ -1686,10 +1697,21 @@
         "checked_at": "2026-07-12",
         "confidence": "high",
         "fields": [
-          "tournament_participation",
-          "registration_club"
+          "tournament_participation"
         ],
-        "claim": "AFC final registration confirms Yutaka Michiwaki in the Japan u23 squad and records Avispa Fukuoka as the tournament registration organization."
+        "claim": "AFC final registration confirms Yutaka Michiwaki in Japan's final 23-player U23 squad."
+      },
+      {
+        "type": "national-fa-profile",
+        "label": "JFA AFC U23 Asian Cup squad",
+        "url": "https://www.jfa.jp/national_team/u23_2026/afc_u23_asiancup_2026/member.html",
+        "checked_at": "2026-12-05",
+        "confidence": "high",
+        "fields": [
+          "tournament_participation",
+          "tournament_club"
+        ],
+        "claim": "JFA's final-squad page lists Yutaka Michiwaki with SK Beveren for the AFC U23 Asian Cup."
       }
     ]
   },

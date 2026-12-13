@@ -120,6 +120,16 @@
         "goals": null,
         "minutes": null,
         "note": "AFC U17 终报名表将其列为克罗地亚俱乐部 NK Lokomotiva Zagreb 球员，当前保留为现役海外样本。"
+      },
+      {
+        "label": "2026 中国 U17 第七期集训（世少赛备战）",
+        "team": "China PR U17",
+        "squad_status": "called-up",
+        "source_checked_at": "2026-12-12",
+        "appearances": null,
+        "goals": null,
+        "minutes": null,
+        "note": "中国足协 2026-10-28 通知列其以萨格勒布火车头球员身份入选 U17 第七期集训（世少赛备战 25 人）；这不是 FIFA 赛事报名名单。"
       }
     ],
     "external_links": [
@@ -162,13 +172,31 @@
         "type": "news",
         "label": "Sina background recap",
         "url": "https://www.sina.cn/news/detail/5180352868128136.html"
+      },
+      {
+        "type": "official",
+        "label": "CFA U17 seventh camp notice",
+        "url": "https://www.thecfa.cn/jxtz/20261028/38339.html"
       }
     ],
     "verification": {
       "status": "verified",
-      "last_checked": "2026-05-23",
-      "notes": "Transfermarkt 可核生日、奥地利圣珀尔滕出生地、当前萨格勒布火车头归属，以及“中后卫主位 / 右后卫副位”的位置口径；中国足协 2025-06-30、2025-09、2025-11 与 2026-03 多期通知可以连续拼出其从补招进入 U16 到进入 U17 亚洲杯周期的时间线；U17 预选赛末轮战报与正赛首发公开口径又补强了他在中国队更多承担右后卫 / 右侧后防角色这一用法。身高、体重与家庭背景主要来自第三方数据库和媒体，不作为当前最核心的权威字段，因此这里暂不硬填体型数据。"
-    }
+      "last_checked": "2026-12-12",
+      "notes": "Transfermarkt 可核生日、奥地利圣珀尔滕出生地、当前萨格勒布火车头归属，以及“中后卫主位 / 右后卫副位”的位置口径；中国足协 2025-06-30、2025-09、2025-11 与 2026-03 多期通知可以连续拼出其从补招进入 U16 到进入 U17 亚洲杯周期的时间线；U17 预选赛末轮战报与正赛首发公开口径又补强了他在中国队更多承担右后卫 / 右侧后防角色这一用法。身高、体重与家庭背景主要来自第三方数据库和媒体，不作为当前最核心的权威字段，因此这里暂不硬填体型数据。 2026-12-12 复核：中国足协 2026-10-28 U17 第七期集训（世少赛备战 25 人）通知将其所属单位写作萨格勒布火车头。"
+    },
+    "source_layers": [
+      {
+        "checked_at": "2026-12-12",
+        "fields": [
+          "registration_club"
+        ],
+        "type": "national-fa-profile",
+        "label": "CFA U17 seventh camp notice",
+        "url": "https://www.thecfa.cn/jxtz/20261028/38339.html",
+        "confidence": "high",
+        "claim": "The official October 2026 CFA U17 seventh-camp notice (U17 World Cup preparation) records Jin Yucheng's organization as NK Lokomotiva Zagreb (萨格勒布火车头)."
+      }
+    ]
   },
   {
     "id": "cn-zhou-yunuo-2009",
@@ -739,6 +767,16 @@
         "goals": null,
         "minutes": null,
         "note": "中国足协 2026-09-11 通知列入第六期 26 人名单，2026-09-16 至 10-09 在苏州集训后赴伦敦参加国际热身赛，备战 11 月 U17 世界杯。该名单不计入 AFC U17 2026 终报名。伦敦对手与赛程截至 2026-09-26 只有媒体预报，比赛尚未进行。"
+      },
+      {
+        "label": "2026 中国 U17 第七期集训（世少赛备战）",
+        "team": "China PR U17",
+        "squad_status": "called-up",
+        "source_checked_at": "2026-12-12",
+        "appearances": null,
+        "goals": null,
+        "minutes": null,
+        "note": "中国足协 2026-10-28 通知列其以青岛海牛球员身份入选 U17 第七期集训（世少赛备战 25 人）；这不是 FIFA 赛事报名名单。"
       }
     ],
     "external_links": [
@@ -805,13 +843,31 @@
         "url": "https://www.xiaojiangfc.com/players/kuang-zhaolei/",
         "checked_at": "2026-07-25",
         "note": "二次公开资料索引；可补充项目身份与成长线索，但不单独作为当前注册、完整出生日期或正式比赛数据的强证明。"
+      },
+      {
+        "type": "official",
+        "label": "CFA U17 seventh camp notice",
+        "url": "https://www.thecfa.cn/jxtz/20261028/38339.html"
       }
     ],
     "verification": {
       "status": "verified",
-      "last_checked": "2026-09-26",
-      "notes": "AFC U17 终报名表可校对生日、号码、身高体重与当前俱乐部；CFA 集训通知、AFC 赛事报道、央视中超首轮视频与公开转会报道可拼出其 2025-2026 竞赛轨迹。现阶段保留“已完成中超登场”而不把成年正式比赛产出写得过满。 2026-09-26 复核：已进入中国足协 U17 第六期集训名单；本轮未另核当前俱乐部注册。"
-    }
+      "last_checked": "2026-12-12",
+      "notes": "AFC U17 终报名表可校对生日、号码、身高体重与当前俱乐部；CFA 集训通知、AFC 赛事报道、央视中超首轮视频与公开转会报道可拼出其 2025-2026 竞赛轨迹。现阶段保留“已完成中超登场”而不把成年正式比赛产出写得过满。 2026-09-26 复核：已进入中国足协 U17 第六期集训名单；本轮未另核当前俱乐部注册。 2026-12-12 复核：中国足协 2026-10-28 U17 第七期集训（世少赛备战 25 人）通知将其所属单位写作青岛海牛。"
+    },
+    "source_layers": [
+      {
+        "checked_at": "2026-12-12",
+        "fields": [
+          "registration_club"
+        ],
+        "type": "national-fa-profile",
+        "label": "CFA U17 seventh camp notice",
+        "url": "https://www.thecfa.cn/jxtz/20261028/38339.html",
+        "confidence": "high",
+        "claim": "The official October 2026 CFA U17 seventh-camp notice (U17 World Cup preparation) records Kuang Zhaolei's organization as Qingdao Hainiu FC (青岛海牛)."
+      }
+    ]
   },
   {
     "id": "cn-wan-xiang-2009",
@@ -930,6 +986,16 @@
         "goals": null,
         "minutes": null,
         "note": "中国足协 2026-09-11 通知列入第六期 26 人名单，2026-09-16 至 10-09 在苏州集训后赴伦敦参加国际热身赛，备战 11 月 U17 世界杯。该名单不计入 AFC U17 2026 终报名。伦敦对手与赛程截至 2026-09-26 只有媒体预报，比赛尚未进行。"
+      },
+      {
+        "label": "2026 中国 U17 第七期集训（世少赛备战）",
+        "team": "China PR U17",
+        "squad_status": "called-up",
+        "source_checked_at": "2026-12-12",
+        "appearances": null,
+        "goals": null,
+        "minutes": null,
+        "note": "中国足协 2026-10-28 通知列其以贝尔格莱德红星球员身份入选 U17 第七期集训（世少赛备战 25 人）；这不是 FIFA 赛事报名名单。"
       }
     ],
     "external_links": [
@@ -967,13 +1033,31 @@
         "url": "https://www.xiaojiangfc.com/players/wan-xiang/",
         "checked_at": "2026-07-25",
         "note": "二次公开资料索引；可补充项目身份与成长线索，但不单独作为当前注册、完整出生日期或正式比赛数据的强证明。"
+      },
+      {
+        "type": "official",
+        "label": "CFA U17 seventh camp notice",
+        "url": "https://www.thecfa.cn/jxtz/20261028/38339.html"
       }
     ],
     "verification": {
       "status": "verified",
-      "last_checked": "2026-09-26",
-      "notes": "Transfermarkt 可核生日、出生地七台河、位置与当前红星 U17 节点；新华社签约报道可核湖北青训体系与杜利亚伊短训路径；2018 年新浪赛事报道与北青侧写可交叉确认其中国足球小将背景。2026 U17 亚洲杯对沙特和对日本决赛的关键进球，则分别由 AFC / Futbol24 比赛页补足。身高、体重、惯用脚等口径当前不够稳定，因此暂不硬填。 2026-09-26 复核：已进入中国足协 U17 第六期集训名单；本轮未另核当前俱乐部注册。"
-    }
+      "last_checked": "2026-12-12",
+      "notes": "Transfermarkt 可核生日、出生地七台河、位置与当前红星 U17 节点；新华社签约报道可核湖北青训体系与杜利亚伊短训路径；2018 年新浪赛事报道与北青侧写可交叉确认其中国足球小将背景。2026 U17 亚洲杯对沙特和对日本决赛的关键进球，则分别由 AFC / Futbol24 比赛页补足。身高、体重、惯用脚等口径当前不够稳定，因此暂不硬填。 2026-09-26 复核：已进入中国足协 U17 第六期集训名单；本轮未另核当前俱乐部注册。 2026-12-12 复核：中国足协 2026-10-28 U17 第七期集训（世少赛备战 25 人）通知将其所属单位写作贝尔格莱德红星。"
+    },
+    "source_layers": [
+      {
+        "checked_at": "2026-12-12",
+        "fields": [
+          "registration_club"
+        ],
+        "type": "national-fa-profile",
+        "label": "CFA U17 seventh camp notice",
+        "url": "https://www.thecfa.cn/jxtz/20261028/38339.html",
+        "confidence": "high",
+        "claim": "The official October 2026 CFA U17 seventh-camp notice (U17 World Cup preparation) records Wan Xiang's organization as Red Star Belgrade (贝尔格莱德红星)."
+      }
+    ]
   },
   {
     "id": "cn-wang-xiuhao-2009",

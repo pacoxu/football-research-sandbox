@@ -363,7 +363,7 @@
     "short_name": "U20 World Cup 2027",
     "focus_level": "reference",
     "status": "upcoming",
-    "last_checked": "2026-11-13",
+    "last_checked": "2026-12-12",
     "date_range": {
       "start": "2027-09-17",
       "end": "2027-10-09"
@@ -371,13 +371,24 @@
     "date_precision": "exact",
     "focus_teams": [
       "Azerbaijan",
-      "Uzbekistan"
+      "Uzbekistan",
+      "Spain",
+      "Germany",
+      "Ukraine",
+      "Croatia",
+      "Costa Rica",
+      "USA",
+      "Canada",
+      "Mexico",
+      "New Zealand",
+      "Tahiti"
     ],
-    "headline": "阿塞拜疆与乌兹别克斯坦合办 2027 世青赛，国际足联已确定赛期为 2027-09-17 至 2027-10-09；晋级球队和分组待定。",
+    "headline": "阿塞拜疆与乌兹别克斯坦合办 2027 世青赛（2027-09-17 至 2027-10-09）；24 个决赛圈席位已确定 12 个：2 个东道主，加上欧洲的西班牙、德国、乌克兰、克罗地亚，中北美的哥斯达黎加、美国、加拿大、墨西哥，大洋洲的新西兰、塔希提。亚洲名额由 2027 年 3 月杭州 U20 亚洲杯决出，分组待抽签。",
     "notes": [
       "FIFA Council 于 2025-10-02 任命阿塞拜疆和乌兹别克斯坦为联合主办国。",
       "当前只记录官方确认的主办身份，不推断自动晋级或未公布的决赛圈球队。",
-      "国际足联理事会主席团 2026-10-22 确定赛期为 2027-09-17 至 2027-10-09；决赛圈抽签尚未进行。"
+      "国际足联理事会主席团 2026-10-22 确定赛期为 2027-09-17 至 2027-10-09；决赛圈抽签尚未进行。",
+      "2026-12-12 复核：国际足联已公布欧洲区（西班牙、德国、乌克兰、克罗地亚）、中北美区（哥斯达黎加、美国、加拿大、墨西哥）和大洋洲区（新西兰、塔希提）共 10 支晋级球队；亚洲、非洲、南美区名额尚未产生，决赛圈抽签仍未进行。"
     ],
     "sources": [
       {
@@ -389,6 +400,138 @@
         "label": "FIFA: Bureau of the Council sets the U-20 World Cup 2027 dates",
         "publisher": "FIFA",
         "url": "https://inside.fifa.com/en/news/bureau-council-key-decisions"
+      },
+      {
+        "label": "FIFA: Spain, Germany, Ukraine and Croatia qualify",
+        "publisher": "FIFA",
+        "url": "https://www.fifa.com/en/news/articles/spain-germany-ukraine-croatia-qualify"
+      },
+      {
+        "label": "FIFA: Costa Rica and USA qualify",
+        "publisher": "FIFA",
+        "url": "https://www.fifa.com/en/news/articles/costa-rica-usa-qualify-fifa-u20-world-cup-2027"
+      },
+      {
+        "label": "FIFA: Canada and Mexico qualify",
+        "publisher": "FIFA",
+        "url": "https://www.fifa.com/en/news/articles/canada-mexico-qualify-fifa-u20-world-cup-azerbaijan-uzbekistan-2027"
+      },
+      {
+        "label": "FIFA: New Zealand and Tahiti qualify",
+        "publisher": "FIFA",
+        "url": "https://www.fifa.com/en/news/articles/new-zealand-tahiti-qualify"
+      }
+    ]
+  },
+  {
+    "id": "afc-u17-2027",
+    "name": "AFC U17 Asian Cup Uzbekistan 2027",
+    "short_name": "AFC U17 2027",
+    "focus_level": "primary",
+    "status": "upcoming",
+    "last_checked": "2026-12-12",
+    "date_range": {
+      "start": "2027-05-13",
+      "end": "2027-05-29"
+    },
+    "date_precision": "provisional",
+    "focus_teams": [
+      "China PR",
+      "Japan",
+      "Korea Republic",
+      "Australia",
+      "Uzbekistan"
+    ],
+    "headline": "2027 U17 亚洲杯改由乌兹别克斯坦承办，暂定 2027-05-13 至 2027-05-29；16 强已全部确定，中国 U17（2010 年龄段）凭 2026 U17 世界杯参赛身份直通决赛圈，抽签定于 2027-02-18。",
+    "notes": [
+      "亚足联 2026-07-30 宣布由乌兹别克斯坦承办 2027 U17 亚洲杯决赛圈；赛期按亚足联预选赛公告暂记为 2027-05-13 至 2027-05-29，标为 provisional。",
+      "决赛圈 16 队：东道主乌兹别克斯坦；作为亚足联代表参加 2026 卡塔尔 U17 世界杯的澳大利亚、中国、日本、韩国、卡塔尔、沙特阿拉伯、塔吉克斯坦、越南 8 队直接入围；2026-11-08 至 2026-11-20 的 7 个五队预选赛小组第一印度尼西亚、伊拉克、叙利亚、伊朗、印度、也门、黎巴嫩补齐。",
+      "决赛圈前八名获得 2027 卡塔尔 U17 世界杯资格；中国队分组和赛程待 2027-02-18 抽签后补录。",
+      "该年龄段 U16 由张耀坤执教，2026 年 10 至 11 月在多哈海湾杯 5 战 2 胜 1 平 2 负，半决赛 0 比 4 负埃及；第六期集训名单含达姆的李东宸和比利亚雷亚尔的刘凯源。"
+    ],
+    "sources": [
+      {
+        "label": "AFC: Uzbekistan to host the AFC U17 Asian Cup 2027",
+        "publisher": "AFC",
+        "url": "https://www.the-afc.com/en/about_afc/committees.html/news/japan-to-host-afc-u23-asian-cup-2028%E2%84%A2"
+      },
+      {
+        "label": "AFC: Uzbekistan 2027 hopefuls discover qualification path",
+        "publisher": "AFC",
+        "url": "https://www.the-afc.com/en/national/afc_u17_asian_cup.html/news/uzbekistan-2027-hopefuls-discover-qualification-path"
+      },
+      {
+        "label": "AFC: Uzbekistan 2027 cast finalised",
+        "publisher": "AFC",
+        "url": "https://www.the-afc.com/en/national/afc_u17_asian_cup.html/news/uzbekistan-2027-cast-finalised"
+      },
+      {
+        "label": "CFA: China U16 sixth camp notice",
+        "publisher": "Chinese Football Association",
+        "url": "https://www.thecfa.cn/jxtz/20261002/38245.html"
+      },
+      {
+        "label": "CFA: China U16 at the Gulf Cup in Doha",
+        "publisher": "Chinese Football Association",
+        "url": "https://www.thecfa.cn/zhongguozhidui/20261102/38360.html"
+      }
+    ]
+  },
+  {
+    "id": "afc-asian-cup-2027",
+    "name": "AFC Asian Cup Saudi Arabia 2027",
+    "short_name": "Asian Cup 2027",
+    "focus_level": "reference",
+    "status": "upcoming",
+    "last_checked": "2026-12-12",
+    "date_range": {
+      "start": "2027-12-23",
+      "end": "2028-01-21"
+    },
+    "date_precision": "provisional",
+    "focus_teams": [
+      "China PR",
+      "IR Iran",
+      "Syria",
+      "Kyrgyz Republic"
+    ],
+    "headline": "2027 沙特亚洲杯 24 队与 6 个小组均已确定，中国队在 C 组，同组伊朗、叙利亚、吉尔吉斯斯坦；亚足联 2026-11-03 宣布赛事改到 2027-12-23 至 2028-01-21（待国际足联批准），原 1 月赛程作废，新赛程待公布。",
+    "notes": [
+      "赛制：24 队分 6 组，各组前两名与 4 个成绩最好的小组第三进入 16 强，共 51 场。",
+      "也门 2026-06-04 拿到最后一个决赛圈席位；分组抽签已完成，中国队落位 C 组。",
+      "原定 2027 年 1 月举行时公布的中国队小组赛日期与场地已随改期作废，本条不保留旧赛程；新赛程公布前 date_precision 记为 provisional。",
+      "邵佳一执教的国足 2026 年 11 月在肇庆集训，热身赛 2 比 0 胜马来西亚、2 比 2 平巴林。"
+    ],
+    "sources": [
+      {
+        "label": "AFC: Saudi Arabia 2027 final draw results",
+        "publisher": "AFC",
+        "url": "https://www.the-afc.com/en/national/afc_asian_cup.html/news/asiancup2027-road-to-glory-paved"
+      },
+      {
+        "label": "AFC: Yemen complete the Saudi Arabia 2027 cast",
+        "publisher": "AFC",
+        "url": "https://www.the-afc.com/en/national/afc_asian_cup.html/news/yemen-complete-saudi-arabia-2027-cast"
+      },
+      {
+        "label": "AFC: Asian Cup 2027 dates update",
+        "publisher": "AFC",
+        "url": "https://www.the-afc.com/en/national/afc_asian_cup.html/news/important-update-afc-asian-cup-saudi-arabia-2027%E2%84%A2"
+      },
+      {
+        "label": "Xinhua: Asian Cup moved to December 2027",
+        "publisher": "Xinhua",
+        "url": "https://www.news.cn/sports/20261103/0eb42d6845d14f20a2ccad921b10a8bf/c.html"
+      },
+      {
+        "label": "CFA: China men's national team November camp",
+        "publisher": "Chinese Football Association",
+        "url": "https://www.thecfa.cn/jxtz/20261107/38401.html"
+      },
+      {
+        "label": "CFA: China beat Malaysia and drew Bahrain in November friendlies",
+        "publisher": "Chinese Football Association",
+        "url": "https://www.thecfa.cn:30785/xwen/20261118/38454.html"
       }
     ]
   },
@@ -1891,7 +2034,7 @@
     "focus_level": "reference",
     "competition_level": "senior-top-flight",
     "status": "completed",
-    "last_checked": "2026-11-13",
+    "last_checked": "2026-12-12",
     "date_range": {
       "start": "2026-03-06",
       "end": "2026-11-08"
@@ -1916,7 +2059,9 @@
       "2026-10-24 第 29 轮，武汉三镇主场 3 比 5 负山东泰山，提前一轮降级；同轮重庆铜梁龙 2 比 0 胜已提前降级的青岛海牛。",
       "2026-11-08 第 30 轮收官：大连英博主场 3 比 1 胜天津津门虎，成都蓉城客场 2 比 3 负山东泰山。两队同积 52 分，大连英博凭相互胜负关系夺冠，成都蓉城获亚军。",
       "2026-11-09 核查：2026 中超已于 11 月 8 日完成收官轮，赛事状态更新为 completed。公开聚合库的青年球员出场/分钟口径冲突仍未解决，相关数据继续保留 null。",
-      "2026-11-13 收口复核：已跟踪青年样本的赛季最终出场、首发、替补、进球和分钟尚未逐人闭合；刘诚宇仍停在 2026-09-06 的 12 场 414 分钟口径，其余样本继续保留 null。"
+      "2026-11-13 收口复核：已跟踪青年样本的赛季最终出场、首发、替补、进球和分钟尚未逐人闭合；刘诚宇仍停在 2026-09-06 的 12 场 414 分钟口径，其余样本继续保留 null。",
+      "2026-12-12 复核：懂球帝赛季收官二手口径为刘诚宇 13 场 4 首发 1 球 424 分钟、李新翔 26 场 14 首发 5 球 1162 分钟、朱鹏宇 14 场 4 首发 557 分钟、杨铭锐 28 场 16 首发 2 球 1513 分钟、王钰栋 29 场 27 首发 9 球 2361 分钟。这些数字尚未与官方逐场数据闭合，只作为待核线索，不写入 raw 统计字段。",
+      "中国足协 2026-11-06 公布 2027 赛历：超级杯 2027-02-21，中超 2027-02-26 至 10-23，中甲 03-06 至 11-06，中乙 03-13 至 11-07，足协杯决赛不晚于 12-05。"
     ],
     "sources": [
       {
@@ -1943,6 +2088,16 @@
         "label": "Xinhua: round 29, Wuhan Three Towns relegated",
         "publisher": "Xinhua",
         "url": "https://www.news.cn/sports/20261026/11a6986c4b08496db5fee9ccf75c8349/c.html"
+      },
+      {
+        "label": "Dongqiudi: 2026 CSL season-end youth statistics",
+        "publisher": "Dongqiudi",
+        "url": "https://m.dongqiudi.com/article/6634832.html"
+      },
+      {
+        "label": "CFA: 2027 competition calendar",
+        "publisher": "Chinese Football Association",
+        "url": "https://www.thecfa.cn/qttz/20261106/38395.html"
       }
     ]
   },
@@ -1952,19 +2107,22 @@
     "short_name": "中甲 2026",
     "focus_level": "reference",
     "competition_level": "senior-second-tier",
-    "status": "in-progress",
-    "last_checked": "2026-11-13",
+    "status": "completed",
+    "last_checked": "2026-12-12",
     "date_range": {
       "start": "2026-03-01",
-      "end": "2026-12-31"
+      "end": "2026-11-22"
     },
     "focus_teams": [],
-    "headline": "2026 中国成年男子第二级职业联赛；数据与中超、中乙、足协杯及青年赛事分别统计。",
+    "headline": "2026 中甲已收官：广东广州豹以 62 分夺冠，与南通支云一同冲超；梅州客家、佛山南狮降级。中甲/中乙附加赛贵州贵阳竞技两回合 5 比 1 胜定南赣联。数据与中超、中乙、足协杯及青年赛事分别统计。",
     "statistics_scope": "senior-league-only",
     "update_cadence": "每轮更新新增样本；每月末复核累计统计。",
     "notes": [
       "当前建立独立赛事边界，尚无本批青年样本挂接时保持空样本，不从其他级别借数。",
-      "2026-10-11 第 26 轮，广东广州豹 3 比 1 胜定南赣联，提前四轮锁定中甲冠军并冲超；第二个冲超名额本次未核对。"
+      "2026-10-11 第 26 轮，广东广州豹 3 比 1 胜定南赣联，提前四轮锁定中甲冠军并冲超。",
+      "2026-11 上旬常规赛收官：广东广州豹 62 分夺冠，南通支云获第二个冲超名额；梅州客家、佛山南狮降入中乙。",
+      "升降级附加赛：中乙的贵州贵阳竞技 2026-11-15 首回合 3 比 1、11-22 次回合 2 比 0 胜定南赣联，总比分 5 比 1 升入中甲，定南赣联降级。",
+      "2026-12-12 收口：本批青年样本仍无中甲出场挂接，保持空样本，不从其他级别借数。"
     ],
     "sources": [
       {
@@ -1976,6 +2134,21 @@
         "label": "Shenzhen News: Guangdong Guangzhou Leopards clinch promotion and the League One title",
         "publisher": "Shenzhen Press Group",
         "url": "https://www.sznews.com/news/content/2026-10/12/content_32189833.htm"
+      },
+      {
+        "label": "Yangcheng Evening News: League One final round",
+        "publisher": "Yangcheng Evening News",
+        "url": "https://ep.ycwb.com/epaper/ycwb/html/2026-11/08/content_2978_771552.htm"
+      },
+      {
+        "label": "Xinhua: League One/Two playoff first leg",
+        "publisher": "Xinhua",
+        "url": "https://www.news.cn/sports/20261116/151694d927b84f809f3d61703ba31c9c/c.html"
+      },
+      {
+        "label": "League One/Two playoff second leg report",
+        "publisher": "Tencent News",
+        "url": "https://news.qq.com/rain/a/20261123A04M4U00"
       }
     ]
   },
@@ -1985,24 +2158,31 @@
     "short_name": "中乙 2026",
     "focus_level": "reference",
     "competition_level": "senior-third-tier",
-    "status": "in-progress",
-    "last_checked": "2026-07-19",
+    "status": "completed",
+    "last_checked": "2026-12-12",
     "date_range": {
       "start": "2026-03-01",
-      "end": "2026-12-31"
+      "end": "2026-11-22"
     },
     "focus_teams": [],
-    "headline": "2026 中国成年男子第三级职业联赛；B 队或租借球员只按实际中乙出场计入本赛事。",
+    "headline": "2026 中乙已收官：大连可为以 55 分夺冠，与山东泰山B 一同升入中甲；贵州贵阳竞技经附加赛升级。B 队或租借球员只按实际中乙出场计入本赛事。",
     "statistics_scope": "senior-league-only",
     "update_cadence": "每轮更新新增样本；每月末复核累计统计。",
     "notes": [
-      "中乙 B 队经历不得回填为母队中超一线队出场。"
+      "中乙 B 队经历不得回填为母队中超一线队出场。",
+      "2026-11 常规赛收官：大连可为 55 分夺冠，山东泰山B 获第二个直接升级名额；贵州贵阳竞技经中甲/中乙附加赛总比分 5 比 1 胜定南赣联升级。",
+      "2026-12-12 收口：本批青年样本仍无中乙出场挂接。"
     ],
     "sources": [
       {
         "label": "2026 CFA competition calendar",
         "publisher": "Chinese Football Association",
         "url": "https://www.thecfa.cn/lstz/20251120/37089.html"
+      },
+      {
+        "label": "China Daily Liaoning: Dalian Kewei win League Two",
+        "publisher": "China Daily",
+        "url": "https://ln.chinadaily.com.cn/a/202611/09/WS6af13bc9e4b0e14252fc9da9.html"
       }
     ]
   },
@@ -2012,19 +2192,20 @@
     "short_name": "足协杯 2026",
     "focus_level": "reference",
     "competition_level": "senior-cup",
-    "status": "in-progress",
-    "last_checked": "2026-11-13",
+    "status": "completed",
+    "last_checked": "2026-12-12",
     "date_range": {
       "start": "2026-01-01",
-      "end": "2026-12-31"
+      "end": "2026-12-06"
     },
     "focus_teams": [],
-    "headline": "2026 中国足协杯成年杯赛；杯赛出场不并入任何级别联赛统计。",
+    "headline": "2026 中国足协杯已结束：上海海港在苏州奥体中心决赛 5 比 1 胜云南玉昆，队史第二次夺冠并获得 2027-28 亚冠精英联赛资格。杯赛出场不并入任何级别联赛统计。",
     "statistics_scope": "senior-cup-only",
     "update_cadence": "每轮结束后更新；月末与联赛统计做赛事 ID 交叉检查。",
     "notes": [
       "同一球员代表同一俱乐部参加联赛和足协杯时必须保留两条独立参与记录。",
-      "2026-11-01 首场半决赛，云南玉昆主场 4 比 3 胜大连英博，队史首次进入足协杯决赛；决赛尚未进行，杯赛出场仍不并入联赛统计。"
+      "2026-11-01 首场半决赛，云南玉昆主场 4 比 3 胜大连英博，队史首次进入足协杯决赛；决赛尚未进行，杯赛出场仍不并入联赛统计。",
+      "2026-12-06 决赛在苏州奥林匹克体育中心进行，上海海港 5 比 1 胜云南玉昆，第二次夺得足协杯并获得 2027-28 亚冠精英联赛资格。"
     ],
     "sources": [
       {
@@ -2036,6 +2217,16 @@
         "label": "Xinhua: Yunnan Yukun beat Dalian Yingbo to reach a first FA Cup final",
         "publisher": "Xinhua",
         "url": "https://www.news.cn/sports/20261102/209096cb26e0415bb7d67875dee2c963/c.html"
+      },
+      {
+        "label": "CFA: 2026 FA Cup final report",
+        "publisher": "Chinese Football Association",
+        "url": "https://www.thecfa.cn/zuxiebei/20261207/38560.html"
+      },
+      {
+        "label": "Xinhua: Shanghai Port win the 2026 FA Cup",
+        "publisher": "Xinhua",
+        "url": "https://www.xinhuanet.com/sports/20261207/b9e27861d3cb4066815319c5329ffe56/c.html"
       }
     ]
   },
@@ -2045,24 +2236,36 @@
     "short_name": "U21 联赛 2026",
     "focus_level": "reference",
     "competition_level": "youth-u21",
-    "status": "in-progress",
-    "last_checked": "2026-07-19",
+    "status": "completed",
+    "last_checked": "2026-12-12",
     "date_range": {
       "start": "2026-01-01",
-      "end": "2026-12-31"
+      "end": "2026-11-11"
     },
     "focus_teams": [],
-    "headline": "2026 中国足协 U21 青年赛事；青年队统计不计入成年一线队联赛或杯赛。",
+    "headline": "2026 年未单独举办 U21 联赛，青年梯队赛事并入第五届全国青年足球联赛（中青赛）U20 组；U20 组决赛浙江 U20 2 比 2 上海申花 U20，点球 4 比 3 夺冠。青年队统计不计入成年一线队联赛或杯赛。",
     "statistics_scope": "youth-u21-only",
     "update_cadence": "每阶段或赛区轮次后更新；每月末复核跨队报名与升降组。",
     "notes": [
-      "球员同赛季同时参加一线队和 U21 联赛时，必须按独立 competition_id 记录。"
+      "球员同赛季同时参加一线队和 U21 联赛时，必须按独立 competition_id 记录。",
+      "2026 年中国足协未单独举办 U21 联赛，职业俱乐部梯队参加第五届全国青年足球联赛 U20 组；本赛事 ID 继续作为 2026 青年梯队赛事统计边界。",
+      "2026-11-11 U20 组决赛在萧山进行，浙江 U20 与上海申花 U20 2 比 2，点球 4 比 3 夺冠。"
     ],
     "sources": [
       {
         "label": "2026 CFA competition calendar",
         "publisher": "Chinese Football Association",
         "url": "https://www.thecfa.cn/lstz/20251120/37089.html"
+      },
+      {
+        "label": "Xinhua: fifth National Youth League launch",
+        "publisher": "Xinhua",
+        "url": "https://www.news.cn/sports/20260615/b3b7bb423d3346cb8b4c6fdd322b2a57/c.html"
+      },
+      {
+        "label": "Xinhua: Zhejiang U20 win the National Youth League U20 final",
+        "publisher": "Xinhua",
+        "url": "https://www.xinhuanet.com/sports/20261112/9479c1b443b6449fad9fa73e8c605da7/c.html"
       }
     ]
   },
@@ -2072,26 +2275,44 @@
     "short_name": "中冠 2026",
     "focus_level": "reference",
     "competition_level": "senior-amateur-fourth-tier",
-    "status": "in-progress",
-    "last_checked": "2026-07-19",
+    "status": "completed",
+    "last_checked": "2026-12-12",
     "date_range": {
       "start": "2026-01-01",
-      "end": "2026-12-31"
+      "end": "2026-11-29"
     },
     "focus_teams": [
       "Beijing Pengrui Tongcheng"
     ],
-    "headline": "2026 中国足球协会会员协会冠军联赛；现有中冠青年样本不再借用中超赛事 ID。",
+    "headline": "2026 中冠已结束：榆林矿工旅投 10 月 24 日决赛总比分 2 比 2 力压深圳吉祥夺冠，两队均升入中乙；浙江U20 11 月 29 日附加赛点球 4 比 3 胜江苏常晋。北京鹏瑞通程止步唐山赛区第五。",
     "statistics_scope": "senior-amateur-league-only",
     "update_cadence": "赛区阶段结束后更新；月末复核晋级与比赛记录。",
     "notes": [
-      "中冠数据独立于中乙及以上职业联赛。"
+      "中冠数据独立于中乙及以上职业联赛。",
+      "2026-10-24 中冠决赛：榆林矿工旅投与深圳吉祥总比分 2 比 2，榆林矿工旅投夺冠，两队均获中乙准入资格。",
+      "2026-11-29 中冠/中乙附加赛：浙江U20 与江苏常晋两回合 2 比 2、0 比 0，点球 4 比 3 胜出。本条不补录尚未核实的其他升级名额。",
+      "北京鹏瑞通程在唐山赛区排名第五，未进入决赛阶段。"
     ],
     "sources": [
       {
         "label": "2026 CFA competition calendar",
         "publisher": "Chinese Football Association",
         "url": "https://www.thecfa.cn/lstz/20251120/37089.html"
+      },
+      {
+        "label": "CFA: 2026 Champions League final",
+        "publisher": "Chinese Football Association",
+        "url": "https://www.thecfa.cn:30785/qtxw/20261025/38328.html"
+      },
+      {
+        "label": "Champions League/League Two playoff report",
+        "publisher": "Tencent News",
+        "url": "https://news.qq.com/rain/a/20261129A0DH8R00"
+      },
+      {
+        "label": "Sina: Champions League regional stage draw",
+        "publisher": "Sina Finance",
+        "url": "https://finance.sina.com.cn/jjxw/2026-05-25/doc-inhyzzfu2773251.shtml"
       }
     ]
   },
@@ -2101,20 +2322,20 @@
     "short_name": "China Overseas 2026",
     "focus_level": "reference",
     "status": "in-progress",
-    "last_checked": "2026-10-03",
+    "last_checked": "2026-12-12",
     "date_range": {
       "start": "2026-01-01",
       "end": "2026-12-31"
     },
     "focus_teams": [
-      "Barnsley FC",
+      "Wolverhampton Wanderers",
       "FC Den Bosch",
       "FK Vozdovac",
       "Red Star Belgrade U17",
-      "LAFC2",
       "NK Lokomotiva Zagreb",
       "DAMM CF",
-      "Real Carabanchel CF",
+      "CE L'Hospitalet",
+      "FC Villarreal Youth",
       "AJ Auxerre",
       "RCD Espanyol Juvenil B",
       "Burnley FC U21"
@@ -2126,7 +2347,10 @@
       "已回流国内但具备明确欧洲经历的球员，继续保留在个人档案与留洋历史页中，不与“当前留洋”口径混算。",
       "魏祥鑫 2026-07-01 欧塞尔节点已过生效日；按 2026-07-10 可核资料，当前把他迁入 AJ Auxerre 留洋样本。2026-09-19 预备队在 National 2 主场 2-1 沙托鲁 B 队，他打入个人正式比赛首球；这不是法甲出场，也不是俱乐部的中国球员首球。一线队正式出场仍待确认。",
       "吕孟洋 2026-09-15 由俱乐部官网确认从欧罗巴转入 RCD Espanyol Juvenil B。2025/26 欧罗巴出场数保留为历史赛季，不再当作当前注册。",
-      "林子皓 2026-07-31 由沃日多瓦茨官方宣布从湖北青年星租借升入一线队；U19 阶段保留为历史路径。张家鸣、李东宸本轮只复核注册，不把非官方出场分钟写入 raw。"
+      "林子皓 2026-07-31 由沃日多瓦茨官方宣布从湖北青年星租借升入一线队；U19 阶段保留为历史路径。张家鸣、李东宸本轮只复核注册，不把非官方出场分钟写入 raw。",
+      "2026-12-12 回流复核：孙康博 2026-01-28 加盟大连英博，陈仕晗 2026-07-25 由成都蓉城官方宣布加盟，刘邵子洋由 LAFC2 转会北京国安，以上球员不计入当前留洋样本。谢晋 2026-11 加盟北京国安 U20 的消息只来自转会数据库更新与媒体转述，北京国安未官宣；按来源优先级暂不改写其注册，标记为 conflict，待俱乐部或足协确认。",
+      "张林峒在中国足协 2026-09-11 U16 第五期集训名单中标注为奥斯皮塔莱特，zerozero/playmakerstats 也列其为 CE L'Hospitalet 2026/27 U19A（加泰优先青年联赛 1 场 90 分钟），两源一致后改为奥斯皮塔莱特；李东宸在 2026-10-02 第六期名单中标注为达姆，改为 DAMM CF。",
+      "徐彬仍在狼队合同体系内（2026-06 留队名单、11-23 U21 战报首发，以及中国足协 2026-11-07 国家队第五期集训名单标注狼队）；中国足协 2026-03 名单曾标注巴恩斯利，为租借期口径。万项、金昱成入选中国足协 2026-10-28 U17 第七期集训（世少赛备战 25 人）名单，所属单位分别为贝尔格莱德红星和萨格勒布火车头；已回流青岛海牛的邝兆镭也在名单内。"
     ],
     "sources": [
       {
@@ -2173,6 +2397,36 @@
         "label": "FK Vozdovac first-team signing announcement for Lin Zihao",
         "publisher": "FK Vozdovac",
         "url": "https://www.fkvozdovac.rs/fk-vozdovac-predstavio-cetiri-nova-pojacanja-pred-pocetak-sezone/"
+      },
+      {
+        "label": "CFA: China U16 sixth camp notice (Damm / Villarreal)",
+        "publisher": "Chinese Football Association",
+        "url": "https://www.thecfa.cn/jxtz/20261002/38245.html"
+      },
+      {
+        "label": "CFA: China U17 World Cup squad",
+        "publisher": "Chinese Football Association",
+        "url": "https://www.thecfa.cn/jxtz/20261028/38339.html"
+      },
+      {
+        "label": "Wolves: 2026 retained list",
+        "publisher": "Wolverhampton Wanderers",
+        "url": "https://www.wolves.co.uk/news/club/20260606-wolves-confirm-2026-retained-list/"
+      },
+      {
+        "label": "LAFC2: Shaoziyang Liu transferred to Beijing Guoan",
+        "publisher": "LAFC2",
+        "url": "https://www.lafc.com/lafc2/news/lafc2-transfers-goalkeeper-shaoziyang-liu-to-beijing-guoan-fc"
+      },
+      {
+        "label": "Chengdu Rongcheng signing of Chen Shihan (Cover News)",
+        "publisher": "Cover News",
+        "url": "https://news.qq.com/rain/a/20260725A07E4N00"
+      },
+      {
+        "label": "Dalian Yingbo signing of Sun Kangbo",
+        "publisher": "Tencent News",
+        "url": "https://news.qq.com/rain/a/20260128A05O3Q00"
       }
     ]
   },
