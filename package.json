@@ -17,6 +17,7 @@
     "check-generated": "node scripts/check-generated-data.mjs",
     "stage-pages": "node scripts/stage-pages.mjs --output dist",
     "sync-sqlite": "node scripts/sync-sqlite.mjs",
+    "sync-big-five-u19": "node scripts/sync-big-five-u19-appearances.mjs",
     "prepare-data": "node scripts/prepare-data.mjs",
     "snapshot:manifest": "node scripts/create-snapshot-manifest.mjs",
     "serve": "python3 -m http.server 4173"

@@ -4,6 +4,21 @@ All notable project data-model, generation, and documentation changes should be 
 
 This project tracks research data, so changelog entries should separate code changes, data-scope changes, major data additions, and corrections.
 
+## 2026-12-13 (Big Five U19 appearances)
+
+### Added
+
+- `data/raw/big-five-u19-appearances.json`: every player born in 2007 or later (birth year only, month ignored) who has played a 2026/27 Premier League, LaLiga, Serie A, Bundesliga or Ligue 1 league match up to 12 December. It has one row per player, league and club, including appearances, starts, minutes, goals, assists, birth date and nationality. Cups, European competitions and internationals are excluded.
+- `scripts/sync-big-five-u19-appearances.mjs` (`npm run sync-big-five-u19`) rebuilds the file from ESPN scoreboards, match summaries, team rosters and athlete profiles. Minutes use a 90-minute basis from line-ups, substitutions and red cards, without stoppage time. Birth dates missing on ESPN come from `birth_date_overrides[]`, which cite Transfermarkt profiles; any appearing player still without a birth date fails validation.
+- First snapshot (through 12 December 2026): 190 player-club rows covering 189 players. By league: Premier League 29, LaLiga 30, Serie A 30, Bundesliga 45, Ligue 1 56. Unique players by birth year: 2007: 105, 2008: 61, 2009: 19, 2010: 4. Transfermarkt supplies 34 birth dates. ESPN birth dates were compared with matching Transfermarkt profiles, and the only confirmed error that crosses the 2007 cut-off is listed under Corrected.
+- The build writes `data/site/big-five-u19-appearances.json`, and SQLite gets `big_five_u19_leagues` and `big_five_u19_appearances`.
+- Chinese country labels for Albania, Austria, Bosnia and Herzegovina, Guinea-Bissau, Ivory Coast, Mauritania, Nigeria, Poland, Slovakia and Slovenia.
+- `big-five.html` has a new "U19 players in Big Five leagues" section. It shows league and birth-year filters, summary cards and a table sorted by minutes, and marks birth dates that come from Transfermarkt.
+
+### Corrected
+
+- ESPN credits Deportivo's Kevin Sánchez Rey (born 20 February 2005) to the profile of Sarasota Paradise's Kevin Sanchez (born 5 January 2007, USA). An override citing the Transfermarkt profile keeps him out of the 2007+ list.
+
 ## 2026-12-13
 
 - Clarified the two overseas datasets (#130): current documented samples and the independent UEFA top-eight season roster retain separate counts, sources, coverage and evidence dates, including independently calculated Big Five subsets. Country cards show club-evidence date ranges and tournament-snapshot coverage rather than implying complete national totals.

@@ -1,6 +1,6 @@
 # SQLite 本地库
 
-更新时间：2026-07-12
+更新时间：2026-12-13
 
 `scripts/sync-sqlite.mjs` 会把当前 JSON 数据同步到 `storage/youth-football.sqlite`。这个数据库用于本地查询、调试和后续分析，不提交仓库，也不发布到 GitHub Pages。
 
@@ -247,6 +247,31 @@ erDiagram
     TEXT competitions_json
     TEXT source_links_json
   }
+
+  big_five_u19_leagues ||--o{ big_five_u19_appearances : has
+
+  big_five_u19_leagues {
+    TEXT id PK
+    TEXT season
+    INTEGER min_birth_year
+    INTEGER completed_matches
+    INTEGER u19_players
+  }
+
+  big_five_u19_appearances {
+    TEXT id PK
+    TEXT league_id FK
+    TEXT espn_athlete_id
+    TEXT name
+    TEXT birth_date
+    TEXT birth_date_source
+    TEXT club
+    INTEGER appearances
+    INTEGER starts
+    INTEGER minutes
+    INTEGER goals
+    INTEGER assists
+  }
 ```
 
 ## 表说明
@@ -279,6 +304,17 @@ erDiagram
 | `tournament_scouting_watch` | `tournament_archive[].scouting_watch` | 非官方赛事球探观察线索及报告角色评分；可选关联球员主档，不代表正式报名或官方统计。 |
 | `tournament_knockout_matches` | `tournament_archive[].knockout_update`、`china_knockout_match` | 淘汰赛已完赛比分、点球决胜和中国队下一场赛程；赛果与赛程分开标注。 |
 | `youth_development_systems` | `data/raw/youth-development-systems.json` | 中国、日韩与北欧体系稳定结构、年度快照、竞赛 ID 和官方来源。 |
+| `big_five_u19_leagues` | `data/raw/big-five-u19-appearances.json` 的 `leagues[]` | 五大联赛 U19 出场统计的赛季、出生年份门槛、完赛场次、统计窗口和 U19 人数。 |
+| `big_five_u19_appearances` | `big-five-u19-appearances.json.players[]` | 每名 2007+ 出生球员在一个联赛一家俱乐部的出场、首发、分钟、进球、助攻、生日来源和 ESPN 链接；`league_id` 外键到 `big_five_u19_leagues`。 |
+
+例如列出五大联赛 U19 出场分钟最多的球员：
+
+```sql
+SELECT name, birth_date, club, league_id, appearances, starts, minutes
+FROM big_five_u19_appearances
+ORDER BY minutes DESC
+LIMIT 20;
+```
 
 ## JSON 字段
 

@@ -8,7 +8,8 @@ const managedFiles = [
   "players.json",
   "overview.json",
   "meta.json",
-  "big-five-debut-forecast.json"
+  "big-five-debut-forecast.json",
+  "big-five-u19-appearances.json"
 ];
 
 export async function checkGeneratedData() {

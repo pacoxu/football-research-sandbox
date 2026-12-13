@@ -116,6 +116,10 @@ loader 也承担少量集中数据的派生合并。例如中国 U20 2025、中�
 
 - `./data/site/big-five-debut-forecast.json`（五大联赛首秀研究盘；页面可见时每五分钟使用 `cache: "no-store"` 检查新版）
 
+五大联赛页另外请求：
+
+- `./data/site/big-five-u19-appearances.json`（只有 `big-five.html` 请求；失败时只让 U19 出场榜显示加载失败，不影响中日韩一线队角色板）
+
 请求会追加 `_v=<SITE_DATA_VERSION>`，其中 `SITE_DATA_VERSION` 跟随脚本 URL 上的版本参数或页面日期；同时 `fetch` 使用 `cache: "no-store"`。这用于减少浏览器缓存旧 JSON 的概率，不等于 API 版本承诺。
 
 ## 生成文件 review 规则

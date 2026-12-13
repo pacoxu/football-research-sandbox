@@ -451,6 +451,47 @@ export async function syncSqlite({ databasePath = path.join(paths.storage, "yout
       PRIMARY KEY (story_id, entity_order),
       FOREIGN KEY (story_id) REFERENCES football_stories(id) ON DELETE CASCADE
     );
+
+    CREATE TABLE big_five_u19_leagues (
+      id TEXT PRIMARY KEY,
+      season TEXT NOT NULL,
+      checked_at TEXT NOT NULL,
+      min_birth_year INTEGER NOT NULL,
+      name_zh TEXT NOT NULL,
+      name_en TEXT NOT NULL,
+      espn_slug TEXT,
+      completed_matches INTEGER NOT NULL,
+      first_match_date TEXT,
+      last_match_date TEXT,
+      players_with_appearances INTEGER NOT NULL,
+      u19_players INTEGER NOT NULL
+    );
+
+    CREATE TABLE big_five_u19_appearances (
+      id TEXT PRIMARY KEY,
+      league_id TEXT NOT NULL,
+      espn_athlete_id TEXT NOT NULL,
+      name TEXT NOT NULL,
+      birth_date TEXT NOT NULL,
+      birth_year INTEGER NOT NULL,
+      birth_date_source TEXT NOT NULL,
+      birth_date_source_url TEXT,
+      nationality TEXT,
+      position TEXT,
+      club TEXT NOT NULL,
+      espn_team_id TEXT,
+      appearances INTEGER NOT NULL,
+      starts INTEGER NOT NULL,
+      sub_appearances INTEGER NOT NULL,
+      minutes INTEGER NOT NULL,
+      minutes_unresolved_matches INTEGER NOT NULL,
+      goals INTEGER NOT NULL,
+      assists INTEGER NOT NULL,
+      first_appearance TEXT NOT NULL,
+      last_appearance TEXT NOT NULL,
+      source_url TEXT NOT NULL,
+      FOREIGN KEY (league_id) REFERENCES big_five_u19_leagues(id) ON DELETE CASCADE
+    );
   `);
 
   const insertPlayer = db.prepare(`
@@ -1092,6 +1133,66 @@ export async function syncSqlite({ databasePath = path.join(paths.storage, "yout
     story.related_entities.forEach((entity, index) => {
       insertFootballStoryEntity.run(story.id, index, entity.type, entity.id, entity.label);
     });
+  }
+
+  const u19 = dataset.bigFiveU19Appearances;
+  if (u19) {
+    const insertU19League = db.prepare(`
+    INSERT INTO big_five_u19_leagues (
+      id, season, checked_at, min_birth_year, name_zh, name_en, espn_slug,
+      completed_matches, first_match_date, last_match_date, players_with_appearances, u19_players
+    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+    `);
+    const insertU19Appearance = db.prepare(`
+    INSERT INTO big_five_u19_appearances (
+      id, league_id, espn_athlete_id, name, birth_date, birth_year, birth_date_source,
+      birth_date_source_url, nationality, position, club, espn_team_id, appearances, starts,
+      sub_appearances, minutes, minutes_unresolved_matches, goals, assists,
+      first_appearance, last_appearance, source_url
+    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+    `);
+    for (const league of u19.leagues) {
+    insertU19League.run(
+      league.id,
+      u19.season,
+      u19.checked_at,
+      u19.cohort.min_birth_year,
+      league.name_zh,
+      league.name_en,
+      league.espn_slug ?? null,
+      league.completed_matches,
+      league.first_match_date,
+      league.last_match_date,
+      league.players_with_appearances,
+      league.u19_players
+    );
+    }
+    for (const player of u19.players) {
+    insertU19Appearance.run(
+      player.id,
+      player.league_id,
+      player.espn_athlete_id,
+      player.name,
+      player.birth_date,
+      player.birth_year,
+      player.birth_date_source,
+      player.birth_date_source_url ?? null,
+      player.nationality,
+      player.position,
+      player.club,
+      player.espn_team_id ?? null,
+      player.appearances,
+      player.starts,
+      player.sub_appearances,
+      player.minutes,
+      player.minutes_unresolved_matches,
+      player.goals,
+      player.assists,
+      player.first_appearance,
+      player.last_appearance,
+      player.source_url
+    );
+    }
   }
 
   db.close();

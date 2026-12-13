@@ -23,9 +23,11 @@
     { "path": "data/raw/club-name-overrides.json", "schema": "https://football-research.local/schema/datasets.schema.json#/$defs/objectMap" },
     { "path": "data/raw/tournament-name-overrides.json", "schema": "https://football-research.local/schema/datasets.schema.json#/$defs/objectMap" },
     { "path": "data/raw/big-five-debut-forecast.json", "schema": "https://football-research.local/schema/big-five-debut-forecast.schema.json" },
+    { "path": "data/raw/big-five-u19-appearances.json", "schema": "https://football-research.local/schema/big-five-u19-appearances.schema.json#/$defs/sourceInput" },
     { "path": "data/site/players.json", "schema": "https://football-research.local/schema/site.schema.json#/$defs/players" },
     { "path": "data/site/overview.json", "schema": "https://football-research.local/schema/site.schema.json#/$defs/overview" },
     { "path": "data/site/meta.json", "schema": "https://football-research.local/schema/site-meta.schema.json" },
-    { "path": "data/site/big-five-debut-forecast.json", "schema": "https://football-research.local/schema/site.schema.json#/$defs/bigFiveDebutForecast" }
+    { "path": "data/site/big-five-debut-forecast.json", "schema": "https://football-research.local/schema/site.schema.json#/$defs/bigFiveDebutForecast" },
+    { "path": "data/site/big-five-u19-appearances.json", "schema": "https://football-research.local/schema/big-five-u19-appearances.schema.json#/$defs/site" }
   ]
 }

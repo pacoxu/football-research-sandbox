@@ -4553,6 +4553,15 @@ body[data-page="overseas"] article[id] {
   margin: 4px 0 16px;
 }
 
+.big-five-u19-table {
+  max-height: 680px;
+  overflow-y: auto;
+}
+
+.big-five-u19-table td {
+  white-space: nowrap;
+}
+
 .big-five-country-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
