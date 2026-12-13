@@ -5034,6 +5034,26 @@ body[data-page="overseas"] article[id] {
   margin-top: 24px;
 }
 
+.forecast-context-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.forecast-context-grid .source-link-grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.forecast-context-grid p,
+.forecast-context-grid a {
+  overflow-wrap: anywhere;
+}
+
+#forecastPlayerContext {
+  scroll-margin-top: 100px;
+}
+
 @media (max-width: 980px) {
   .forecast-probability-grid,
   .forecast-probability-grid.is-bubble {

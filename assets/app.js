@@ -45,6 +45,7 @@ const state = {
   overview: null,
   meta: null,
   forecast: null,
+  forecastContextTeam: "china-pr",
   enrichedPlayers: [],
   playerFilters: {
     query: "",
@@ -2834,6 +2835,24 @@ const FORECAST_COPY = {
     "ranking.trend": "趋势",
     "ranking.confidence": "数据可信度",
     "ranking.asianCup": "2027 亚洲杯",
+    "context.shortTitle": "球员路径参考",
+    "context.title": "归化补强与青训／留洋规划",
+    "context.scope": "仅作定性参考，不额外加分；已有出场与留洋成果不重复计入。海外出生、血缘资格、入籍和转换足协不是同一概念。",
+    "context.meta": "整理于 {date} · {covered} / {total} 队有至少一类来源；并非完整现役名单。各卡片保留自身证据日期，旧证据不代表当前状态。",
+    "context.view": "查看 {team} 的球员路径",
+    "context.eligibility": "归化／代表资格补强",
+    "context.development": "青训／留洋规划",
+    "context.evidenceDate": "证据快照：{date}",
+    "context.notReviewed": "本轮尚未建立可引用记录；不代表没有归化球员或培养计划，也不视为零。",
+    "context.senior-evidence": "已有成年队出场样本",
+    "context.mixed-evidence": "出场／征召分层记录",
+    "context.eligibility-risk": "资格风险，不能计作可用补强",
+    "context.pathway-evidence": "已有培养路径证据",
+    "context.programme": "项目已公布，转化待验证",
+    "context.not-reviewed": "待核",
+    "context.horizon2030": "2030：优先看代表资格、当届年龄和成年正式分钟。已反映在成年实力或留洋指标中的成果不重复加分；传闻、意向和资助公告不作概率输入。",
+    "context.horizon2034": "2034：重点看当前 U17／U20 的职业转化与补强球员届时的年龄；必须有持续出场证据，不能把今天的国脚名单平移八年。",
+    "context.horizonLong": "{year}：仅参考人才供给能否跨代持续。当前归化球员、单个天才或一次性项目不直接推算到这一届。",
     "china.eyebrow": "China Focus",
     "china.title": "中国队专题",
     "china.summary": "第 {rank} 位 · 晋级概率 {probability} · 80% 区间 {interval}",
@@ -2908,6 +2927,24 @@ const FORECAST_COPY = {
     "ranking.trend": "Trend",
     "ranking.confidence": "Data confidence",
     "ranking.asianCup": "2027 Asian Cup",
+    "context.shortTitle": "Player pathways",
+    "context.title": "Eligibility recruitment, youth and overseas development",
+    "context.scope": "Qualitative reference only, with no extra probability bonus or double-counting of senior appearances and overseas outcomes. Foreign birth, heritage eligibility, naturalisation and association changes are distinct.",
+    "context.meta": "Compiled {date} · {covered} / {total} teams have evidence in at least one category; not a complete active squad list. Each card retains its evidence date; historical evidence is not current availability.",
+    "context.view": "View player pathways for {team}",
+    "context.eligibility": "Naturalisation / eligibility recruitment",
+    "context.development": "Youth / overseas development",
+    "context.evidenceDate": "Evidence snapshot: {date}",
+    "context.notReviewed": "No citable record compiled in this review; this does not mean there are no eligible recruits or development programmes, and is not treated as zero.",
+    "context.senior-evidence": "Senior appearance examples",
+    "context.mixed-evidence": "Appearances / call-ups distinguished",
+    "context.eligibility-risk": "Eligibility risk, not available reinforcement",
+    "context.pathway-evidence": "Documented development pathway",
+    "context.programme": "Programme announced, conversion unproven",
+    "context.not-reviewed": "Needs review",
+    "context.horizon2030": "2030: prioritise eligibility, age at the tournament and competitive senior minutes. Do not double-count outcomes in senior or overseas indices; rumours, intentions and grant announcements are not probability inputs.",
+    "context.horizon2034": "2034: track professional transition of today's U17/U20 cohorts and recruits' future ages. Sustained appearances matter; today's senior squad cannot simply be carried forward eight years.",
+    "context.horizonLong": "{year}: consider only whether talent supply persists across generations. Current naturalised players, individual stars or one-off programmes are not projected directly into this edition.",
     "china.eyebrow": "China Focus",
     "china.title": "China outlook",
     "china.summary": "Rank {rank} · {probability} qualification · 80% interval {interval}",
@@ -11331,10 +11368,18 @@ function forecastTierLabel(value) {
   return ft(`tier.${value}`);
 }
 
+function getForecastPlayerContext(teamId) {
+  return state.forecast.player_context.teams.find((team) => team.team_id === teamId);
+}
+
 function initializeForecastPage() {
-  const requestedYear = Number(new URLSearchParams(window.location.search).get("year"));
+  const params = new URLSearchParams(window.location.search);
+  const requestedYear = Number(params.get("year"));
   if (state.forecast?.editions?.some((edition) => edition.year === requestedYear)) {
     state.forecastYear = requestedYear;
+  }
+  if (getForecastPlayerContext(params.get("team"))) {
+    state.forecastContextTeam = params.get("team");
   }
 
   document.querySelector("#forecastYearTabs")?.addEventListener("click", (event) => {
@@ -11349,6 +11394,17 @@ function initializeForecastPage() {
   document.querySelector("#forecastTableToggle")?.addEventListener("click", () => {
     state.forecastShowAll = !state.forecastShowAll;
     renderForecastRanking(getForecastEdition());
+  });
+  document.querySelector("#forecastContextTeam")?.addEventListener("change", (event) => {
+    state.forecastContextTeam = event.target.value;
+    renderForecastPlayerContext(getForecastEdition());
+  });
+  document.querySelector("#forecastTableBody")?.addEventListener("click", (event) => {
+    const link = event.target.closest("[data-forecast-context-team]");
+    if (!link) return;
+    state.forecastContextTeam = link.dataset.forecastContextTeam;
+    renderForecastPlayerContext(getForecastEdition());
+    document.querySelector("#forecastContextTeam").focus({ preventScroll: true });
   });
 }
 
@@ -11440,6 +11496,7 @@ function renderForecastTrend(trend) {
 }
 
 function renderForecastRankingRow(team) {
+  const context = getForecastPlayerContext(team.team_id);
   return `
     <tr class="${team.team_id === "china-pr" ? "is-china" : ""}">
       <td><strong>#${team.rank}</strong></td>
@@ -11460,6 +11517,12 @@ function renderForecastRankingRow(team) {
       <td><span class="forecast-tier is-${escapeHtml(team.tier)}">${escapeHtml(forecastTierLabel(team.tier))}</span></td>
       <td>${renderForecastTrend(team.trend)}</td>
       <td><span class="forecast-confidence is-${escapeHtml(team.confidence)}">${escapeHtml(forecastConfidenceLabel(team.confidence))} · ${Math.round(team.coverage * 100)}%</span></td>
+      <td>
+        <a href="#forecastPlayerContext" data-forecast-context-team="${escapeHtml(team.team_id)}" aria-label="${escapeHtml(ft("context.view", { team: forecastTeamName(team) }))}">
+          ${escapeHtml(ft(`context.${context.eligibility.status}`))}<br>
+          ${escapeHtml(ft(`context.${context.development.status}`))}
+        </a>
+      </td>
     </tr>
   `;
 }
@@ -11543,6 +11606,41 @@ function renderForecastChina(edition) {
   ].join("");
 }
 
+function renderForecastPlayerContext(edition) {
+  const context = state.forecast.player_context;
+  const selected = getForecastPlayerContext(state.forecastContextTeam);
+  const selector = document.querySelector("#forecastContextTeam");
+  selector.innerHTML = edition.teams.map((team) =>
+    `<option value="${escapeHtml(team.team_id)}">${escapeHtml(forecastTeamName(team))}</option>`
+  ).join("");
+  selector.value = state.forecastContextTeam;
+  replaceQueryParams({ team: state.forecastContextTeam });
+  document.querySelector("#forecastContextMeta").textContent = ft("context.meta", {
+    date: formatDate(context.reviewed_at),
+    covered: context.teams.filter((team) => team.eligibility.status !== "not-reviewed" || team.development.status !== "not-reviewed").length,
+    total: context.teams.length
+  });
+  document.querySelector("#forecastContextHorizon").textContent = ft(
+    edition.year <= 2034 ? `context.horizon${edition.year}` : "context.horizonLong",
+    { year: edition.year }
+  );
+  document.querySelector("#forecastContextCards").innerHTML = ["eligibility", "development"].map((key) => {
+    const note = selected[key];
+    const sources = note.source_ids.map((id) => context.sources.find((source) => source.id === id));
+    return `
+      <article class="forecast-driver-card">
+        <h3>${escapeHtml(ft(`context.${key}`))}</h3>
+        <span class="chip">${escapeHtml(ft(`context.${note.status}`))}</span>
+        <p>${escapeHtml(note.summary ? localizeText(note.summary) : ft("context.notReviewed"))}</p>
+        ${note.evidence_date ? `<p class="section-note">${escapeHtml(ft("context.evidenceDate", { date: formatDate(note.evidence_date) }))}</p>` : ""}
+        <div class="source-link-grid">
+          ${sources.map((source) => `<a href="${escapeHtml(source.url)}" target="_blank" rel="noreferrer">${escapeHtml(source.label)} ↗</a>`).join("")}
+        </div>
+      </article>
+    `;
+  }).join("");
+}
+
 function renderForecastBacktest() {
   document.querySelector("#forecastBacktestBody").innerHTML = state.forecast.backtest
     .map(
@@ -11583,6 +11681,7 @@ function renderForecastPage() {
   renderForecastExpectedField(edition);
   renderForecastRanking(edition);
   renderForecastChina(edition);
+  renderForecastPlayerContext(edition);
   renderForecastBacktest();
 }
 

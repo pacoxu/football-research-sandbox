@@ -73,3 +73,45 @@ test("reports senior and combined rolling backtest metrics", () => {
     assert.ok(Math.abs(row.senior_weight + row.pipeline_weight - 1) < 0.001);
   }
 });
+
+test("exposes both player-context categories for every team without treating unknowns as zero", () => {
+  const payload = buildForecastPayload(input);
+  const contexts = payload.player_context.teams;
+  assert.deepEqual(new Set(contexts.map((team) => team.team_id)), new Set(input.teams.map((team) => team.id)));
+  const japan = contexts.find((team) => team.team_id === "japan");
+  assert.deepEqual(japan.eligibility, { status: "not-reviewed", evidence_date: null, summary: null, source_ids: [] });
+  assert.equal(japan.development.status, "pathway-evidence");
+  const malaysia = contexts.find((team) => team.team_id === "malaysia");
+  assert.equal(malaysia.eligibility.status, "eligibility-risk");
+  assert.equal(malaysia.development.status, "not-reviewed");
+});
+
+test("keeps qualitative player notes out of probabilities, intervals and sensitivity scenarios", () => {
+  const withoutNotes = structuredClone(input);
+  withoutNotes.player_context.teams = [];
+  const withNotes = buildForecastPayload(input);
+  const baseline = buildForecastPayload(withoutNotes);
+  assert.deepEqual(withNotes.editions, baseline.editions);
+  assert.deepEqual(withNotes.backtest, baseline.backtest);
+  assert.ok(baseline.player_context.teams.every((team) =>
+    team.eligibility.status === "not-reviewed" && team.development.status === "not-reviewed"
+  ));
+});
+
+test("rejects unsupported, unsourced or misdated player-context claims", () => {
+  const cases = [
+    [(context) => { context.teams[0].team_id = "unknown-team"; }, /Invalid player context team/],
+    [(context) => { context.teams.push(context.teams[0]); }, /Invalid player context team/],
+    [(context) => { context.teams[0].eligibility.source_ids = ["unverified"]; }, /Unknown or missing eligibility sources/],
+    [(context) => { context.teams[0].eligibility.source_ids = []; }, /Unknown or missing eligibility sources/],
+    [(context) => { context.teams[0].eligibility.status = "rumoured"; }, /Invalid eligibility status/],
+    [(context) => { context.teams[0].development.evidence_date = "2040-01-01"; }, /Invalid development evidence date/],
+    [(context) => { context.teams[0].development.summary.en = ""; }, /Missing localized development summary/],
+    [(context) => { context.model_use = "probability_bonus"; }, /must not add a probability bonus/]
+  ];
+  for (const [mutate, error] of cases) {
+    const invalid = structuredClone(input);
+    mutate(invalid.player_context);
+    assert.throws(() => validateForecastInput(invalid), error);
+  }
+});
