@@ -462,7 +462,44 @@
                     "away": { "type": "string", "minLength": 1 },
                     "status": { "enum": ["scheduled", "played", "postponed", "cancelled"] },
                     "score": { "type": "string", "pattern": "^\\d+-\\d+$" },
+                    "penalty_score": { "type": "string", "pattern": "^\\d+-\\d+$" },
                     "winner": { "type": "string", "minLength": 1 }
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "semi_final_matches": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["date", "home", "away", "status"],
+                  "properties": {
+                    "date": { "$ref": "https://football-research.local/schema/common.schema.json#/$defs/date" },
+                    "home": { "type": "string", "minLength": 1 },
+                    "away": { "type": "string", "minLength": 1 },
+                    "status": { "enum": ["scheduled", "played", "postponed", "cancelled"] },
+                    "score": { "type": "string", "pattern": "^\\d+-\\d+$" },
+                    "penalty_score": { "type": "string", "pattern": "^\\d+-\\d+$" },
+                    "winner": { "type": "string", "minLength": 1 },
+                    "venue": { "type": "string", "minLength": 1 }
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "final_stage_matches": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["date", "home", "away", "status"],
+                  "properties": {
+                    "date": { "$ref": "https://football-research.local/schema/common.schema.json#/$defs/date" },
+                    "home": { "type": "string", "minLength": 1 },
+                    "away": { "type": "string", "minLength": 1 },
+                    "status": { "enum": ["scheduled", "played", "postponed", "cancelled"] },
+                    "score": { "type": "string", "pattern": "^\\d+-\\d+$" },
+                    "penalty_score": { "type": "string", "pattern": "^\\d+-\\d+$" },
+                    "winner": { "type": "string", "minLength": 1 },
+                    "venue": { "type": "string", "minLength": 1 }
                   },
                   "additionalProperties": false
                 }

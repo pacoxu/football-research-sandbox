@@ -246,10 +246,12 @@ const allowedComparisonCandidateEntityTypes = new Set(["club-academy", "invitati
 const allowedTournamentSourceVersionTypes = new Set([
   "afc-final-registration",
   "afc-final-report",
+  "afc-final-draw",
   "afc-technical-report",
   "afc-match-report",
   "afc-match-schedule",
   "afc-tournament-home",
+  "cfa-match-schedule",
   "afc-stats-archive",
   "fifa-report",
   "official-match-report",
@@ -1063,8 +1065,11 @@ function validateTournamentField(tournament) {
   assert(new Set(drawnTeams).size === drawnTeams.length, `Team appears in multiple final groups on ${tournament.id}`);
 
   if (tournament.status === "completed") {
-    assert(participants.status === "complete", `Completed tournament has partial participants on ${tournament.id}`);
-    assert(draw.status === "complete" && draw.groups.length > 0, `Completed tournament has incomplete draw on ${tournament.id}`);
+    assert(draw.status === "complete", `Completed tournament has incomplete draw on ${tournament.id}`);
+  }
+  if (draw.status === "complete") {
+    assert(participants.status === "complete", `Complete draw has partial participants on ${tournament.id}`);
+    assert(draw.groups.length > 0, `Complete draw has no groups on ${tournament.id}`);
     assert(
       participantNames.length === drawnTeams.length && participantNames.every((team) => drawnTeams.includes(team)),
       `Participants and final draw differ on ${tournament.id}`
@@ -1308,21 +1313,27 @@ function validateU20ArchiveCoverage(tournaments) {
       } else {
         assert(tournament.date_precision === "tbc", `Future U20 event must keep dates pending until announced: ${tournament.id}`);
       }
-      assert(tournament.final_draw.status === "pending", `Future U20 draw must remain pending: ${tournament.id}`);
+      if (tournament.id !== "afc-u20-2027") {
+        assert(tournament.final_draw.status === "pending", `Future U20 draw must remain pending: ${tournament.id}`);
+      }
     }
   }
 
-  const afc2027QualifierTeams = byId.get("afc-u20-2027")?.qualifiers?.flatMap((phase) =>
+  const afc2027 = byId.get("afc-u20-2027");
+  const afc2027QualifierTeams = afc2027.qualifiers?.flatMap((phase) =>
     phase.groups.flatMap((group) => group.teams)
   ) ?? [];
   assert(afc2027QualifierTeams.length === 44, "AFC U20 2027 must retain all 44 qualifier entrants");
   assert(
-    byId.get("afc-u20-2027").participants.teams.length === 1,
-    "AFC U20 2027 qualifier entrants must not be promoted into the partial finals participant list"
+    afc2027.participants.teams.length === 16 &&
+      afc2027.final_draw.status === "complete" &&
+      afc2027.final_draw.groups.length === 4 &&
+      afc2027.final_draw.groups.every((group) => group.teams.length === 4),
+    "AFC U20 2027 must record the completed final draw and all 16 finalists"
   );
   assert(
-    byId.get("afc-u20-2027").participants.teams[0].entry_status === "host" &&
-      byId.get("afc-u20-2027").china_status === "host",
+    afc2027.participants.teams.some(({ team, entry_status }) => team === "China PR" && entry_status === "host") &&
+      afc2027.china_status === "host",
     "AFC U20 2027 must keep host identity separate from qualified status"
   );
 }

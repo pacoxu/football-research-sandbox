@@ -7716,9 +7716,12 @@ function renderTournamentTicketing(ticketing, section, container) {
 
 function renderKnockoutFixtureCard(match, round) {
   const score = match.score ? ` ${escapeHtml(match.score)} ` : " vs ";
+  const penalty = match.penalty_score
+    ? ` · ${localizeText({ zh: "点球", en: "pens" })} ${escapeHtml(match.penalty_score)}`
+    : "";
   const detail = match.winner
-    ? `${localizeText({ zh: "晋级", en: "Advanced" })}：${formatCountryName(match.winner)}`
-    : localizeText({ zh: "待赛", en: "Scheduled" });
+    ? `${localizeText({ zh: "晋级", en: "Advanced" })}：${formatCountryName(match.winner)}${penalty}`
+    : `${localizeText({ zh: "待赛", en: "Scheduled" })}${match.venue ? ` · ${escapeHtml(match.venue)}` : ""}`;
   return `<article class="stack-card"><p class="eyebrow">${escapeHtml(formatDate(match.date))} · ${escapeHtml(round)}</p><h3>${escapeHtml(formatCountryName(match.home))}${score}${escapeHtml(formatCountryName(match.away))}</h3><p class="small-note">${escapeHtml(detail)}</p></article>`;
 }
 
@@ -7781,6 +7784,17 @@ function renderU17WorldCupPage() {
   ).join("");
   document.querySelector("#u17QuarterFinals").innerHTML = (knockouts.quarter_final_matches ?? []).map((match) =>
     renderKnockoutFixtureCard(match, localizeText({ zh: "八强赛", en: "Quarter-final" }))
+  ).join("");
+  document.querySelector("#u17SemiFinals").innerHTML = (knockouts.semi_final_matches ?? []).map((match) =>
+    renderKnockoutFixtureCard(match, localizeText({ zh: "半决赛", en: "Semi-final" }))
+  ).join("");
+  document.querySelector("#u17FinalStage").innerHTML = (knockouts.final_stage_matches ?? []).map((match, index) =>
+    renderKnockoutFixtureCard(
+      match,
+      localizeText(index === 0
+        ? { zh: "季军赛", en: "Third-place play-off" }
+        : { zh: "决赛", en: "Final" })
+    )
   ).join("");
 
   renderCfiScoutingMap(tournament.cfi_scouting_map);
