@@ -56,6 +56,8 @@
 
 可选字段包括 `height_cm`、`weight_kg`、`source_layers`、`league_system_override`、`overseas_bucket_override`、`overseas_status`、`market_value` 等。
 
+留洋判断比较代表协会与注册地，先统一 `IR Iran` / `Iran` 等别名；无俱乐部的自由球员不计入。地区未识别时分入 `unknown`（未确认），不默认归为美洲。英、西、德、意、法注册的球员，只有当季顶级联赛和俱乐部一线队均有依据时才计为 `big-five`。已核低级别成年联赛用 `big-five-lower-tier`，俱乐部青年队或预备队用 `big-five-youth`；国字号 U 系列报名或球员年龄本身不能证明俱乐部层级。
+
 ### `player-name-overrides.json` 与 `name_verification`
 
 中国、日本、韩国和乌兹别克斯坦球员在 `data/raw/player-name-overrides.json` 中维护本土姓名审计。`native_verification.status` 只允许 `verified` 或 `unresolved`：前者必须包含 `language_tag`、官方 `sources` 和核查日期，后者不得写入 `native`，必须列出 `attempts` 和未确认说明。日本的 `native/ja`、韩国的 `native/ko` 必须一致；乌兹别克姓名允许 `uz-Latn` 或 `uz-Cyrl`。

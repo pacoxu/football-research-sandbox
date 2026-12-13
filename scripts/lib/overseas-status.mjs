@@ -1,3 +1,6 @@
+import { hasForeignRegistration, normalizeCountry } from "../../assets/overseas-registration.js";
+export { hasForeignRegistration, normalizeCountry };
+
 export const OVERSEAS_STATUSES = Object.freeze([
   "active-registered",
   "pending-effective",
@@ -7,24 +10,6 @@ export const OVERSEAS_STATUSES = Object.freeze([
 ]);
 
 export const OVERSEAS_STATUS_SET = new Set(OVERSEAS_STATUSES);
-
-export function normalizeCountry(value) {
-  const normalized = String(value ?? "").trim().toLowerCase();
-  const aliases = {
-    "china pr": "china",
-    "people's republic of china": "china",
-    "korea republic": "south korea",
-    "republic of korea": "south korea"
-  };
-
-  return aliases[normalized] ?? normalized;
-}
-
-export function hasForeignRegistration(player) {
-  const playerCountry = normalizeCountry(player?.country);
-  const clubCountry = normalizeCountry(player?.registration_club?.country);
-  return Boolean(playerCountry && clubCountry && playerCountry !== clubCountry);
-}
 
 export function countOverseasStatuses(players, country = "China PR") {
   const counts = Object.fromEntries(OVERSEAS_STATUSES.map((status) => [status, 0]));

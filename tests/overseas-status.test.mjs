@@ -7,6 +7,7 @@ import {
   OVERSEAS_STATUSES
 } from "../scripts/lib/overseas-status.mjs";
 import { loadDataset } from "../scripts/lib/data-loader.mjs";
+import { inferOverseasBucket } from "../assets/overseas-registration.js";
 
 test("counts every overseas status without mixing countries", () => {
   const players = OVERSEAS_STATUSES.map((overseas_status, index) => ({
@@ -33,6 +34,8 @@ test("counts every overseas status without mixing countries", () => {
 });
 
 test("normalizes country aliases when checking foreign registration", () => {
+  assert.equal(hasForeignRegistration({ country: "IR Iran", registration_club: { country: "Iran" } }), false);
+  assert.equal(hasForeignRegistration({ country: "Iran", registration_club: { name: "Free Agent", country: "Russia" } }), false);
   assert.equal(
     hasForeignRegistration({
       country: "China PR",
@@ -47,6 +50,36 @@ test("normalizes country aliases when checking foreign registration", () => {
     }),
     true
   );
+});
+
+test("classifies foreign registrations by region without defaulting to the Americas", () => {
+  for (const [country, expected] of [
+    ["Austria", "europe-other"], ["Russia", "europe-other"], ["Singapore", "asia-other"],
+    ["United States", "americas-other"], ["Tahiti", "oceania-other"], ["Unmapped", "unknown"]
+  ]) {
+    assert.equal(inferOverseasBucket({ country: "Japan", registration_club: { country } }), expected, country);
+  }
+});
+
+test("a big-five country, first-team status or national age band alone is not a top-flight registration", () => {
+  const player = { country: "Qatar", age_band: "u17", registration_club: { country: "Spain" } };
+  assert.equal(inferOverseasBucket(player, "unknown"), "unknown");
+  assert.equal(inferOverseasBucket(player, "first-team"), "unknown");
+  assert.equal(inferOverseasBucket(player, "u21-u23"), "big-five-youth");
+  const verified = { ...player, overseas_bucket_override: "big-five" };
+  assert.equal(inferOverseasBucket(verified, "first-team"), "big-five");
+  assert.notEqual(inferOverseasBucket(verified, "unknown"), "big-five");
+});
+
+test("keeps the dated Calahorra and Hougang club evidence on the generated registrations", async () => {
+  const { players } = await loadDataset();
+  const calahorra = players.filter((player) => player.registration_club?.name === "Calahorra");
+  assert.equal(calahorra.length, 3);
+  for (const player of calahorra) assert.equal(inferOverseasBucket(player, "first-team"), "big-five-lower-tier");
+  const hougang = players.find((player) => player.id === "th-parinya-nusong-2005");
+  assert.equal(hougang.registration_club.country, "Singapore");
+  assert.equal(hougang.training_pathway.at(-1).country, "Singapore");
+  assert.equal(inferOverseasBucket(hougang), "asia-other");
 });
 
 test("rejects missing or inconsistent China overseas statuses", () => {

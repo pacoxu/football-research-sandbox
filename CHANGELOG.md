@@ -4,6 +4,10 @@ All notable project data-model, generation, and documentation changes should be 
 
 This project tracks research data, so changelog entries should separate code changes, data-scope changes, major data additions, and corrections.
 
+## 2026-12-13
+
+- Corrected overseas registration counts and league buckets: Iranian domestic registrations no longer count as foreign, unconfirmed regions and league tiers stay unconfirmed, and the 2025/26 Calahorra and Hougang United snapshots use their documented league contexts.
+
 ## 2026-11-13 (U17 World Cup topic)
 
 ### Added
