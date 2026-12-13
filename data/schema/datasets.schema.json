@@ -626,10 +626,22 @@
     },
     "spainFootballSystem": {
       "type": "object",
-      "required": ["schema_version", "checked_at", "pyramids", "contract_types", "placements"],
+      "required": ["schema_version", "checked_at", "development_design", "pyramids", "contract_types", "placements"],
       "properties": {
         "schema_version": { "type": "integer", "minimum": 1 },
         "checked_at": { "$ref": "https://football-research.local/schema/common.schema.json#/$defs/date" },
+        "development_design": {
+          "type": "object",
+          "required": ["checked_at", "scope_note", "summary", "counterpoint", "principles", "comparisons", "japan_pathway", "format_analysis", "conclusion", "sources"],
+          "properties": {
+            "checked_at": { "$ref": "https://football-research.local/schema/common.schema.json#/$defs/date" },
+            "principles": { "type": "array", "minItems": 1 },
+            "comparisons": { "type": "array", "minItems": 5, "maxItems": 5 },
+            "japan_pathway": { "type": "object" },
+            "sources": { "type": "array", "minItems": 1 }
+          },
+          "additionalProperties": true
+        },
         "pyramids": { "type": "array" },
         "contract_types": { "type": "array" },
         "placements": { "type": "array" },

@@ -127,19 +127,24 @@ loader 在内存数据中保留 `name_verification` 供质量统计使用，并�
 
 球员只能通过 `training_pathway[].competition_context_ids` 引用竞赛 ID。该引用表示培养环境，不自动断言球员在某赛季实际出场。
 
-## 西班牙联赛与 U19 体系
+## 西班牙联赛与青训设计
 
-`data/raw/spain-football-system.json` 把成年职业金字塔、U19/U16 青年金字塔和球员落点分开建模，不并入六国 `youth-development-systems.json`。
+`data/raw/spain-football-system.json` 把制度分析、成年职业金字塔、U19/U16 青年金字塔和球员落点分开建模，不并入六国 `youth-development-systems.json`。
 
 | 字段 | 含义 |
 | --- | --- |
+| `development_design.checked_at` / `scope_note` | 制度核查的独立日期与适用性说明，不刷新原有球员样本日期。“英国”比较仅指英格兰；地方、历史例子单独限定。 |
+| `development_design.principles[]` | 以 `rule`、`benefit`、`risk` 分开已核规则、可能收益和代价；`source_ids` 引用本块来源。三年试错属于效果分析，不冒充官方创制动机或留队承诺。 |
+| `development_design.comparisons[]` | 西班牙、德国、英格兰、法国、日本的 `formats`、`competition`、`youth`、`reserves` 与 `tradeoff`；两张表分别使用 `format_source_ids`、`pathway_source_ids`。 |
+| `development_design.japan_pathway` | 区分 JFA 注册类别、学校/大学赛事与职业升降级；说明共赛、特别指定与杯赛桥梁、培养效果及东京 U11 争下季 U12 名额的地方实例，配双语文本及 `source_ids`。 |
+| `development_design.sources[]` | 唯一 `id`、双语 `label` / `note`、官方 `url` 和 `checked_at`；说明赛季、地域及全文/搜索索引核查边界。正文、分析和来源说明均须双语，引用须可解析。 |
 | `pyramids[]` | 固定三条：`senior`、`u19`、`u16`。 |
 | `layers[]` | 层级 ID、tier、稳定赛制说明和官方来源。西甲俱乐部青训不等于西甲出场。 |
 | `contract_types[]` | `professional`、`youth-formation`、`unknown`。 |
 | `placements[]` | 一名球员在某一层级的样本。必须带 `player_id` 或 `featured_record_id`。 |
 | `appearance_status` | `appeared`、`registered-no-appearance`、`contract-only`、`observation`。 |
 
-`spain.html` 按金字塔展示层级卡片，再用同一套落点表把球员连回去。青训合同、职业合同和正式出场必须分开读。
+`spain.html` 先展示培养机制、两张五国对照表与日本校园通道，再按金字塔和落点表连接球员。比赛人数、是否记分、是否公布排名、球队是否跨季升降、个人是否可上调是独立维度；Juvenil B/C 不能混作成年 B/C 队。培训协议、年龄参赛许可、职业合同和正式出场必须分开读。制度块由 `build-site-data.mjs` 原样输出到 `overview.json`，不可手改生成数据。
 
 ## 青训机构专题现状
 

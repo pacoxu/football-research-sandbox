@@ -5248,3 +5248,106 @@ body[data-page="overseas"] article[id] {
 .spain-pyramid-block .system-card-grid {
   margin-top: 16px;
 }
+
+.spain-development-intro,
+.spain-principle-facts {
+  line-height: 1.7;
+}
+
+.spain-principles-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+  margin-top: 20px;
+}
+
+.spain-principle-facts {
+  display: grid;
+  gap: 16px;
+}
+
+.spain-principle-facts dt {
+  color: var(--accent);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.spain-principle-facts dd {
+  margin: 4px 0 0;
+}
+
+.spain-design-callout {
+  margin: 20px 0;
+  border-left: 3px solid var(--accent);
+  padding: 14px 18px;
+  background: var(--accent-soft);
+  line-height: 1.7;
+}
+
+.spain-comparison-table {
+  min-width: 800px;
+  table-layout: fixed;
+}
+
+.spain-pathways-table {
+  min-width: 1060px;
+}
+
+.spain-comparison-table th:first-child {
+  width: 120px;
+}
+
+.spain-comparison-table tbody th,
+.spain-comparison-table td {
+  vertical-align: top;
+  line-height: 1.7;
+}
+
+.spain-comparison-table tbody th {
+  font-size: 0.9rem;
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.spain-source-refs {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 0.8rem;
+}
+
+.spain-comparison-table .spain-source-refs {
+  display: flex;
+  margin-top: 8px;
+}
+
+.spain-comparison-scroll:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.spain-design-sources summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.spain-design-sources li {
+  margin-top: 18px;
+  padding-left: 4px;
+  overflow-wrap: anywhere;
+}
+
+.spain-design-sources p {
+  margin: 5px 0 0;
+}
+
+.spain-japan-pathway {
+  margin-top: 24px;
+}
+
+.spain-japan-facts {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+  gap: 24px;
+}
+
+.spain-japan-facts > :last-child {
+  grid-column: 1 / -1;
+}

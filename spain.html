@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>西班牙联赛与青训体系 | 青训球员追踪站</title>
-    <meta name="description" content="对照西班牙职业联赛、U19/U16 青年联赛，以及本站已建档中国球员在这些层级中的落点。" />
-    <link rel="stylesheet" href="./assets/styles.css?v=20261004-spain" />
+    <meta name="description" content="解析西班牙三年 Juvenil 年龄带、青年升降级与成年 B/C 队，比较德国、英格兰、法国、日本的培养设计与校园通道，并对照已建档中国球员落点。" />
+    <link rel="stylesheet" href="./assets/styles.css?v=20261213-spain-design" />
   </head>
   <body data-page="spain-system">
     <div class="site-shell">
@@ -42,10 +42,12 @@
         <section class="page-hero hero-tight">
           <div class="hero-copy">
             <p class="eyebrow" data-i18n="spain.hero.eyebrow">Spain League System</p>
-            <h1 data-i18n="spain.hero.title">西班牙职业联赛与 U19 体系</h1>
-            <p class="hero-text" data-i18n="spain.hero.text">把西甲到自治区联赛、U19 荣誉联赛到 Preferente、以及本站中国球员样本放在同一页对照。青训合同、职业合同和正式出场分开看。</p>
+            <h1 data-i18n="spain.hero.title">西班牙联赛与青训设计</h1>
+            <p class="hero-text" data-i18n="spain.hero.text">从三年 Juvenil 年龄带、青年升降级到成年 B/C 队，拆解给球员试错空间的机制与代价；再与德国、英格兰、法国及日本的校园通道对照。保留联赛金字塔和中国球员样本，区分规则、分析与实际出场。</p>
             <div class="hero-actions">
-              <a class="primary-link" href="#spainPlayers" data-i18n="spain.hero.players">查看球员落点</a>
+              <a class="primary-link" href="#spainDevelopment" data-i18n="spain.hero.design">了解培养机制</a>
+              <a class="secondary-link" href="#spainComparison" data-i18n="spain.hero.comparison">五国设计对照</a>
+              <a class="secondary-link" href="#spainPlayers" data-i18n="spain.hero.players">查看球员落点</a>
               <a class="secondary-link" href="./pathways.html" data-i18n="spain.hero.back">返回青训体系</a>
             </div>
           </div>
@@ -55,11 +57,58 @@
           </aside>
         </section>
 
+        <section id="spainDevelopment" class="content-panel">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow" data-i18n="spain.design.eyebrow">Development Design</p>
+              <h2 data-i18n="spain.design.title">三年窗口怎样变成真正的成长空间</h2>
+            </div>
+            <p id="spainDevelopmentChecked" class="section-note"></p>
+          </div>
+          <div id="spainDevelopmentIntro" class="spain-development-intro"></div>
+          <div id="spainPrinciplesGrid" class="system-card-grid spain-principles-grid"></div>
+        </section>
+
+        <section id="spainComparison" class="content-panel">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow" data-i18n="spain.comparison.eyebrow">Five Systems</p>
+              <h2 data-i18n="spain.comparison.title">欧洲四国与日本：压力放在哪一阶段</h2>
+            </div>
+            <a class="inline-link" href="#spainJapanPathway" data-i18n="spain.japan.link">日本：校园与职业如何衔接</a>
+          </div>
+          <p id="spainComparisonScope" class="section-note"></p>
+          <h3 id="spainFormatsTitle" data-i18n="spain.comparison.formatsTitle">低龄阶段：几人制、是否排名、如何分级</h3>
+          <div class="table-shell spain-comparison-scroll" role="region" tabindex="0" aria-labelledby="spainFormatsTitle">
+            <table class="spain-comparison-table" aria-labelledby="spainFormatsTitle">
+              <thead id="spainFormatsHead"></thead>
+              <tbody id="spainFormatsBody"></tbody>
+            </table>
+          </div>
+          <p id="spainFormatAnalysis" class="spain-design-callout"></p>
+          <h3 id="spainPathwaysTitle" data-i18n="spain.comparison.pathwaysTitle">青年到成年：年龄窗口、二队去向与培养代价</h3>
+          <div class="table-shell spain-comparison-scroll" role="region" tabindex="0" aria-labelledby="spainPathwaysTitle">
+            <table class="spain-comparison-table spain-pathways-table" aria-labelledby="spainPathwaysTitle">
+              <thead id="spainPathwaysHead"></thead>
+              <tbody id="spainPathwaysBody"></tbody>
+            </table>
+          </div>
+          <section id="spainJapanPathway" class="stack-card spain-japan-pathway" aria-labelledby="spainJapanTitle">
+            <h3 id="spainJapanTitle" data-i18n="spain.japan.title">日本：校园通道不等于职业联赛下级</h3>
+            <div id="spainJapanDetails"></div>
+          </section>
+          <p id="spainDesignConclusion" class="spain-design-callout"></p>
+          <details class="spain-design-sources">
+            <summary data-i18n="spain.design.sources">规则来源、赛季范围与核查边界</summary>
+            <ol id="spainDesignSources"></ol>
+          </details>
+        </section>
+
         <section class="content-panel">
           <div class="section-head">
             <div>
               <p class="eyebrow" data-i18n="spain.contract.eyebrow">Contracts</p>
-              <h2 data-i18n="spain.contract.title">职业合同和青训合同</h2>
+              <h2 data-i18n="spain.contract.title">职业合同、青训记录与参赛许可</h2>
             </div>
           </div>
           <div id="spainContractGrid" class="registration-card-grid"></div>
@@ -166,6 +215,6 @@
         </nav>
       </footer>
     </div>
-    <script type="module" src="./assets/app.js?v=20261004-spain"></script>
+    <script type="module" src="./assets/app.js?v=20261213-spain-design"></script>
   </body>
 </html>

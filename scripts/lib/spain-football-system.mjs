@@ -36,6 +36,7 @@ export function validateSpainFootballSystem(payload, playerIds, featuredRecordId
   assert(isIsoDate(payload.checked_at), "Invalid spain-football-system checked_at");
   validateLocalizedText(payload.summary, "spain-football-system.summary");
   validateLocalizedText(payload.scope_note, "spain-football-system.scope_note");
+  validateSpainDevelopmentDesign(payload.development_design);
   assert(Array.isArray(payload.pyramids) && payload.pyramids.length === 3, "Expected three Spain pyramids");
   assert(
     JSON.stringify(payload.pyramids.map((pyramid) => pyramid.id)) === JSON.stringify(["senior", "u19", "u16"]),
@@ -254,6 +255,66 @@ export function validateSpainFootballSystem(payload, playerIds, featuredRecordId
   if (payload.u17_world_cup_2026 !== undefined) {
     validateSpainWorldCupSelection(payload.u17_world_cup_2026, playerIds);
   }
+}
+
+export function validateSpainDevelopmentDesign(block) {
+  assert(isIsoDate(block?.checked_at), "Invalid Spain development design checked_at");
+  for (const field of ["scope_note", "summary", "counterpoint", "format_analysis", "conclusion"]) {
+    validateLocalizedText(block[field], `spain development design.${field}`);
+  }
+
+  assert(Array.isArray(block.sources) && block.sources.length > 0, "Missing Spain design sources");
+  const sourceIds = new Set();
+  for (const source of block.sources) {
+    assert(typeof source.id === "string" && source.id.length > 0, "Missing Spain design source id");
+    assert(!sourceIds.has(source.id), `Duplicate Spain design source: ${source.id}`);
+    sourceIds.add(source.id);
+    assert(/^https:\/\//.test(source.url), `Invalid Spain design source URL: ${source.id}`);
+    assert(isIsoDate(source.checked_at), `Invalid Spain design source date: ${source.id}`);
+    validateLocalizedText(source.label, `${source.id}.label`);
+    validateLocalizedText(source.note, `${source.id}.note`);
+  }
+  function validateReferences(ids, label) {
+    assert(Array.isArray(ids) && ids.length > 0, `Missing Spain design references on ${label}`);
+    assert(new Set(ids).size === ids.length, `Duplicate Spain design references on ${label}`);
+    for (const id of ids) {
+      assert(sourceIds.has(id), `Unknown Spain design source ${id} on ${label}`);
+    }
+  }
+
+  assert(Array.isArray(block.principles) && block.principles.length > 0, "Missing Spain development principles");
+  const principleIds = new Set();
+  for (const principle of block.principles) {
+    assert(typeof principle.id === "string" && principle.id.length > 0, "Missing Spain principle id");
+    assert(!principleIds.has(principle.id), `Duplicate Spain principle: ${principle.id}`);
+    principleIds.add(principle.id);
+    for (const field of ["title", "rule", "benefit", "risk"]) {
+      validateLocalizedText(principle[field], `${principle.id}.${field}`);
+    }
+    validateReferences(principle.source_ids, principle.id);
+  }
+
+  const expectedCountries = new Set(["spain", "germany", "england", "france", "japan"]);
+  assert(
+    Array.isArray(block.comparisons) && block.comparisons.length === expectedCountries.size,
+    "Expected five Spain design country comparisons"
+  );
+  const countryIds = new Set();
+  for (const country of block.comparisons) {
+    assert(expectedCountries.has(country.id), `Unknown Spain comparison country: ${country.id}`);
+    assert(!countryIds.has(country.id), `Duplicate Spain comparison country: ${country.id}`);
+    countryIds.add(country.id);
+    for (const field of ["country", "formats", "competition", "youth", "reserves", "tradeoff"]) {
+      validateLocalizedText(country[field], `${country.id}.${field}`);
+    }
+    validateReferences(country.format_source_ids, `${country.id}.formats`);
+    validateReferences(country.pathway_source_ids, `${country.id}.pathways`);
+  }
+  assert(block.japan_pathway, "Missing Japan school pathway explanation");
+  for (const field of ["boundary", "shared_competitions", "bridges", "assessment", "cohort_example"]) {
+    validateLocalizedText(block.japan_pathway[field], `japan_pathway.${field}`);
+  }
+  validateReferences(block.japan_pathway.source_ids, "japan_pathway");
 }
 
 // Spain-registered China U17 players against the 2026 U17 World Cup camp list.

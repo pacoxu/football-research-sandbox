@@ -4,6 +4,21 @@ All notable project data-model, generation, and documentation changes should be 
 
 This project tracks research data, so changelog entries should separate code changes, data-scope changes, major data additions, and corrections.
 
+## 2026-12-13 (Spain youth development design)
+
+### Added
+
+- A bilingual development-design section on `spain.html`: the three-cohort Juvenil window, competitive levels, conditional upward appearances and senior B/C teams, with verified rules separated from developmental benefits and costs.
+- Two sourced Spain/Germany/England/France/Japan comparisons covering small-sided formats, tables and promotion, youth eligibility and senior reserve pathways. Includes Germany's Nachwuchsliga protection for development centres, England's 2026/27 FutureFit pathway and PL2's removal of relegation, France's regional exceptions and supplementary Challenge Espoirs, and Japan's new 2026/27 U21 league.
+- A Japanese school/university explanation distinguishes registration categories and shared U18 competition from professional league membership, with university promotion, special-designated players, Emperor's Cup crossover and Tokyo's U11-to-next-season-U12 promotion example.
+- An independently dated `development_design` block, numbered official-source links with seasonal/regional/access limits, and validation for bilingual fields and source references. Existing player evidence dates and counts are unchanged.
+
+### Corrected
+
+- Three eligible Juvenil seasons do not guarantee retention or playing time, and single-year competitions do not inherently leave only one year to develop.
+- Spanish children's football does not universally use seasonal promotion/relegation. Senior reserves do not all start at tier three, and cannot share a division, rather than merely a group, with their superior team.
+- Training agreements, youth licences, professional contracts and match eligibility are distinct. Eligible reserve/youth call-ups need not first become first-team registrations; under-23 movement rules are not a universal reserve age limit.
+
 ## 2026-12-13 (World Cup forecast: player pathways)
 
 ### Added

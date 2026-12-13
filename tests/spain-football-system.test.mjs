@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
 import { loadDataset } from "../scripts/lib/data-loader.mjs";
-import { validateSpainFootballSystem } from "../scripts/lib/spain-football-system.mjs";
+import { validateSpainDevelopmentDesign, validateSpainFootballSystem } from "../scripts/lib/spain-football-system.mjs";
 
 const payload = JSON.parse(
   await readFile(new URL("../data/raw/spain-football-system.json", import.meta.url), "utf8")
@@ -177,6 +177,62 @@ test("validates Spain placements against player and overseas records", async () 
     )
   );
   validateSpainFootballSystem(dataset.spainFootballSystem, playerIds, featuredRecordIds);
+});
+
+test("requires resolvable citations for principles and both comparison views", () => {
+  for (const field of ["source_ids", "format_source_ids", "pathway_source_ids"]) {
+    const block = structuredClone(payload.development_design);
+    const row = field === "source_ids" ? block.principles[0] : block.comparisons[0];
+    row[field] = ["missing-source"];
+    assert.throws(() => validateSpainDevelopmentDesign(block), /Unknown Spain design source missing-source/);
+    row[field] = [];
+    assert.throws(() => validateSpainDevelopmentDesign(block), /Missing Spain design references/);
+  }
+});
+
+test("requires bilingual rules, analysis, comparisons and source limitations", () => {
+  for (const [collection, field] of [
+    ["principles", "rule"],
+    ["principles", "benefit"],
+    ["principles", "risk"],
+    ["comparisons", "formats"],
+    ["comparisons", "tradeoff"],
+    ["sources", "note"]
+  ]) {
+    const block = structuredClone(payload.development_design);
+    delete block[collection][0][field].en;
+    assert.throws(() => validateSpainDevelopmentDesign(block), /Missing English text/, `${collection}.${field}`);
+  }
+});
+
+test("rejects ambiguous source and country identities and invalid evidence metadata", () => {
+  const duplicateSource = structuredClone(payload.development_design);
+  duplicateSource.sources.push(duplicateSource.sources[0]);
+  assert.throws(() => validateSpainDevelopmentDesign(duplicateSource), /Duplicate Spain design source/);
+
+  const duplicateCountry = structuredClone(payload.development_design);
+  duplicateCountry.comparisons[1].id = duplicateCountry.comparisons[0].id;
+  assert.throws(() => validateSpainDevelopmentDesign(duplicateCountry), /Duplicate Spain comparison country/);
+
+  const invalidSource = structuredClone(payload.development_design);
+  invalidSource.sources[0].url = "javascript:alert(1)";
+  assert.throws(() => validateSpainDevelopmentDesign(invalidSource), /Invalid Spain design source URL/);
+  invalidSource.sources[0].url = payload.development_design.sources[0].url;
+  invalidSource.sources[0].checked_at = "unknown";
+  assert.throws(() => validateSpainDevelopmentDesign(invalidSource), /Invalid Spain design source date/);
+});
+
+test("requires a sourced bilingual explanation of Japan's school and professional boundaries", () => {
+  const block = structuredClone(payload.development_design);
+  block.japan_pathway.source_ids = ["missing-japan-source"];
+  assert.throws(() => validateSpainDevelopmentDesign(block), /Unknown Spain design source missing-japan-source/);
+
+  block.japan_pathway.source_ids = payload.development_design.japan_pathway.source_ids;
+  delete block.japan_pathway.bridges.en;
+  assert.throws(() => validateSpainDevelopmentDesign(block), /Missing English text on japan_pathway.bridges/);
+
+  delete block.japan_pathway;
+  assert.throws(() => validateSpainDevelopmentDesign(block), /Missing Japan school pathway explanation/);
 });
 
 test("records the Spain-registered China U17 players against the World Cup camp list", async () => {
