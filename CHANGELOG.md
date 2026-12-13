@@ -4,6 +4,14 @@ All notable project data-model, generation, and documentation changes should be 
 
 This project tracks research data, so changelog entries should separate code changes, data-scope changes, major data additions, and corrections.
 
+## 2026-12-13 (World Cup forecast: player pathways)
+
+### Added
+
+- Country-level eligibility recruitment and youth / overseas development notes on the forecast page, accessible from each ranking row and a 46-team selector. Eighteen teams have sourced evidence in at least one category; missing countries and categories explicitly remain unreviewed.
+- `data/raw/forecast/player-context.json` retains evidence dates, bilingual summaries and source links, including a separate eligibility-risk note for Malaysia. Historical appearances, call-ups and development programmes are distinguished from current availability.
+- Forecast generation validates and publishes the reference layer without changing any probabilities, intervals or sensitivities. Tests cover missing evidence, invalid claims and the absence of numerical double-counting.
+
 ## 2026-12-13 (World Cup forecast: 2026 youth review)
 
 ### Changed

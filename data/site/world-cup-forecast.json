@@ -10306,6 +10306,927 @@
       ]
     }
   ],
+  "player_context": {
+    "schema_version": 1,
+    "reviewed_at": "2026-12-13",
+    "model_use": "qualitative_only",
+    "sources": [
+      {
+        "id": "china-capped",
+        "label": "AFC: Li Ke's China PR senior career",
+        "url": "https://www.the-afc.com/en/national/asian_qualifiers/news/anything_possible_for_li_ke_who_made_chinese_football_history.html"
+      },
+      {
+        "id": "china-call-up",
+        "label": "CFA: January 2025 senior squad, including Hou Yongyong",
+        "url": "https://www.thecfa.cn/jxtz/20250103/35460.html"
+      },
+      {
+        "id": "china-serginho",
+        "label": "AFC: China PR 1-0 Bahrain",
+        "url": "https://www.the-afc.com/en/national/asian_qualifiers.html/news/group-c-china-pr-1-0-bahrain"
+      },
+      {
+        "id": "china-youth",
+        "label": "CFA: youth football reform implementation plan",
+        "url": "https://www.thecfa.cn/qsn/20240328/33951.html"
+      },
+      {
+        "id": "china-overseas",
+        "label": "CFA: China Team Youth Inspirational Plan launch",
+        "url": "https://www.thecfa.cn/qingchaoliansai/20260422/37584.html"
+      },
+      {
+        "id": "japan-youth",
+        "label": "JFA: U18 Premier / Prince League structure",
+        "url": "https://www.jfa.jp/match/takamado_jfa_u18_premier2026/about_premier.html"
+      },
+      {
+        "id": "japan-transition",
+        "label": "JFA: special-designated player system",
+        "url": "https://www.jfa.jp/youth_development/honor_players/"
+      },
+      {
+        "id": "korea-youth",
+        "label": "K League Junior",
+        "url": "https://www.kleague.com/youth/junior.do"
+      },
+      {
+        "id": "korea-university",
+        "label": "KFA: U-League",
+        "url": "https://www.kfa.or.kr/competition/?act=lg_u"
+      },
+      {
+        "id": "uzbek-pathway",
+        "label": "Manchester City: Abdukodir Khusanov signing and development pathway",
+        "url": "https://www.mancity.com/news/mens/abdukodir-khusanov-signing-manchester-city-63872992"
+      },
+      {
+        "id": "australia-pathway",
+        "label": "Socceroos: 2026 World Cup forwards and junior clubs",
+        "url": "https://www.socceroos.com.au/news/meet-our-fifa-world-cup-2026tm-squad-forwards"
+      },
+      {
+        "id": "saudi-programme",
+        "label": "OneFootball / Yahoo: Future Falcons in Spain (13 January 2025)",
+        "url": "https://sports.yahoo.com/elite-player-program-combining-spanish-104400740.html"
+      },
+      {
+        "id": "qatar-pathway",
+        "label": "FIFA: Sanchez and Aspire Academy (12 April 2022)",
+        "url": "https://www.fifa.com/en/articles/felix-sanchez-aspire-academy-qatar-emergence-fifa-world-cup"
+      },
+      {
+        "id": "uae-capped",
+        "label": "FIFA: Fabio Lima's four goals against Qatar (19 November 2024)",
+        "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/fabio-lima-interview-uae-qatar"
+      },
+      {
+        "id": "uae-naturalisation",
+        "label": "Chosun: UAE naturalised-player call-ups (7 March 2025)",
+        "url": "https://biz.chosun.com/en/en-sports/2025/03/07/MQT3IFPCZJHIFN6AIAKVLAR6KY/"
+      },
+      {
+        "id": "asean-pathways",
+        "label": "CNA: Southeast Asian naturalisation and youth development (January 2025 report)",
+        "url": "https://www.channelnewsasia.com/sport/southeast-asia-football-naturalisation-foreign-talent-asean-championship-in-focus-4854286"
+      },
+      {
+        "id": "indonesia-capped",
+        "label": "RRI: Romeny, Idzes and Paes (8 October 2025)",
+        "url": "https://rri.co.id/en/sport/1889689/three-naturalized-indonesian-football-team-players"
+      },
+      {
+        "id": "malaysia-eligibility",
+        "label": "CAS: Malaysia / seven players, decision of 5 March 2026",
+        "url": "https://www.tas-cas.org/generated/assets/lists/dceab111-07bc-435f-b5f9-de88eff9db72/CAS%20Media%20Release_11990.pdf"
+      },
+      {
+        "id": "iran-pathway",
+        "label": "Inter: Mehdi Taremi's youth and professional pathway (July 2024)",
+        "url": "https://www.inter.it/it/notizie/mehdi-taremi-inter-profilo-curiosita"
+      },
+      {
+        "id": "iraq-call-up",
+        "label": "Manchester United: Zidane Iqbal joins Iraq senior squad (January 2022)",
+        "url": "https://www.manutd.com/en/news/zidane-iqbal-very-excited-to-join-up-with-iraq-senior-squad-25-january-2022"
+      },
+      {
+        "id": "jordan-pathway",
+        "label": "FIFA: Mousa Al-Tamari development interview (5 June 2024)",
+        "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/moussa-al-tamari-jordan-interview"
+      },
+      {
+        "id": "tajikistan-academy",
+        "label": "FIFA: Tajikistan Talent Academy players at the U17 World Cup (21 November 2025)",
+        "url": "https://rusecure.fifa.com/talent-development/news/talent-academy-players-tajikistan-u17-world-cup-qatar-2025"
+      }
+    ],
+    "teams": [
+      {
+        "team_id": "afghanistan",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "australia",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "pathway-evidence",
+          "evidence_date": "2026-06-05",
+          "summary": {
+            "zh": "官方世界杯前锋介绍保留基层俱乐部、A 联赛和海外经历；伊兰昆达是阿德莱德培养后赴欧洲的样本。海外出生、移民背景和足球归化不能混为一谈；培养经历与代表资格应分别核验。",
+            "en": "Official World Cup forward profiles document junior clubs, A-League development and overseas experience; Irankunda illustrates an Adelaide-to-Europe pathway. Foreign birth, migration and football naturalisation are not interchangeable; development and eligibility require separate evidence."
+          },
+          "source_ids": [
+            "australia-pathway"
+          ]
+        }
+      },
+      {
+        "team_id": "bahrain",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "bangladesh",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "bhutan",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "brunei",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "cambodia",
+        "eligibility": {
+          "status": "mixed-evidence",
+          "evidence_date": "2025-01-27",
+          "summary": {
+            "zh": "CNA 报道记录柬埔寨征召符合居留路径的非血缘球员。这里只标注存在这类补强路径，尚无逐人最新出场和可用性清单，不能据此估计整体实力增幅。",
+            "en": "CNA reports Cambodia calling up non-heritage players through the residency route. This documents a recruitment pathway, not an up-to-date player-by-player appearance and availability list or a measurable team-strength gain."
+          },
+          "source_ids": [
+            "asean-pathways"
+          ]
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "china-pr",
+        "eligibility": {
+          "status": "mixed-evidence",
+          "evidence_date": "2026-07-20",
+          "summary": {
+            "zh": "站内归化档案中，李可、塞尔吉尼奥已有成年队出场证据；侯永永在该快照只确认正式征召，不据此推断出场。血缘入籍与非血缘入籍分别记录。旧履历不等于当前可用名单，也不把入籍或俱乐部注册自动视为国家队资格。",
+            "en": "The archived naturalisation records document senior appearances for Li Ke and Serginho; Hou Yongyong is confirmed only as a call-up in that snapshot. Heritage and non-heritage naturalisation remain distinct. Historical records are not a current availability list; citizenship or club registration alone does not establish eligibility."
+          },
+          "source_ids": [
+            "china-capped",
+            "china-call-up",
+            "china-serginho"
+          ]
+        },
+        "development": {
+          "status": "programme",
+          "evidence_date": "2026-09-02",
+          "summary": {
+            "zh": "足协、地方协会、学校和俱乐部共同供给青年球员；2026—2030 励志计划已公布留洋资助条件。对本届 U17 更应跟踪成年一线队分钟、联赛层级和连续出场。资助公告、入选、获款及职业转化是不同阶段，不能把计划直接当作实力增长。",
+            "en": "The FA, local associations, schools and clubs supply youth players; the 2026-2030 Inspirational Plan publishes conditions for overseas support. Track this U17 cohort's senior minutes, league level and sustained appearances. An announcement, selection, payment and professional transition are separate stages, not guaranteed improvement."
+          },
+          "source_ids": [
+            "china-youth",
+            "china-overseas"
+          ]
+        }
+      },
+      {
+        "team_id": "chinese-taipei",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "dpr-korea",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "guam",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "hong-kong-china",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "india",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "indonesia",
+        "eligibility": {
+          "status": "senior-evidence",
+          "evidence_date": "2025-10-08",
+          "summary": {
+            "zh": "荷兰培养的血缘球员补强已有成年队兑现，报道样本包括伊泽斯、佩斯和罗梅尼；罗梅尼已在世预赛出场并进球。侨民候选库不是已获资格名单，血缘、入籍、转换足协与实际出场应逐步确认。",
+            "en": "Dutch-developed heritage recruitment has produced senior contributions, with Idzes, Paes and Romeny among reported examples; Romeny has played and scored in World Cup qualifying. A diaspora candidate pool is not an eligible squad: ancestry, citizenship, association changes and appearances need separate confirmation."
+          },
+          "source_ids": [
+            "asean-pathways",
+            "indonesia-capped"
+          ]
+        },
+        "development": {
+          "status": "pathway-evidence",
+          "evidence_date": "2025-01-27",
+          "summary": {
+            "zh": "侨民招募能够引入海外培养成果，但 CNA 对东南亚锦标赛的回顾也提示本土青年深度仍需验证。不能把欧洲成年球员补强同时记作本土青训改善；长期看应跟踪本土球员的一线队转化。",
+            "en": "Diaspora recruitment imports overseas development, while CNA's ASEAN Championship review highlights the need to verify local youth depth. Recruiting European-developed seniors is not also evidence of improved domestic development. Track local players' senior transition over time."
+          },
+          "source_ids": [
+            "asean-pathways"
+          ]
+        }
+      },
+      {
+        "team_id": "iran",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "pathway-evidence",
+          "evidence_date": "2024-07-21",
+          "summary": {
+            "zh": "塔雷米从布什尔青训、本国职业队，经卡塔尔、葡萄牙到意大利的经历由俱乐部公开记录。这说明存在分阶段留洋路径，但不能把成熟国脚的历史成绩当作下一批产量；2030 以后更应核查新人的接班和正式分钟。",
+            "en": "Club records trace Taremi from Bushehr youth football and domestic clubs through Qatar and Portugal to Italy. This illustrates staged overseas development, not the output of the next generation. Beyond 2030, verify younger replacements and their competitive minutes."
+          },
+          "source_ids": [
+            "iran-pathway"
+          ]
+        }
+      },
+      {
+        "team_id": "iraq",
+        "eligibility": {
+          "status": "mixed-evidence",
+          "evidence_date": "2022-01-26",
+          "summary": {
+            "zh": "曼联公告确认伊克巴尔接受伊拉克成年队征召，说明海外培养球员进入代表队的路径。这篇赛前公告只证明征召，不单独证明完成首秀，也不是最新可用名单；不把海外出生等同于成年后入籍。",
+            "en": "Manchester United confirmed Iqbal's acceptance of an Iraq senior call-up, documenting entry from overseas development. This pre-match announcement proves a call-up, not a completed debut or current availability. Foreign birth does not itself establish later-life naturalisation."
+          },
+          "source_ids": [
+            "iraq-call-up"
+          ]
+        },
+        "development": {
+          "status": "pathway-evidence",
+          "evidence_date": "2022-01-26",
+          "summary": {
+            "zh": "伊克巴尔是英格兰俱乐部梯队培养后进入伊拉克国字号的样本；这属于海外人才通道，不是本土学院产出的证据。青年队与成年职业比赛仍需分开统计。",
+            "en": "Iqbal illustrates an English club-academy route into Iraq's national setup. This is an overseas talent pathway, not evidence of domestic academy output. Youth and senior professional appearances remain separate measures."
+          },
+          "source_ids": [
+            "iraq-call-up"
+          ]
+        }
+      },
+      {
+        "team_id": "japan",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "pathway-evidence",
+          "evidence_date": "2026-07-12",
+          "summary": {
+            "zh": "高校与俱乐部青年队共同参加高圆宫杯联赛体系，特别指定球员制度提供向职业队过渡的路径。这是可持续供给的证据，不是每名青年国脚必然成功；海外正式分钟仍按原指标核算。",
+            "en": "School and club youth teams share the Takamado league pyramid; the special-designated system provides a bridge into professional football. This supports a recurring pathway, not guaranteed success for every youth international. Overseas senior minutes remain in the existing index."
+          },
+          "source_ids": [
+            "japan-youth",
+            "japan-transition"
+          ]
+        }
+      },
+      {
+        "team_id": "jordan",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "pathway-evidence",
+          "evidence_date": "2024-06-05",
+          "summary": {
+            "zh": "塔马里的本土青训—塞浦路斯—比利时—法国路径有 FIFA 采访支持，体现通过中间联赛逐级转化。这里记录历史培养链，不据此声称当前俱乐部；单一核心的成功不能代表全队深度。",
+            "en": "FIFA's interview documents Al-Tamari's domestic youth, Cyprus, Belgium and France pathway through intermediate leagues. This is historical development evidence, not a current-club claim. One leading player's success does not establish squad-wide depth."
+          },
+          "source_ids": [
+            "jordan-pathway"
+          ]
+        }
+      },
+      {
+        "team_id": "kuwait",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "kyrgyz-republic",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "laos",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "lebanon",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "macau",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "malaysia",
+        "eligibility": {
+          "status": "eligibility-risk",
+          "evidence_date": "2026-03-05",
+          "summary": {
+            "zh": "CAS 2026-03-05 公告确认七名球员资格文件造假案的处罚，将禁令范围限定为正式比赛，并驳回足协上诉。不能把国籍、此前出场或禁赛期结束视为国家队资格已获确认；这七人不作为可用补强，等待新的资格证据。",
+            "en": "The CAS release of 5 March 2026 confirms sanctions in the seven-player eligibility-document case, limits the ban to official matches and dismisses the FA's appeal. Citizenship, past appearances or expiry of a ban do not establish national-team eligibility. These seven are not treated as available reinforcements without new eligibility evidence."
+          },
+          "source_ids": [
+            "malaysia-eligibility"
+          ]
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "maldives",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "mongolia",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "myanmar",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "nepal",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "oman",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "pakistan",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "palestine",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "philippines",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "qatar",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "pathway-evidence",
+          "evidence_date": "2022-04-12",
+          "summary": {
+            "zh": "FIFA 记录 Aspire 学院、青年国字号与欧洲俱乐部培养经历的衔接，阿菲夫、阿里属于历史兑现样本。这是 2022 年的体系证据，不代表新一批已成熟；不能按出生地把所有学院球员算作成年后归化。",
+            "en": "FIFA documents links between Aspire, youth national teams and European club development, with Afif and Ali as historical outcomes. This is 2022 pathway evidence, not proof of a mature new cohort. Birthplace alone cannot classify academy graduates as adult recruits through naturalisation."
+          },
+          "source_ids": [
+            "qatar-pathway"
+          ]
+        }
+      },
+      {
+        "team_id": "saudi-arabia",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "programme",
+          "evidence_date": "2025-01-13",
+          "summary": {
+            "zh": "2025 年报道记录 Future Falcons 在西班牙 Salou 培养 U16 球员，项目与沙特 U16 国家队衔接。这里只确认已报道的项目，不推断 2026 全部在训名单或成年留洋成果；2034 东道主席位也不应再获得项目加成。",
+            "en": "A 2025 report documents the Future Falcons U16 programme in Salou, Spain, linked to the Saudi U16 team. This confirms a reported programme, not the full 2026 intake or senior overseas outcomes. The guaranteed 2034 host berth receives no additional programme bonus."
+          },
+          "source_ids": [
+            "saudi-programme"
+          ]
+        }
+      },
+      {
+        "team_id": "singapore",
+        "eligibility": {
+          "status": "senior-evidence",
+          "evidence_date": "2025-01-27",
+          "summary": {
+            "zh": "中村京雅等案例及早期外来人才计划已有公开报道。历史冠军队的归化球员不能继续算作现役补强，当前可用名单与年龄结构需单独更新；本页不按累计人数加分。",
+            "en": "Public reporting documents cases such as Kyoga Nakamura and the earlier foreign-talent scheme. Naturalised players from historical title-winning squads are not current reinforcements; availability and age structure need separate updates. No bonus is based on cumulative headcount."
+          },
+          "source_ids": [
+            "asean-pathways"
+          ]
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "korea-republic",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "pathway-evidence",
+          "evidence_date": "2026-07-12",
+          "summary": {
+            "zh": "K League Junior 与大学 U-League 提供分层比赛路径。俱乐部 U18 与合作高中需分开记录，不能重复算作两批人才；留洋签约仍需用成年正式比赛分钟验证。",
+            "en": "K League Junior and the university U-League provide staged competition. A club U18 side and its partner school must not be counted as separate talent cohorts. Overseas signings still need validation through competitive senior minutes."
+          },
+          "source_ids": [
+            "korea-youth",
+            "korea-university"
+          ]
+        }
+      },
+      {
+        "team_id": "sri-lanka",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "syria",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "tajikistan",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "programme",
+          "evidence_date": "2025-11-21",
+          "summary": {
+            "zh": "FIFA 报道人才学院球员进入 2025 U17 世少赛阵容，并介绍后续学院建设。青年赛入选是项目阶段成果，但成年职业转化与海外正式分钟仍待跟踪；不把计划中的设施写成已经建成。",
+            "en": "FIFA reports Talent Academy players entering the 2025 U17 World Cup squad and describes further academy development. Youth selection is an interim outcome; senior professional transition and overseas minutes need tracking. Planned facilities are not treated as completed."
+          },
+          "source_ids": [
+            "tajikistan-academy"
+          ]
+        }
+      },
+      {
+        "team_id": "thailand",
+        "eligibility": {
+          "status": "senior-evidence",
+          "evidence_date": "2025-01-27",
+          "summary": {
+            "zh": "米克尔森、古斯塔夫松等混合血缘球员已代表泰国参赛。这里记录海外培养和代表资格路径，不把所有双重背景球员一概称为后期入籍归化；候选搜寻也不等于已获资格。",
+            "en": "Mixed-heritage players such as Mickelson and Gustavsson have represented Thailand. These are overseas-development and eligibility pathways, not proof that every dual-background player naturalised later in life. Scouting candidates does not establish eligibility."
+          },
+          "source_ids": [
+            "asean-pathways"
+          ]
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "timor-leste",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "turkmenistan",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "united-arab-emirates",
+        "eligibility": {
+          "status": "senior-evidence",
+          "evidence_date": "2025-03-07",
+          "summary": {
+            "zh": "巴西出生球员的入籍与征召已有报道，法比奥·利马对卡塔尔的成年队进球有 FIFA 战报支持。征召不等于出场，其他报道人选不一概算作已兑现；当前可用性、年龄和新增资格仍需逐人复核。",
+            "en": "Reporting documents naturalisation and call-ups of Brazil-born players; FIFA confirms Fabio Lima's senior goals against Qatar. A call-up is not an appearance and other reported candidates are not automatically realised reinforcements. Current availability, age and new eligibility need individual review."
+          },
+          "source_ids": [
+            "uae-naturalisation",
+            "uae-capped"
+          ]
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "uzbekistan",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "pathway-evidence",
+          "evidence_date": "2026-07-12",
+          "summary": {
+            "zh": "胡桑诺夫的本尤德科青训—白俄罗斯成年队—朗斯—曼城路径，是通过中间联赛完成职业转化的样本。单个成功案例不能当作整批青年球员的转化率，也不能再给已计入留洋指标的分钟加分。",
+            "en": "Khusanov's Bunyodkor academy, Belarusian senior football, Lens and Manchester City pathway illustrates transition via an intermediate league. One success is not a cohort-wide conversion rate, and minutes already in the overseas index must not earn a second bonus."
+          },
+          "source_ids": [
+            "uzbek-pathway"
+          ]
+        }
+      },
+      {
+        "team_id": "vietnam",
+        "eligibility": {
+          "status": "senior-evidence",
+          "evidence_date": "2025-01-27",
+          "summary": {
+            "zh": "阮春山（Rafaelson）在满足居留条件后代表越南参加东南亚锦标赛并进球，是非血缘归化的已兑现样本。该报道同时记有决赛伤情，但不能据旧伤情推断当前状态；单个前锋也不等于完整人才体系提升。",
+            "en": "Nguyen Xuan Son (Rafaelson) represented Vietnam and scored at the ASEAN Championship after meeting residency requirements, a realised non-heritage example. The report records an injury in the final, not his current fitness. One striker does not establish improvement across the whole pipeline."
+          },
+          "source_ids": [
+            "asean-pathways"
+          ]
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      },
+      {
+        "team_id": "yemen",
+        "eligibility": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        },
+        "development": {
+          "status": "not-reviewed",
+          "evidence_date": null,
+          "summary": null,
+          "source_ids": []
+        }
+      }
+    ]
+  },
   "sources": [
     {
       "id": "fifa-ranking-method",

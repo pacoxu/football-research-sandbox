@@ -5,6 +5,7 @@ import { fileURLToPath } from "node:url";
 const currentDir = path.dirname(fileURLToPath(import.meta.url));
 export const forecastPaths = {
   input: path.resolve(currentDir, "../../data/raw/forecast/model.json"),
+  playerContext: path.resolve(currentDir, "../../data/raw/forecast/player-context.json"),
   output: path.resolve(currentDir, "../../data/site/world-cup-forecast.json")
 };
 
@@ -93,7 +94,44 @@ function randomNormal(random) {
 }
 
 export async function loadForecastInput() {
-  return JSON.parse(await fs.readFile(forecastPaths.input, "utf8"));
+  const [model, playerContext] = await Promise.all([
+    fs.readFile(forecastPaths.input, "utf8"),
+    fs.readFile(forecastPaths.playerContext, "utf8")
+  ]);
+  return { ...JSON.parse(model), player_context: JSON.parse(playerContext) };
+}
+
+function validatePlayerContext(context, teamIds) {
+  assert(context?.schema_version === 1, "Unsupported player context schema version");
+  assert(isIsoDate(context.reviewed_at), "Invalid player context review date");
+  assert(context.model_use === "qualitative_only", "Player context must not add a probability bonus");
+  assert(Array.isArray(context.sources) && Array.isArray(context.teams), "Missing player context sources or teams");
+  const sourceIds = new Set();
+  for (const source of context.sources) {
+    assert(typeof source.id === "string" && !sourceIds.has(source.id), `Invalid player context source: ${source.id}`);
+    assert(source.label && /^https:\/\//.test(source.url), `Invalid player context source URL or label: ${source.id}`);
+    sourceIds.add(source.id);
+  }
+  const statuses = {
+    eligibility: ["senior-evidence", "mixed-evidence", "eligibility-risk"],
+    development: ["pathway-evidence", "programme"]
+  };
+  const seen = new Set();
+  for (const team of context.teams) {
+    assert(teamIds.has(team.team_id) && !seen.has(team.team_id), `Invalid player context team: ${team.team_id}`);
+    seen.add(team.team_id);
+    assert(team.eligibility || team.development, `Empty player context: ${team.team_id}`);
+    for (const key of Object.keys(statuses)) {
+      const note = team[key];
+      if (!note) continue;
+      assert(statuses[key].includes(note.status), `Invalid ${key} status: ${team.team_id}`);
+      assert(isIsoDate(note.evidence_date) && note.evidence_date <= context.reviewed_at, `Invalid ${key} evidence date: ${team.team_id}`);
+      assert(typeof note.summary?.zh === "string" && note.summary.zh.trim()
+        && typeof note.summary?.en === "string" && note.summary.en.trim(), `Missing localized ${key} summary: ${team.team_id}`);
+      assert(Array.isArray(note.source_ids) && note.source_ids.length > 0
+        && note.source_ids.every((id) => sourceIds.has(id)), `Unknown or missing ${key} sources: ${team.team_id}`);
+    }
+  }
 }
 
 export function validateForecastInput(input) {
@@ -151,6 +189,7 @@ export function validateForecastInput(input) {
     assert(profile.pipeline.length === input.training_feature_years.length, `Invalid pipeline history: ${profile.team_id}`);
     assert(profile.qualified.length === input.training_target_years.length, `Invalid outcome history: ${profile.team_id}`);
   }
+  validatePlayerContext(input.player_context, teamIds);
   return input;
 }
 
@@ -598,6 +637,17 @@ export function buildForecastPayload(input) {
     assumptions: input.assumptions,
     backtest: bundles.map((bundle) => bundle.backtest),
     editions,
+    player_context: {
+      ...input.player_context,
+      teams: input.teams.map((team) => {
+        const context = input.player_context.teams.find((entry) => entry.team_id === team.id);
+        return {
+          team_id: team.id,
+          eligibility: context?.eligibility ?? { status: "not-reviewed", evidence_date: null, summary: null, source_ids: [] },
+          development: context?.development ?? { status: "not-reviewed", evidence_date: null, summary: null, source_ids: [] }
+        };
+      })
+    },
     sources: input.sources
   };
 }
