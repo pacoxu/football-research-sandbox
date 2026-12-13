@@ -2,8 +2,8 @@
   "metadata": {
     "schema_version": 1,
     "model_version": "1.0.0-experimental",
-    "as_of": "2026-07-12",
-    "generated_at": "2026-07-12",
+    "as_of": "2026-12-13",
+    "generated_at": "2026-12-13",
     "seed": 20302042,
     "bootstrap_samples": 1000,
     "training_cycles": "2002-2026",
@@ -31,7 +31,9 @@
       ],
       "u17": [
         "afc-youth-competitions",
-        "youth-transition-study"
+        "youth-transition-study",
+        "afc-u17-2026",
+        "fifa-u17wc-2026"
       ],
       "u20": [
         "afc-youth-competitions",
@@ -39,7 +41,9 @@
       ],
       "u23": [
         "afc-youth-competitions",
-        "youth-transition-study"
+        "youth-transition-study",
+        "afc-u23-2026",
+        "asian-games-2026-men"
       ],
       "overseas": [
         "migration-study"
@@ -49,7 +53,11 @@
         "youth-transition-study"
       ],
       "continuity": [
-        "afc-youth-competitions"
+        "afc-youth-competitions",
+        "afc-u17-2026",
+        "afc-u23-2026",
+        "asian-games-2026-men",
+        "fifa-u17wc-2026"
       ]
     },
     "blend_selection": "rolling-origin Brier score, regularized toward horizon prior and constrained to non-increasing senior weight",
@@ -244,7 +252,7 @@
           "latent_score": 2.61698,
           "inputs": {
             "senior": 97,
-            "youth": 93.7,
+            "youth": 93.9,
             "overseas": 98,
             "transition": 94,
             "continuity": 96
@@ -265,7 +273,7 @@
             {
               "key": "continuity",
               "value": 96,
-              "delta": 48.6,
+              "delta": 48.5,
               "direction": "positive"
             }
           ],
@@ -317,7 +325,7 @@
             {
               "key": "continuity",
               "value": 80,
-              "delta": 32.6,
+              "delta": 32.5,
               "direction": "positive"
             }
           ],
@@ -349,7 +357,7 @@
           "latent_score": 1.74105,
           "inputs": {
             "senior": 91,
-            "youth": 86.5,
+            "youth": 86.6,
             "overseas": 95,
             "transition": 90,
             "continuity": 88
@@ -403,7 +411,7 @@
           "latent_score": 1.0111,
           "inputs": {
             "senior": 86,
-            "youth": 75.4,
+            "youth": 75.6,
             "overseas": 88,
             "transition": 84,
             "continuity": 78
@@ -457,22 +465,22 @@
           "latent_score": 0.42715,
           "inputs": {
             "senior": 82,
-            "youth": 91.3,
+            "youth": 90.5,
             "overseas": 76,
             "transition": 86,
             "continuity": 90
           },
           "drivers": [
             {
-              "key": "youth",
-              "value": 91.3,
-              "delta": 43.3,
+              "key": "continuity",
+              "value": 90,
+              "delta": 42.5,
               "direction": "positive"
             },
             {
-              "key": "continuity",
-              "value": 90,
-              "delta": 42.6,
+              "key": "youth",
+              "value": 90.5,
+              "delta": 42.4,
               "direction": "positive"
             },
             {
@@ -511,7 +519,7 @@
           "latent_score": 0.13517,
           "inputs": {
             "senior": 80,
-            "youth": 82.7,
+            "youth": 82.3,
             "overseas": 26,
             "transition": 78,
             "continuity": 80
@@ -519,14 +527,14 @@
           "drivers": [
             {
               "key": "youth",
-              "value": 82.7,
-              "delta": 34.7,
+              "value": 82.3,
+              "delta": 34.3,
               "direction": "positive"
             },
             {
               "key": "continuity",
               "value": 80,
-              "delta": 32.6,
+              "delta": 32.5,
               "direction": "positive"
             },
             {
@@ -565,7 +573,7 @@
           "latent_score": -0.1568,
           "inputs": {
             "senior": 78,
-            "youth": 68.8,
+            "youth": 68.6,
             "overseas": 24,
             "transition": 72,
             "continuity": 74
@@ -580,7 +588,7 @@
             {
               "key": "continuity",
               "value": 74,
-              "delta": 26.6,
+              "delta": 26.5,
               "direction": "positive"
             },
             {
@@ -634,13 +642,13 @@
             {
               "key": "youth",
               "value": 73.8,
-              "delta": 25.8,
+              "delta": 25.7,
               "direction": "positive"
             },
             {
               "key": "continuity",
               "value": 72,
-              "delta": 24.6,
+              "delta": 24.5,
               "direction": "positive"
             }
           ],
@@ -694,7 +702,7 @@
             {
               "key": "continuity",
               "value": 66,
-              "delta": 18.6,
+              "delta": 18.5,
               "direction": "positive"
             }
           ],
@@ -748,7 +756,7 @@
             {
               "key": "continuity",
               "value": 64,
-              "delta": 16.6,
+              "delta": 16.5,
               "direction": "positive"
             }
           ],
@@ -796,7 +804,7 @@
             {
               "key": "continuity",
               "value": 58,
-              "delta": 10.6,
+              "delta": 10.5,
               "direction": "positive"
             },
             {
@@ -910,7 +918,7 @@
             {
               "key": "continuity",
               "value": 55,
-              "delta": 7.6,
+              "delta": 7.5,
               "direction": "positive"
             }
           ],
@@ -952,7 +960,7 @@
             {
               "key": "continuity",
               "value": 68,
-              "delta": 20.6,
+              "delta": 20.5,
               "direction": "positive"
             },
             {
@@ -1180,7 +1188,7 @@
             {
               "key": "continuity",
               "value": 58,
-              "delta": 10.6,
+              "delta": 10.5,
               "direction": "positive"
             }
           ],
@@ -1213,22 +1221,22 @@
           "latent_score": -3.51454,
           "inputs": {
             "senior": 55,
-            "youth": 68.2,
+            "youth": 70.4,
             "overseas": 28,
             "transition": 58,
-            "continuity": 64
+            "continuity": 66
           },
           "drivers": [
             {
               "key": "youth",
-              "value": 68.2,
-              "delta": 20.2,
+              "value": 70.4,
+              "delta": 22.4,
               "direction": "positive"
             },
             {
               "key": "continuity",
-              "value": 64,
-              "delta": 16.6,
+              "value": 66,
+              "delta": 18.5,
               "direction": "positive"
             },
             {
@@ -1282,7 +1290,7 @@
             {
               "key": "continuity",
               "value": 62,
-              "delta": 14.6,
+              "delta": 14.5,
               "direction": "positive"
             },
             {
@@ -1336,13 +1344,13 @@
             {
               "key": "youth",
               "value": 55.8,
-              "delta": 7.8,
+              "delta": 7.7,
               "direction": "positive"
             },
             {
               "key": "continuity",
               "value": 54,
-              "delta": 6.6,
+              "delta": 6.5,
               "direction": "positive"
             }
           ],
@@ -1390,7 +1398,7 @@
             {
               "key": "continuity",
               "value": 64,
-              "delta": 16.6,
+              "delta": 16.5,
               "direction": "positive"
             },
             {
@@ -1498,7 +1506,7 @@
             {
               "key": "continuity",
               "value": 44,
-              "delta": -3.4,
+              "delta": -3.5,
               "direction": "negative"
             },
             {
@@ -1552,7 +1560,7 @@
             {
               "key": "continuity",
               "value": 36,
-              "delta": -11.4,
+              "delta": -11.5,
               "direction": "negative"
             },
             {
@@ -1606,7 +1614,7 @@
             {
               "key": "continuity",
               "value": 40,
-              "delta": -7.4,
+              "delta": -7.5,
               "direction": "negative"
             },
             {
@@ -1720,7 +1728,7 @@
             {
               "key": "continuity",
               "value": 40,
-              "delta": -7.4,
+              "delta": -7.5,
               "direction": "negative"
             }
           ],
@@ -1762,7 +1770,7 @@
             {
               "key": "continuity",
               "value": 36,
-              "delta": -11.4,
+              "delta": -11.5,
               "direction": "negative"
             },
             {
@@ -1870,7 +1878,7 @@
             {
               "key": "continuity",
               "value": 28,
-              "delta": -19.4,
+              "delta": -19.5,
               "direction": "negative"
             },
             {
@@ -1978,7 +1986,7 @@
             {
               "key": "continuity",
               "value": 24,
-              "delta": -23.4,
+              "delta": -23.5,
               "direction": "negative"
             },
             {
@@ -2098,7 +2106,7 @@
             {
               "key": "continuity",
               "value": 22,
-              "delta": -25.4,
+              "delta": -25.5,
               "direction": "negative"
             }
           ],
@@ -2152,7 +2160,7 @@
             {
               "key": "youth",
               "value": 26.3,
-              "delta": -21.7,
+              "delta": -21.8,
               "direction": "negative"
             }
           ],
@@ -2254,7 +2262,7 @@
             {
               "key": "continuity",
               "value": 20,
-              "delta": -27.4,
+              "delta": -27.5,
               "direction": "negative"
             },
             {
@@ -2314,7 +2322,7 @@
             {
               "key": "continuity",
               "value": 22,
-              "delta": -25.4,
+              "delta": -25.5,
               "direction": "negative"
             }
           ],
@@ -2362,7 +2370,7 @@
             {
               "key": "continuity",
               "value": 18,
-              "delta": -29.4,
+              "delta": -29.5,
               "direction": "negative"
             },
             {
@@ -2416,7 +2424,7 @@
             {
               "key": "continuity",
               "value": 18,
-              "delta": -29.4,
+              "delta": -29.5,
               "direction": "negative"
             },
             {
@@ -2476,7 +2484,7 @@
             {
               "key": "continuity",
               "value": 18,
-              "delta": -29.4,
+              "delta": -29.5,
               "direction": "negative"
             }
           ],
@@ -2530,7 +2538,7 @@
             {
               "key": "continuity",
               "value": 24,
-              "delta": -23.4,
+              "delta": -23.5,
               "direction": "negative"
             }
           ],
@@ -2632,7 +2640,7 @@
             {
               "key": "continuity",
               "value": 14,
-              "delta": -33.4,
+              "delta": -33.5,
               "direction": "negative"
             },
             {
@@ -2685,7 +2693,7 @@
             {
               "key": "continuity",
               "value": 14,
-              "delta": -33.4,
+              "delta": -33.5,
               "direction": "negative"
             },
             {
@@ -2730,27 +2738,27 @@
         "oman"
       ],
       "china": {
-        "rank": 17,
-        "probability": 0.084,
+        "rank": 16,
+        "probability": 0.0884,
         "interval_80": {
-          "lower": 0.0435,
-          "upper": 0.1273
+          "lower": 0.0459,
+          "upper": 0.1336
         },
         "rival_ids": [
+          "bahrain",
           "syria",
           "thailand",
           "kyrgyz-republic",
-          "vietnam",
-          "palestine"
+          "vietnam"
         ],
         "sensitivity": {
           "youth_plus_one_sd": {
-            "probability": 0.1236,
-            "delta": 0.0396
+            "probability": 0.1287,
+            "delta": 0.0403
           },
           "overseas_minutes_plus_25_percent": {
-            "probability": 0.0878,
-            "delta": 0.0038
+            "probability": 0.0923,
+            "delta": 0.0039
           }
         }
       },
@@ -2771,10 +2779,10 @@
           "tier": "stable",
           "coverage": 0.94,
           "confidence": "high",
-          "latent_score": -0.03893,
+          "latent_score": -0.04829,
           "inputs": {
             "senior": 80,
-            "youth": 82.7,
+            "youth": 82.3,
             "overseas": 26,
             "transition": 78,
             "continuity": 80
@@ -2782,14 +2790,14 @@
           "drivers": [
             {
               "key": "youth",
-              "value": 82.7,
-              "delta": 34.7,
+              "value": 82.3,
+              "delta": 34.3,
               "direction": "positive"
             },
             {
               "key": "continuity",
               "value": 80,
-              "delta": 32.6,
+              "delta": 32.5,
               "direction": "positive"
             },
             {
@@ -2815,18 +2823,18 @@
           },
           "region": "East Asia",
           "asian_cup_2027": true,
-          "probability": 0.954,
+          "probability": 0.9542,
           "interval_80": {
-            "lower": 0.9101,
-            "upper": 0.9747
+            "lower": 0.9104,
+            "upper": 0.9748
           },
           "tier": "stable",
           "coverage": 0.98,
           "confidence": "high",
-          "latent_score": 2.50567,
+          "latent_score": 2.51035,
           "inputs": {
             "senior": 97,
-            "youth": 93.7,
+            "youth": 93.9,
             "overseas": 98,
             "transition": 94,
             "continuity": 96
@@ -2847,7 +2855,7 @@
             {
               "key": "continuity",
               "value": 96,
-              "delta": 48.6,
+              "delta": 48.5,
               "direction": "positive"
             }
           ],
@@ -2868,18 +2876,18 @@
           },
           "region": "East Asia",
           "asian_cup_2027": true,
-          "probability": 0.9017,
+          "probability": 0.9016,
           "interval_80": {
-            "lower": 0.8377,
+            "lower": 0.8376,
             "upper": 0.9444
           },
           "tier": "stable",
           "coverage": 0.97,
           "confidence": "high",
-          "latent_score": 1.69024,
+          "latent_score": 1.68946,
           "inputs": {
             "senior": 91,
-            "youth": 86.5,
+            "youth": 86.6,
             "overseas": 95,
             "transition": 90,
             "continuity": 88
@@ -2922,10 +2930,10 @@
           },
           "region": "Central Asia",
           "asian_cup_2027": true,
-          "probability": 0.8701,
+          "probability": 0.87,
           "interval_80": {
-            "lower": 0.7832,
-            "upper": 0.9284
+            "lower": 0.7831,
+            "upper": 0.9283
           },
           "tier": "stable",
           "coverage": 0.94,
@@ -2954,7 +2962,7 @@
             {
               "key": "continuity",
               "value": 80,
-              "delta": 32.6,
+              "delta": 32.5,
               "direction": "positive"
             }
           ],
@@ -2976,18 +2984,18 @@
           },
           "region": "ASEAN",
           "asian_cup_2027": true,
-          "probability": 0.7972,
+          "probability": 0.7979,
           "interval_80": {
-            "lower": 0.6966,
-            "upper": 0.8731
+            "lower": 0.6974,
+            "upper": 0.8737
           },
           "tier": "stable",
           "coverage": 0.94,
           "confidence": "high",
-          "latent_score": 0.84275,
+          "latent_score": 0.84743,
           "inputs": {
             "senior": 86,
-            "youth": 75.4,
+            "youth": 75.6,
             "overseas": 88,
             "transition": 84,
             "continuity": 78
@@ -3030,33 +3038,33 @@
           },
           "region": "Central Asia",
           "asian_cup_2027": true,
-          "probability": 0.7874,
+          "probability": 0.7843,
           "interval_80": {
-            "lower": 0.6841,
-            "upper": 0.8646
+            "lower": 0.6801,
+            "upper": 0.8625
           },
           "tier": "stable",
           "coverage": 0.95,
           "confidence": "high",
-          "latent_score": 0.78314,
+          "latent_score": 0.76521,
           "inputs": {
             "senior": 82,
-            "youth": 91.3,
+            "youth": 90.5,
             "overseas": 76,
             "transition": 86,
             "continuity": 90
           },
           "drivers": [
             {
-              "key": "youth",
-              "value": 91.3,
-              "delta": 43.3,
+              "key": "continuity",
+              "value": 90,
+              "delta": 42.5,
               "direction": "positive"
             },
             {
-              "key": "continuity",
-              "value": 90,
-              "delta": 42.6,
+              "key": "youth",
+              "value": 90.5,
+              "delta": 42.4,
               "direction": "positive"
             },
             {
@@ -3084,10 +3092,10 @@
           },
           "region": "West Asia",
           "asian_cup_2027": true,
-          "probability": 0.5289,
+          "probability": 0.5288,
           "interval_80": {
-            "lower": 0.3933,
-            "upper": 0.6413
+            "lower": 0.3931,
+            "upper": 0.6411
           },
           "tier": "contender",
           "coverage": 0.89,
@@ -3110,13 +3118,13 @@
             {
               "key": "youth",
               "value": 73.8,
-              "delta": 25.8,
+              "delta": 25.7,
               "direction": "positive"
             },
             {
               "key": "continuity",
               "value": 72,
-              "delta": 24.6,
+              "delta": 24.5,
               "direction": "positive"
             }
           ],
@@ -3138,18 +3146,18 @@
           },
           "region": "West Asia",
           "asian_cup_2027": true,
-          "probability": 0.4816,
+          "probability": 0.4803,
           "interval_80": {
-            "lower": 0.3519,
-            "upper": 0.6057
+            "lower": 0.3509,
+            "upper": 0.6045
           },
           "tier": "contender",
           "coverage": 0.9,
           "confidence": "high",
-          "latent_score": -0.59991,
+          "latent_score": -0.60458,
           "inputs": {
             "senior": 78,
-            "youth": 68.8,
+            "youth": 68.6,
             "overseas": 24,
             "transition": 72,
             "continuity": 74
@@ -3164,7 +3172,7 @@
             {
               "key": "continuity",
               "value": 74,
-              "delta": 26.6,
+              "delta": 26.5,
               "direction": "positive"
             },
             {
@@ -3192,9 +3200,9 @@
           },
           "region": "West Asia",
           "asian_cup_2027": true,
-          "probability": 0.4115,
+          "probability": 0.4114,
           "interval_80": {
-            "lower": 0.2969,
+            "lower": 0.2968,
             "upper": 0.5414
           },
           "tier": "contender",
@@ -3224,7 +3232,7 @@
             {
               "key": "continuity",
               "value": 66,
-              "delta": 18.6,
+              "delta": 18.5,
               "direction": "positive"
             }
           ],
@@ -3248,8 +3256,8 @@
           "asian_cup_2027": true,
           "probability": 0.3275,
           "interval_80": {
-            "lower": 0.2245,
-            "upper": 0.4382
+            "lower": 0.2243,
+            "upper": 0.438
           },
           "tier": "outside",
           "coverage": 0.88,
@@ -3278,7 +3286,7 @@
             {
               "key": "continuity",
               "value": 64,
-              "delta": 16.6,
+              "delta": 16.5,
               "direction": "positive"
             }
           ],
@@ -3303,7 +3311,7 @@
           "probability": 0.2292,
           "interval_80": {
             "lower": 0.1459,
-            "upper": 0.3243
+            "upper": 0.3244
           },
           "tier": "outside",
           "coverage": 0.88,
@@ -3356,7 +3364,7 @@
           "asian_cup_2027": true,
           "probability": 0.1768,
           "interval_80": {
-            "lower": 0.107,
+            "lower": 0.1069,
             "upper": 0.2556
           },
           "tier": "outside",
@@ -3380,7 +3388,7 @@
             {
               "key": "continuity",
               "value": 58,
-              "delta": 10.6,
+              "delta": 10.5,
               "direction": "positive"
             },
             {
@@ -3428,7 +3436,7 @@
             {
               "key": "continuity",
               "value": 68,
-              "delta": 20.6,
+              "delta": 20.5,
               "direction": "positive"
             },
             {
@@ -3449,7 +3457,7 @@
             "oman",
             "bahrain",
             "syria",
-            "thailand"
+            "china-pr"
           ],
           "rank": 13,
           "trend": "up"
@@ -3465,7 +3473,7 @@
           "probability": 0.1153,
           "interval_80": {
             "lower": 0.0633,
-            "upper": 0.1803
+            "upper": 0.1802
           },
           "tier": "watch",
           "coverage": 0.82,
@@ -3494,7 +3502,7 @@
             {
               "key": "continuity",
               "value": 55,
-              "delta": 7.6,
+              "delta": 7.5,
               "direction": "positive"
             }
           ],
@@ -3502,8 +3510,8 @@
             "oman",
             "tajikistan",
             "syria",
-            "thailand",
-            "china-pr"
+            "china-pr",
+            "thailand"
           ],
           "rank": 14,
           "trend": "stable"
@@ -3516,7 +3524,7 @@
           },
           "region": "West Asia",
           "asian_cup_2027": true,
-          "probability": 0.1052,
+          "probability": 0.1051,
           "interval_80": {
             "lower": 0.057,
             "upper": 0.1704
@@ -3555,12 +3563,66 @@
           "rival_ids": [
             "tajikistan",
             "bahrain",
-            "thailand",
             "china-pr",
+            "thailand",
             "kyrgyz-republic"
           ],
           "rank": 15,
           "trend": "stable"
+        },
+        {
+          "team_id": "china-pr",
+          "name": {
+            "zh": "中国",
+            "en": "China PR"
+          },
+          "region": "East Asia",
+          "asian_cup_2027": true,
+          "probability": 0.0884,
+          "interval_80": {
+            "lower": 0.0459,
+            "upper": 0.1336
+          },
+          "tier": "watch",
+          "coverage": 0.93,
+          "confidence": "high",
+          "latent_score": -2.85942,
+          "inputs": {
+            "senior": 55,
+            "youth": 70.4,
+            "overseas": 28,
+            "transition": 58,
+            "continuity": 66
+          },
+          "drivers": [
+            {
+              "key": "youth",
+              "value": 70.4,
+              "delta": 22.4,
+              "direction": "positive"
+            },
+            {
+              "key": "continuity",
+              "value": 66,
+              "delta": 18.5,
+              "direction": "positive"
+            },
+            {
+              "key": "transition",
+              "value": 58,
+              "delta": 10.2,
+              "direction": "positive"
+            }
+          ],
+          "rival_ids": [
+            "bahrain",
+            "syria",
+            "thailand",
+            "kyrgyz-republic",
+            "vietnam"
+          ],
+          "rank": 16,
+          "trend": "up"
         },
         {
           "team_id": "thailand",
@@ -3573,7 +3635,7 @@
           "probability": 0.0878,
           "interval_80": {
             "lower": 0.0471,
-            "upper": 0.1392
+            "upper": 0.1391
           },
           "tier": "watch",
           "coverage": 0.84,
@@ -3602,73 +3664,19 @@
             {
               "key": "continuity",
               "value": 58,
-              "delta": 10.6,
+              "delta": 10.5,
               "direction": "positive"
             }
           ],
           "rival_ids": [
-            "bahrain",
             "syria",
             "china-pr",
-            "kyrgyz-republic",
-            "vietnam"
-          ],
-          "rank": 16,
-          "trend": "stable"
-        },
-        {
-          "team_id": "china-pr",
-          "name": {
-            "zh": "中国",
-            "en": "China PR"
-          },
-          "region": "East Asia",
-          "asian_cup_2027": true,
-          "probability": 0.084,
-          "interval_80": {
-            "lower": 0.0435,
-            "upper": 0.1273
-          },
-          "tier": "watch",
-          "coverage": 0.93,
-          "confidence": "high",
-          "latent_score": -2.91476,
-          "inputs": {
-            "senior": 55,
-            "youth": 68.2,
-            "overseas": 28,
-            "transition": 58,
-            "continuity": 64
-          },
-          "drivers": [
-            {
-              "key": "youth",
-              "value": 68.2,
-              "delta": 20.2,
-              "direction": "positive"
-            },
-            {
-              "key": "continuity",
-              "value": 64,
-              "delta": 16.6,
-              "direction": "positive"
-            },
-            {
-              "key": "transition",
-              "value": 58,
-              "delta": 10.2,
-              "direction": "positive"
-            }
-          ],
-          "rival_ids": [
-            "syria",
-            "thailand",
             "kyrgyz-republic",
             "vietnam",
             "palestine"
           ],
           "rank": 17,
-          "trend": "up"
+          "trend": "stable"
         },
         {
           "team_id": "kyrgyz-republic",
@@ -3681,7 +3689,7 @@
           "probability": 0.0838,
           "interval_80": {
             "lower": 0.0445,
-            "upper": 0.1376
+            "upper": 0.1375
           },
           "tier": "watch",
           "coverage": 0.79,
@@ -3716,8 +3724,8 @@
           ],
           "rival_ids": [
             "syria",
-            "thailand",
             "china-pr",
+            "thailand",
             "vietnam",
             "palestine"
           ],
@@ -3732,9 +3740,9 @@
           },
           "region": "ASEAN",
           "asian_cup_2027": true,
-          "probability": 0.0705,
+          "probability": 0.0704,
           "interval_80": {
-            "lower": 0.0362,
+            "lower": 0.0361,
             "upper": 0.1131
           },
           "tier": "watch",
@@ -3758,7 +3766,7 @@
             {
               "key": "continuity",
               "value": 62,
-              "delta": 14.6,
+              "delta": 14.5,
               "direction": "positive"
             },
             {
@@ -3769,8 +3777,8 @@
             }
           ],
           "rival_ids": [
-            "thailand",
             "china-pr",
+            "thailand",
             "kyrgyz-republic",
             "palestine",
             "dpr-korea"
@@ -3788,7 +3796,7 @@
           "asian_cup_2027": true,
           "probability": 0.0702,
           "interval_80": {
-            "lower": 0.0368,
+            "lower": 0.0367,
             "upper": 0.1198
           },
           "tier": "watch",
@@ -3823,7 +3831,7 @@
             }
           ],
           "rival_ids": [
-            "china-pr",
+            "thailand",
             "kyrgyz-republic",
             "vietnam",
             "dpr-korea",
@@ -3840,10 +3848,10 @@
           },
           "region": "East Asia",
           "asian_cup_2027": true,
-          "probability": 0.057,
+          "probability": 0.0569,
           "interval_80": {
             "lower": 0.0263,
-            "upper": 0.1028
+            "upper": 0.1029
           },
           "tier": "watch",
           "coverage": 0.68,
@@ -3866,7 +3874,7 @@
             {
               "key": "continuity",
               "value": 64,
-              "delta": 16.6,
+              "delta": 16.5,
               "direction": "positive"
             },
             {
@@ -3897,7 +3905,7 @@
           "probability": 0.055,
           "interval_80": {
             "lower": 0.0262,
-            "upper": 0.1033
+            "upper": 0.1032
           },
           "tier": "watch",
           "coverage": 0.76,
@@ -3920,13 +3928,13 @@
             {
               "key": "youth",
               "value": 55.8,
-              "delta": 7.8,
+              "delta": 7.7,
               "direction": "positive"
             },
             {
               "key": "continuity",
               "value": 54,
-              "delta": 6.6,
+              "delta": 6.5,
               "direction": "positive"
             }
           ],
@@ -4005,7 +4013,7 @@
           "probability": 0.0299,
           "interval_80": {
             "lower": 0.0132,
-            "upper": 0.0556
+            "upper": 0.0555
           },
           "tier": "watch",
           "coverage": 0.76,
@@ -4028,7 +4036,7 @@
             {
               "key": "continuity",
               "value": 44,
-              "delta": -3.4,
+              "delta": -3.5,
               "direction": "negative"
             },
             {
@@ -4082,7 +4090,7 @@
             {
               "key": "continuity",
               "value": 36,
-              "delta": -11.4,
+              "delta": -11.5,
               "direction": "negative"
             },
             {
@@ -4113,7 +4121,7 @@
           "probability": 0.0121,
           "interval_80": {
             "lower": 0.0049,
-            "upper": 0.0249
+            "upper": 0.0248
           },
           "tier": "watch",
           "coverage": 0.69,
@@ -4136,7 +4144,7 @@
             {
               "key": "continuity",
               "value": 40,
-              "delta": -7.4,
+              "delta": -7.5,
               "direction": "negative"
             },
             {
@@ -4166,7 +4174,7 @@
           "asian_cup_2027": false,
           "probability": 0.0102,
           "interval_80": {
-            "lower": 0.0042,
+            "lower": 0.0041,
             "upper": 0.021
           },
           "tier": "watch",
@@ -4250,7 +4258,7 @@
             {
               "key": "continuity",
               "value": 40,
-              "delta": -7.4,
+              "delta": -7.5,
               "direction": "negative"
             }
           ],
@@ -4292,7 +4300,7 @@
             {
               "key": "continuity",
               "value": 36,
-              "delta": -11.4,
+              "delta": -11.5,
               "direction": "negative"
             },
             {
@@ -4329,7 +4337,7 @@
           "probability": 0.0054,
           "interval_80": {
             "lower": 0.0019,
-            "upper": 0.0116
+            "upper": 0.0115
           },
           "tier": "watch",
           "coverage": 0.68,
@@ -4454,7 +4462,7 @@
             {
               "key": "continuity",
               "value": 28,
-              "delta": -19.4,
+              "delta": -19.5,
               "direction": "negative"
             },
             {
@@ -4508,7 +4516,7 @@
             {
               "key": "continuity",
               "value": 24,
-              "delta": -23.4,
+              "delta": -23.5,
               "direction": "negative"
             },
             {
@@ -4628,7 +4636,7 @@
             {
               "key": "continuity",
               "value": 22,
-              "delta": -25.4,
+              "delta": -25.5,
               "direction": "negative"
             }
           ],
@@ -4682,7 +4690,7 @@
             {
               "key": "youth",
               "value": 26.3,
-              "delta": -21.7,
+              "delta": -21.8,
               "direction": "negative"
             }
           ],
@@ -4736,7 +4744,7 @@
             {
               "key": "continuity",
               "value": 22,
-              "delta": -25.4,
+              "delta": -25.5,
               "direction": "negative"
             }
           ],
@@ -4838,7 +4846,7 @@
             {
               "key": "continuity",
               "value": 20,
-              "delta": -27.4,
+              "delta": -27.5,
               "direction": "negative"
             },
             {
@@ -4892,7 +4900,7 @@
             {
               "key": "continuity",
               "value": 18,
-              "delta": -29.4,
+              "delta": -29.5,
               "direction": "negative"
             },
             {
@@ -4946,7 +4954,7 @@
             {
               "key": "continuity",
               "value": 18,
-              "delta": -29.4,
+              "delta": -29.5,
               "direction": "negative"
             },
             {
@@ -5006,7 +5014,7 @@
             {
               "key": "continuity",
               "value": 24,
-              "delta": -23.4,
+              "delta": -23.5,
               "direction": "negative"
             }
           ],
@@ -5060,7 +5068,7 @@
             {
               "key": "continuity",
               "value": 18,
-              "delta": -29.4,
+              "delta": -29.5,
               "direction": "negative"
             }
           ],
@@ -5162,7 +5170,7 @@
             {
               "key": "continuity",
               "value": 14,
-              "delta": -33.4,
+              "delta": -33.5,
               "direction": "negative"
             },
             {
@@ -5215,7 +5223,7 @@
             {
               "key": "continuity",
               "value": 14,
-              "delta": -33.4,
+              "delta": -33.5,
               "direction": "negative"
             },
             {
@@ -5262,10 +5270,10 @@
       ],
       "china": {
         "rank": 13,
-        "probability": 0.1556,
+        "probability": 0.1728,
         "interval_80": {
-          "lower": 0.0629,
-          "upper": 0.2943
+          "lower": 0.0709,
+          "upper": 0.3211
         },
         "rival_ids": [
           "united-arab-emirates",
@@ -5276,12 +5284,12 @@
         ],
         "sensitivity": {
           "youth_plus_one_sd": {
-            "probability": 0.3275,
-            "delta": 0.1719
+            "probability": 0.3505,
+            "delta": 0.1777
           },
           "overseas_minutes_plus_25_percent": {
-            "probability": 0.1704,
-            "delta": 0.0148
+            "probability": 0.1888,
+            "delta": 0.016
           }
         }
       },
@@ -5294,18 +5302,18 @@
           },
           "region": "East Asia",
           "asian_cup_2027": true,
-          "probability": 0.9648,
+          "probability": 0.9651,
           "interval_80": {
-            "lower": 0.9013,
-            "upper": 0.9807
+            "lower": 0.9021,
+            "upper": 0.9808
           },
           "tier": "stable",
           "coverage": 0.98,
           "confidence": "high",
-          "latent_score": 2.5779,
+          "latent_score": 2.5887,
           "inputs": {
             "senior": 97,
-            "youth": 93.7,
+            "youth": 93.9,
             "overseas": 98,
             "transition": 94,
             "continuity": 96
@@ -5326,7 +5334,7 @@
             {
               "key": "continuity",
               "value": 96,
-              "delta": 48.6,
+              "delta": 48.5,
               "direction": "positive"
             }
           ],
@@ -5346,18 +5354,18 @@
           },
           "region": "East Asia",
           "asian_cup_2027": true,
-          "probability": 0.9243,
+          "probability": 0.924,
           "interval_80": {
-            "lower": 0.8182,
-            "upper": 0.9636
+            "lower": 0.8175,
+            "upper": 0.9634
           },
           "tier": "stable",
           "coverage": 0.97,
           "confidence": "high",
-          "latent_score": 1.76822,
+          "latent_score": 1.76642,
           "inputs": {
             "senior": 91,
-            "youth": 86.5,
+            "youth": 86.6,
             "overseas": 95,
             "transition": 90,
             "continuity": 88
@@ -5399,33 +5407,33 @@
           },
           "region": "Central Asia",
           "asian_cup_2027": true,
-          "probability": 0.8826,
+          "probability": 0.878,
           "interval_80": {
-            "lower": 0.7347,
-            "upper": 0.9459
+            "lower": 0.7263,
+            "upper": 0.9438
           },
           "tier": "stable",
           "coverage": 0.95,
           "confidence": "high",
-          "latent_score": 1.28382,
+          "latent_score": 1.24241,
           "inputs": {
             "senior": 82,
-            "youth": 91.3,
+            "youth": 90.5,
             "overseas": 76,
             "transition": 86,
             "continuity": 90
           },
           "drivers": [
             {
-              "key": "youth",
-              "value": 91.3,
-              "delta": 43.3,
+              "key": "continuity",
+              "value": 90,
+              "delta": 42.5,
               "direction": "positive"
             },
             {
-              "key": "continuity",
-              "value": 90,
-              "delta": 42.6,
+              "key": "youth",
+              "value": 90.5,
+              "delta": 42.4,
               "direction": "positive"
             },
             {
@@ -5453,10 +5461,10 @@
           },
           "region": "Central Asia",
           "asian_cup_2027": true,
-          "probability": 0.8314,
+          "probability": 0.8311,
           "interval_80": {
-            "lower": 0.6449,
-            "upper": 0.925
+            "lower": 0.6447,
+            "upper": 0.9246
           },
           "tier": "stable",
           "coverage": 0.94,
@@ -5485,7 +5493,7 @@
             {
               "key": "continuity",
               "value": 80,
-              "delta": 32.6,
+              "delta": 32.5,
               "direction": "positive"
             }
           ],
@@ -5507,18 +5515,18 @@
           },
           "region": "ASEAN",
           "asian_cup_2027": true,
-          "probability": 0.8084,
+          "probability": 0.8097,
           "interval_80": {
-            "lower": 0.6175,
-            "upper": 0.9139
+            "lower": 0.6189,
+            "upper": 0.9149
           },
           "tier": "stable",
           "coverage": 0.94,
           "confidence": "high",
-          "latent_score": 0.70546,
+          "latent_score": 0.71626,
           "inputs": {
             "senior": 86,
-            "youth": 75.4,
+            "youth": 75.6,
             "overseas": 88,
             "transition": 84,
             "continuity": 78
@@ -5561,18 +5569,18 @@
           },
           "region": "West Asia",
           "asian_cup_2027": true,
-          "probability": 0.617,
+          "probability": 0.6113,
           "interval_80": {
-            "lower": 0.3755,
-            "upper": 0.7839
+            "lower": 0.3705,
+            "upper": 0.7795
           },
           "tier": "contender",
           "coverage": 0.94,
           "confidence": "high",
-          "latent_score": -0.25728,
+          "latent_score": -0.27888,
           "inputs": {
             "senior": 80,
-            "youth": 82.7,
+            "youth": 82.3,
             "overseas": 26,
             "transition": 78,
             "continuity": 80
@@ -5580,14 +5588,14 @@
           "drivers": [
             {
               "key": "youth",
-              "value": 82.7,
-              "delta": 34.7,
+              "value": 82.3,
+              "delta": 34.3,
               "direction": "positive"
             },
             {
               "key": "continuity",
               "value": 80,
-              "delta": 32.6,
+              "delta": 32.5,
               "direction": "positive"
             },
             {
@@ -5615,10 +5623,10 @@
           },
           "region": "West Asia",
           "asian_cup_2027": true,
-          "probability": 0.5388,
+          "probability": 0.5382,
           "interval_80": {
-            "lower": 0.2839,
-            "upper": 0.7283
+            "lower": 0.2834,
+            "upper": 0.7275
           },
           "tier": "contender",
           "coverage": 0.89,
@@ -5641,13 +5649,13 @@
             {
               "key": "youth",
               "value": 73.8,
-              "delta": 25.8,
+              "delta": 25.7,
               "direction": "positive"
             },
             {
               "key": "continuity",
               "value": 72,
-              "delta": 24.6,
+              "delta": 24.5,
               "direction": "positive"
             }
           ],
@@ -5669,18 +5677,18 @@
           },
           "region": "West Asia",
           "asian_cup_2027": true,
-          "probability": 0.3867,
+          "probability": 0.3836,
           "interval_80": {
-            "lower": 0.1777,
-            "upper": 0.5987
+            "lower": 0.1757,
+            "upper": 0.5956
           },
           "tier": "contender",
           "coverage": 0.9,
           "confidence": "high",
-          "latent_score": -1.19518,
+          "latent_score": -1.20598,
           "inputs": {
             "senior": 78,
-            "youth": 68.8,
+            "youth": 68.6,
             "overseas": 24,
             "transition": 72,
             "continuity": 74
@@ -5695,7 +5703,7 @@
             {
               "key": "continuity",
               "value": 74,
-              "delta": 26.6,
+              "delta": 26.5,
               "direction": "positive"
             },
             {
@@ -5723,10 +5731,10 @@
           },
           "region": "West Asia",
           "asian_cup_2027": true,
-          "probability": 0.3588,
+          "probability": 0.3583,
           "interval_80": {
-            "lower": 0.1608,
-            "upper": 0.5694
+            "lower": 0.1609,
+            "upper": 0.5681
           },
           "tier": "contender",
           "coverage": 0.87,
@@ -5755,7 +5763,7 @@
             {
               "key": "continuity",
               "value": 66,
-              "delta": 18.6,
+              "delta": 18.5,
               "direction": "positive"
             }
           ],
@@ -5777,10 +5785,10 @@
           },
           "region": "ASEAN",
           "asian_cup_2027": true,
-          "probability": 0.3576,
+          "probability": 0.357,
           "interval_80": {
-            "lower": 0.1596,
-            "upper": 0.5776
+            "lower": 0.1587,
+            "upper": 0.5769
           },
           "tier": "contender",
           "coverage": 0.88,
@@ -5831,10 +5839,10 @@
           },
           "region": "West Asia",
           "asian_cup_2027": true,
-          "probability": 0.2578,
+          "probability": 0.2573,
           "interval_80": {
-            "lower": 0.1048,
-            "upper": 0.4462
+            "lower": 0.1044,
+            "upper": 0.4455
           },
           "tier": "outside",
           "coverage": 0.88,
@@ -5863,7 +5871,7 @@
             {
               "key": "continuity",
               "value": 64,
-              "delta": 16.6,
+              "delta": 16.5,
               "direction": "positive"
             }
           ],
@@ -5885,10 +5893,10 @@
           },
           "region": "Central Asia",
           "asian_cup_2027": true,
-          "probability": 0.2438,
+          "probability": 0.2434,
           "interval_80": {
-            "lower": 0.0875,
-            "upper": 0.4367
+            "lower": 0.0873,
+            "upper": 0.4365
           },
           "tier": "outside",
           "coverage": 0.83,
@@ -5905,7 +5913,7 @@
             {
               "key": "continuity",
               "value": 68,
-              "delta": 20.6,
+              "delta": 20.5,
               "direction": "positive"
             },
             {
@@ -5939,33 +5947,33 @@
           },
           "region": "East Asia",
           "asian_cup_2027": true,
-          "probability": 0.1556,
+          "probability": 0.1728,
           "interval_80": {
-            "lower": 0.0629,
-            "upper": 0.2943
+            "lower": 0.0709,
+            "upper": 0.3211
           },
           "tier": "outside",
           "coverage": 0.93,
           "confidence": "high",
-          "latent_score": -2.42548,
+          "latent_score": -2.29764,
           "inputs": {
             "senior": 55,
-            "youth": 68.2,
+            "youth": 70.4,
             "overseas": 28,
             "transition": 58,
-            "continuity": 64
+            "continuity": 66
           },
           "drivers": [
             {
               "key": "youth",
-              "value": 68.2,
-              "delta": 20.2,
+              "value": 70.4,
+              "delta": 22.4,
               "direction": "positive"
             },
             {
               "key": "continuity",
-              "value": 64,
-              "delta": 16.6,
+              "value": 66,
+              "delta": 18.5,
               "direction": "positive"
             },
             {
@@ -5993,9 +6001,9 @@
           },
           "region": "West Asia",
           "asian_cup_2027": true,
-          "probability": 0.133,
+          "probability": 0.1328,
           "interval_80": {
-            "lower": 0.0434,
+            "lower": 0.0432,
             "upper": 0.2773
           },
           "tier": "watch",
@@ -6019,7 +6027,7 @@
             {
               "key": "continuity",
               "value": 58,
-              "delta": 10.6,
+              "delta": 10.5,
               "direction": "positive"
             },
             {
@@ -6047,10 +6055,10 @@
           },
           "region": "ASEAN",
           "asian_cup_2027": true,
-          "probability": 0.1258,
+          "probability": 0.1256,
           "interval_80": {
-            "lower": 0.0411,
-            "upper": 0.2558
+            "lower": 0.041,
+            "upper": 0.2554
           },
           "tier": "watch",
           "coverage": 0.84,
@@ -6079,7 +6087,7 @@
             {
               "key": "continuity",
               "value": 58,
-              "delta": 10.6,
+              "delta": 10.5,
               "direction": "positive"
             }
           ],
@@ -6101,10 +6109,10 @@
           },
           "region": "ASEAN",
           "asian_cup_2027": true,
-          "probability": 0.1242,
+          "probability": 0.1239,
           "interval_80": {
             "lower": 0.0472,
-            "upper": 0.2515
+            "upper": 0.2512
           },
           "tier": "watch",
           "coverage": 0.85,
@@ -6127,7 +6135,7 @@
             {
               "key": "continuity",
               "value": 62,
-              "delta": 14.6,
+              "delta": 14.5,
               "direction": "positive"
             },
             {
@@ -6155,10 +6163,10 @@
           },
           "region": "West Asia",
           "asian_cup_2027": true,
-          "probability": 0.1176,
+          "probability": 0.1174,
           "interval_80": {
-            "lower": 0.0407,
-            "upper": 0.2512
+            "lower": 0.0406,
+            "upper": 0.2504
           },
           "tier": "watch",
           "coverage": 0.79,
@@ -6209,10 +6217,10 @@
           },
           "region": "East Asia",
           "asian_cup_2027": true,
-          "probability": 0.1071,
+          "probability": 0.1069,
           "interval_80": {
-            "lower": 0.0312,
-            "upper": 0.2732
+            "lower": 0.031,
+            "upper": 0.2722
           },
           "tier": "watch",
           "coverage": 0.68,
@@ -6235,7 +6243,7 @@
             {
               "key": "continuity",
               "value": 64,
-              "delta": 16.6,
+              "delta": 16.5,
               "direction": "positive"
             },
             {
@@ -6263,10 +6271,10 @@
           },
           "region": "West Asia",
           "asian_cup_2027": true,
-          "probability": 0.1059,
+          "probability": 0.1057,
           "interval_80": {
-            "lower": 0.0354,
-            "upper": 0.2379
+            "lower": 0.0353,
+            "upper": 0.2376
           },
           "tier": "watch",
           "coverage": 0.82,
@@ -6295,7 +6303,7 @@
             {
               "key": "continuity",
               "value": 55,
-              "delta": 7.6,
+              "delta": 7.5,
               "direction": "positive"
             }
           ],
@@ -6317,9 +6325,9 @@
           },
           "region": "Central Asia",
           "asian_cup_2027": true,
-          "probability": 0.0965,
+          "probability": 0.0963,
           "interval_80": {
-            "lower": 0.0314,
+            "lower": 0.0313,
             "upper": 0.2209
           },
           "tier": "watch",
@@ -6371,10 +6379,10 @@
           },
           "region": "ASEAN",
           "asian_cup_2027": false,
-          "probability": 0.0842,
+          "probability": 0.084,
           "interval_80": {
-            "lower": 0.0251,
-            "upper": 0.2003
+            "lower": 0.025,
+            "upper": 0.1999
           },
           "tier": "watch",
           "coverage": 0.76,
@@ -6397,13 +6405,13 @@
             {
               "key": "youth",
               "value": 55.8,
-              "delta": 7.8,
+              "delta": 7.7,
               "direction": "positive"
             },
             {
               "key": "continuity",
               "value": 54,
-              "delta": 6.6,
+              "delta": 6.5,
               "direction": "positive"
             }
           ],
@@ -6425,10 +6433,10 @@
           },
           "region": "West Asia",
           "asian_cup_2027": true,
-          "probability": 0.0642,
+          "probability": 0.0641,
           "interval_80": {
-            "lower": 0.019,
-            "upper": 0.1592
+            "lower": 0.0189,
+            "upper": 0.1584
           },
           "tier": "watch",
           "coverage": 0.76,
@@ -6479,10 +6487,10 @@
           },
           "region": "West Asia",
           "asian_cup_2027": false,
-          "probability": 0.0419,
+          "probability": 0.0418,
           "interval_80": {
-            "lower": 0.0113,
-            "upper": 0.1128
+            "lower": 0.0112,
+            "upper": 0.1127
           },
           "tier": "watch",
           "coverage": 0.72,
@@ -6533,10 +6541,10 @@
           },
           "region": "West Asia",
           "asian_cup_2027": true,
-          "probability": 0.0349,
+          "probability": 0.0348,
           "interval_80": {
             "lower": 0.0097,
-            "upper": 0.0875
+            "upper": 0.0874
           },
           "tier": "watch",
           "coverage": 0.76,
@@ -6559,7 +6567,7 @@
             {
               "key": "continuity",
               "value": 44,
-              "delta": -3.4,
+              "delta": -3.5,
               "direction": "negative"
             },
             {
@@ -6587,7 +6595,7 @@
           },
           "region": "ASEAN",
           "asian_cup_2027": false,
-          "probability": 0.0281,
+          "probability": 0.028,
           "interval_80": {
             "lower": 0.007,
             "upper": 0.0759
@@ -6613,7 +6621,7 @@
             {
               "key": "continuity",
               "value": 36,
-              "delta": -11.4,
+              "delta": -11.5,
               "direction": "negative"
             },
             {
@@ -6644,7 +6652,7 @@
           "probability": 0.0176,
           "interval_80": {
             "lower": 0.0042,
-            "upper": 0.0544
+            "upper": 0.0543
           },
           "tier": "watch",
           "coverage": 0.69,
@@ -6667,7 +6675,7 @@
             {
               "key": "continuity",
               "value": 40,
-              "delta": -7.4,
+              "delta": -7.5,
               "direction": "negative"
             },
             {
@@ -6695,7 +6703,7 @@
           },
           "region": "South Asia",
           "asian_cup_2027": false,
-          "probability": 0.0172,
+          "probability": 0.0171,
           "interval_80": {
             "lower": 0.0043,
             "upper": 0.0498
@@ -6749,7 +6757,7 @@
           },
           "region": "Central Asia",
           "asian_cup_2027": false,
-          "probability": 0.0151,
+          "probability": 0.015,
           "interval_80": {
             "lower": 0.0032,
             "upper": 0.0498
@@ -6781,7 +6789,7 @@
             {
               "key": "continuity",
               "value": 40,
-              "delta": -7.4,
+              "delta": -7.5,
               "direction": "negative"
             }
           ],
@@ -6806,7 +6814,7 @@
           "probability": 0.0119,
           "interval_80": {
             "lower": 0.0027,
-            "upper": 0.0355
+            "upper": 0.0354
           },
           "tier": "watch",
           "coverage": 0.66,
@@ -6823,7 +6831,7 @@
             {
               "key": "continuity",
               "value": 36,
-              "delta": -11.4,
+              "delta": -11.5,
               "direction": "negative"
             },
             {
@@ -6859,8 +6867,8 @@
           "asian_cup_2027": true,
           "probability": 0.0112,
           "interval_80": {
-            "lower": 0.0025,
-            "upper": 0.0346
+            "lower": 0.0024,
+            "upper": 0.0344
           },
           "tier": "watch",
           "coverage": 0.68,
@@ -6913,7 +6921,7 @@
           "asian_cup_2027": false,
           "probability": 0.0092,
           "interval_80": {
-            "lower": 0.0021,
+            "lower": 0.002,
             "upper": 0.0301
           },
           "tier": "watch",
@@ -6965,7 +6973,7 @@
           },
           "region": "East Asia",
           "asian_cup_2027": false,
-          "probability": 0.0045,
+          "probability": 0.0044,
           "interval_80": {
             "lower": 0.0009,
             "upper": 0.0156
@@ -6985,7 +6993,7 @@
             {
               "key": "continuity",
               "value": 28,
-              "delta": -19.4,
+              "delta": -19.5,
               "direction": "negative"
             },
             {
@@ -7022,7 +7030,7 @@
           "probability": 0.0037,
           "interval_80": {
             "lower": 0.0007,
-            "upper": 0.0137
+            "upper": 0.0136
           },
           "tier": "watch",
           "coverage": 0.55,
@@ -7039,7 +7047,7 @@
             {
               "key": "continuity",
               "value": 24,
-              "delta": -23.4,
+              "delta": -23.5,
               "direction": "negative"
             },
             {
@@ -7159,7 +7167,7 @@
             {
               "key": "youth",
               "value": 26.3,
-              "delta": -21.7,
+              "delta": -21.8,
               "direction": "negative"
             }
           ],
@@ -7267,7 +7275,7 @@
             {
               "key": "continuity",
               "value": 22,
-              "delta": -25.4,
+              "delta": -25.5,
               "direction": "negative"
             }
           ],
@@ -7321,7 +7329,7 @@
             {
               "key": "continuity",
               "value": 22,
-              "delta": -25.4,
+              "delta": -25.5,
               "direction": "negative"
             }
           ],
@@ -7369,7 +7377,7 @@
             {
               "key": "continuity",
               "value": 18,
-              "delta": -29.4,
+              "delta": -29.5,
               "direction": "negative"
             },
             {
@@ -7429,7 +7437,7 @@
             {
               "key": "continuity",
               "value": 24,
-              "delta": -23.4,
+              "delta": -23.5,
               "direction": "negative"
             }
           ],
@@ -7477,7 +7485,7 @@
             {
               "key": "continuity",
               "value": 20,
-              "delta": -27.4,
+              "delta": -27.5,
               "direction": "negative"
             },
             {
@@ -7531,7 +7539,7 @@
             {
               "key": "continuity",
               "value": 18,
-              "delta": -29.4,
+              "delta": -29.5,
               "direction": "negative"
             },
             {
@@ -7591,7 +7599,7 @@
             {
               "key": "continuity",
               "value": 18,
-              "delta": -29.4,
+              "delta": -29.5,
               "direction": "negative"
             }
           ],
@@ -7693,7 +7701,7 @@
             {
               "key": "continuity",
               "value": 14,
-              "delta": -33.4,
+              "delta": -33.5,
               "direction": "negative"
             },
             {
@@ -7746,7 +7754,7 @@
             {
               "key": "continuity",
               "value": 14,
-              "delta": -33.4,
+              "delta": -33.5,
               "direction": "negative"
             },
             {
@@ -7793,26 +7801,26 @@
       ],
       "china": {
         "rank": 13,
-        "probability": 0.1913,
+        "probability": 0.2161,
         "interval_80": {
-          "lower": 0.0446,
-          "upper": 0.4444
+          "lower": 0.0521,
+          "upper": 0.4819
         },
         "rival_ids": [
+          "jordan",
           "tajikistan",
           "united-arab-emirates",
           "vietnam",
-          "thailand",
-          "dpr-korea"
+          "thailand"
         ],
         "sensitivity": {
           "youth_plus_one_sd": {
-            "probability": 0.4363,
-            "delta": 0.245
+            "probability": 0.4674,
+            "delta": 0.2513
           },
           "overseas_minutes_plus_25_percent": {
-            "probability": 0.2126,
-            "delta": 0.0213
+            "probability": 0.2393,
+            "delta": 0.0232
           }
         }
       },
@@ -7825,18 +7833,18 @@
           },
           "region": "East Asia",
           "asian_cup_2027": true,
-          "probability": 0.9642,
+          "probability": 0.9645,
           "interval_80": {
-            "lower": 0.851,
-            "upper": 0.9799
+            "lower": 0.8517,
+            "upper": 0.9798
           },
           "tier": "stable",
           "coverage": 0.98,
           "confidence": "high",
-          "latent_score": 2.63712,
+          "latent_score": 2.6504,
           "inputs": {
             "senior": 97,
-            "youth": 93.7,
+            "youth": 93.9,
             "overseas": 98,
             "transition": 94,
             "continuity": 96
@@ -7857,7 +7865,7 @@
             {
               "key": "continuity",
               "value": 96,
-              "delta": 48.6,
+              "delta": 48.5,
               "direction": "positive"
             }
           ],
@@ -7877,18 +7885,18 @@
           },
           "region": "East Asia",
           "asian_cup_2027": true,
-          "probability": 0.9241,
+          "probability": 0.9237,
           "interval_80": {
-            "lower": 0.7303,
-            "upper": 0.9713
+            "lower": 0.7295,
+            "upper": 0.9712
           },
           "tier": "stable",
           "coverage": 0.97,
           "confidence": "high",
-          "latent_score": 1.84404,
+          "latent_score": 1.84183,
           "inputs": {
             "senior": 91,
-            "youth": 86.5,
+            "youth": 86.6,
             "overseas": 95,
             "transition": 90,
             "continuity": 88
@@ -7930,33 +7938,33 @@
           },
           "region": "Central Asia",
           "asian_cup_2027": true,
-          "probability": 0.9009,
+          "probability": 0.8959,
           "interval_80": {
-            "lower": 0.6784,
-            "upper": 0.9637
+            "lower": 0.6671,
+            "upper": 0.9628
           },
           "tier": "stable",
           "coverage": 0.95,
           "confidence": "high",
-          "latent_score": 1.5521,
+          "latent_score": 1.50118,
           "inputs": {
             "senior": 82,
-            "youth": 91.3,
+            "youth": 90.5,
             "overseas": 76,
             "transition": 86,
             "continuity": 90
           },
           "drivers": [
             {
-              "key": "youth",
-              "value": 91.3,
-              "delta": 43.3,
+              "key": "continuity",
+              "value": 90,
+              "delta": 42.5,
               "direction": "positive"
             },
             {
-              "key": "continuity",
-              "value": 90,
-              "delta": 42.6,
+              "key": "youth",
+              "value": 90.5,
+              "delta": 42.4,
               "direction": "positive"
             },
             {
@@ -7984,18 +7992,18 @@
           },
           "region": "ASEAN",
           "asian_cup_2027": true,
-          "probability": 0.796,
+          "probability": 0.7975,
           "interval_80": {
-            "lower": 0.4451,
-            "upper": 0.9226
+            "lower": 0.448,
+            "upper": 0.923
           },
           "tier": "stable",
           "coverage": 0.94,
           "confidence": "high",
-          "latent_score": 0.70609,
+          "latent_score": 0.71937,
           "inputs": {
             "senior": 86,
-            "youth": 75.4,
+            "youth": 75.6,
             "overseas": 88,
             "transition": 84,
             "continuity": 78
@@ -8038,10 +8046,10 @@
           },
           "region": "Central Asia",
           "asian_cup_2027": true,
-          "probability": 0.7943,
+          "probability": 0.7937,
           "interval_80": {
-            "lower": 0.4708,
-            "upper": 0.9245
+            "lower": 0.4698,
+            "upper": 0.9242
           },
           "tier": "stable",
           "coverage": 0.94,
@@ -8070,7 +8078,7 @@
             {
               "key": "continuity",
               "value": 80,
-              "delta": 32.6,
+              "delta": 32.5,
               "direction": "positive"
             }
           ],
@@ -8092,18 +8100,18 @@
           },
           "region": "West Asia",
           "asian_cup_2027": true,
-          "probability": 0.594,
+          "probability": 0.5866,
           "interval_80": {
-            "lower": 0.2384,
-            "upper": 0.8165
+            "lower": 0.2317,
+            "upper": 0.8122
           },
           "tier": "contender",
           "coverage": 0.94,
           "confidence": "high",
-          "latent_score": -0.27516,
+          "latent_score": -0.30172,
           "inputs": {
             "senior": 80,
-            "youth": 82.7,
+            "youth": 82.3,
             "overseas": 26,
             "transition": 78,
             "continuity": 80
@@ -8111,14 +8119,14 @@
           "drivers": [
             {
               "key": "youth",
-              "value": 82.7,
-              "delta": 34.7,
+              "value": 82.3,
+              "delta": 34.3,
               "direction": "positive"
             },
             {
               "key": "continuity",
               "value": 80,
-              "delta": 32.6,
+              "delta": 32.5,
               "direction": "positive"
             },
             {
@@ -8146,10 +8154,10 @@
           },
           "region": "West Asia",
           "asian_cup_2027": true,
-          "probability": 0.5217,
+          "probability": 0.5207,
           "interval_80": {
-            "lower": 0.1771,
-            "upper": 0.7682
+            "lower": 0.1762,
+            "upper": 0.7675
           },
           "tier": "contender",
           "coverage": 0.89,
@@ -8172,13 +8180,13 @@
             {
               "key": "youth",
               "value": 73.8,
-              "delta": 25.8,
+              "delta": 25.7,
               "direction": "positive"
             },
             {
               "key": "continuity",
               "value": 72,
-              "delta": 24.6,
+              "delta": 24.5,
               "direction": "positive"
             }
           ],
@@ -8200,10 +8208,10 @@
           },
           "region": "ASEAN",
           "asian_cup_2027": true,
-          "probability": 0.4046,
+          "probability": 0.4036,
           "interval_80": {
-            "lower": 0.1234,
-            "upper": 0.6751
+            "lower": 0.1231,
+            "upper": 0.6749
           },
           "tier": "contender",
           "coverage": 0.88,
@@ -8254,18 +8262,18 @@
           },
           "region": "West Asia",
           "asian_cup_2027": true,
-          "probability": 0.3307,
+          "probability": 0.3268,
           "interval_80": {
-            "lower": 0.0881,
-            "upper": 0.5968
+            "lower": 0.0867,
+            "upper": 0.5932
           },
           "tier": "outside",
           "coverage": 0.9,
           "confidence": "high",
-          "latent_score": -1.36081,
+          "latent_score": -1.3741,
           "inputs": {
             "senior": 78,
-            "youth": 68.8,
+            "youth": 68.6,
             "overseas": 24,
             "transition": 72,
             "continuity": 74
@@ -8280,7 +8288,7 @@
             {
               "key": "continuity",
               "value": 74,
-              "delta": 26.6,
+              "delta": 26.5,
               "direction": "positive"
             },
             {
@@ -8308,10 +8316,10 @@
           },
           "region": "West Asia",
           "asian_cup_2027": true,
-          "probability": 0.3206,
+          "probability": 0.3197,
           "interval_80": {
-            "lower": 0.0939,
-            "upper": 0.6201
+            "lower": 0.0938,
+            "upper": 0.6195
           },
           "tier": "outside",
           "coverage": 0.87,
@@ -8340,7 +8348,7 @@
             {
               "key": "continuity",
               "value": 66,
-              "delta": 18.6,
+              "delta": 18.5,
               "direction": "positive"
             }
           ],
@@ -8362,10 +8370,10 @@
           },
           "region": "Central Asia",
           "asian_cup_2027": true,
-          "probability": 0.2776,
+          "probability": 0.2768,
           "interval_80": {
-            "lower": 0.0728,
-            "upper": 0.5678
+            "lower": 0.0724,
+            "upper": 0.5662
           },
           "tier": "outside",
           "coverage": 0.83,
@@ -8382,7 +8390,7 @@
             {
               "key": "continuity",
               "value": 68,
-              "delta": 20.6,
+              "delta": 20.5,
               "direction": "positive"
             },
             {
@@ -8416,10 +8424,10 @@
           },
           "region": "West Asia",
           "asian_cup_2027": true,
-          "probability": 0.2193,
+          "probability": 0.2186,
           "interval_80": {
-            "lower": 0.0518,
-            "upper": 0.4702
+            "lower": 0.0517,
+            "upper": 0.4684
           },
           "tier": "outside",
           "coverage": 0.88,
@@ -8448,7 +8456,7 @@
             {
               "key": "continuity",
               "value": 64,
-              "delta": 16.6,
+              "delta": 16.5,
               "direction": "positive"
             }
           ],
@@ -8470,33 +8478,33 @@
           },
           "region": "East Asia",
           "asian_cup_2027": true,
-          "probability": 0.1913,
+          "probability": 0.2161,
           "interval_80": {
-            "lower": 0.0446,
-            "upper": 0.4444
+            "lower": 0.0521,
+            "upper": 0.4819
           },
           "tier": "outside",
           "coverage": 0.93,
           "confidence": "high",
-          "latent_score": -2.09754,
+          "latent_score": -1.94037,
           "inputs": {
             "senior": 55,
-            "youth": 68.2,
+            "youth": 70.4,
             "overseas": 28,
             "transition": 58,
-            "continuity": 64
+            "continuity": 66
           },
           "drivers": [
             {
               "key": "youth",
-              "value": 68.2,
-              "delta": 20.2,
+              "value": 70.4,
+              "delta": 22.4,
               "direction": "positive"
             },
             {
               "key": "continuity",
-              "value": 64,
-              "delta": 16.6,
+              "value": 66,
+              "delta": 18.5,
               "direction": "positive"
             },
             {
@@ -8507,11 +8515,11 @@
             }
           ],
           "rival_ids": [
+            "jordan",
             "tajikistan",
             "united-arab-emirates",
             "vietnam",
-            "thailand",
-            "dpr-korea"
+            "thailand"
           ],
           "rank": 13,
           "trend": "up"
@@ -8524,10 +8532,10 @@
           },
           "region": "ASEAN",
           "asian_cup_2027": true,
-          "probability": 0.1506,
+          "probability": 0.15,
           "interval_80": {
-            "lower": 0.0332,
-            "upper": 0.373
+            "lower": 0.0331,
+            "upper": 0.3724
           },
           "tier": "outside",
           "coverage": 0.85,
@@ -8550,7 +8558,7 @@
             {
               "key": "continuity",
               "value": 62,
-              "delta": 14.6,
+              "delta": 14.5,
               "direction": "positive"
             },
             {
@@ -8578,10 +8586,10 @@
           },
           "region": "ASEAN",
           "asian_cup_2027": true,
-          "probability": 0.1403,
+          "probability": 0.1398,
           "interval_80": {
-            "lower": 0.0285,
-            "upper": 0.3597
+            "lower": 0.0284,
+            "upper": 0.3586
           },
           "tier": "watch",
           "coverage": 0.84,
@@ -8610,7 +8618,7 @@
             {
               "key": "continuity",
               "value": 58,
-              "delta": 10.6,
+              "delta": 10.5,
               "direction": "positive"
             }
           ],
@@ -8632,10 +8640,10 @@
           },
           "region": "East Asia",
           "asian_cup_2027": true,
-          "probability": 0.1337,
+          "probability": 0.1333,
           "interval_80": {
-            "lower": 0.0218,
-            "upper": 0.3873
+            "lower": 0.0217,
+            "upper": 0.3867
           },
           "tier": "watch",
           "coverage": 0.68,
@@ -8658,7 +8666,7 @@
             {
               "key": "continuity",
               "value": 64,
-              "delta": 16.6,
+              "delta": 16.5,
               "direction": "positive"
             },
             {
@@ -8686,10 +8694,10 @@
           },
           "region": "West Asia",
           "asian_cup_2027": true,
-          "probability": 0.1183,
+          "probability": 0.1179,
           "interval_80": {
-            "lower": 0.0216,
-            "upper": 0.3168
+            "lower": 0.0215,
+            "upper": 0.3157
           },
           "tier": "watch",
           "coverage": 0.79,
@@ -8740,10 +8748,10 @@
           },
           "region": "West Asia",
           "asian_cup_2027": true,
-          "probability": 0.1119,
+          "probability": 0.1115,
           "interval_80": {
-            "lower": 0.0237,
-            "upper": 0.3218
+            "lower": 0.0236,
+            "upper": 0.3212
           },
           "tier": "watch",
           "coverage": 0.83,
@@ -8766,7 +8774,7 @@
             {
               "key": "continuity",
               "value": 58,
-              "delta": 10.6,
+              "delta": 10.5,
               "direction": "positive"
             },
             {
@@ -8794,10 +8802,10 @@
           },
           "region": "Central Asia",
           "asian_cup_2027": true,
-          "probability": 0.0986,
+          "probability": 0.0982,
           "interval_80": {
-            "lower": 0.0177,
-            "upper": 0.3013
+            "lower": 0.0176,
+            "upper": 0.3009
           },
           "tier": "watch",
           "coverage": 0.79,
@@ -8848,10 +8856,10 @@
           },
           "region": "West Asia",
           "asian_cup_2027": true,
-          "probability": 0.0979,
+          "probability": 0.0975,
           "interval_80": {
-            "lower": 0.0197,
-            "upper": 0.2757
+            "lower": 0.0196,
+            "upper": 0.2753
           },
           "tier": "watch",
           "coverage": 0.82,
@@ -8880,7 +8888,7 @@
             {
               "key": "continuity",
               "value": 55,
-              "delta": 7.6,
+              "delta": 7.5,
               "direction": "positive"
             }
           ],
@@ -8902,10 +8910,10 @@
           },
           "region": "ASEAN",
           "asian_cup_2027": false,
-          "probability": 0.0972,
+          "probability": 0.0968,
           "interval_80": {
-            "lower": 0.018,
-            "upper": 0.3051
+            "lower": 0.0181,
+            "upper": 0.3045
           },
           "tier": "watch",
           "coverage": 0.76,
@@ -8928,13 +8936,13 @@
             {
               "key": "youth",
               "value": 55.8,
-              "delta": 7.8,
+              "delta": 7.7,
               "direction": "positive"
             },
             {
               "key": "continuity",
               "value": 54,
-              "delta": 6.6,
+              "delta": 6.5,
               "direction": "positive"
             }
           ],
@@ -8956,10 +8964,10 @@
           },
           "region": "West Asia",
           "asian_cup_2027": true,
-          "probability": 0.0597,
+          "probability": 0.0594,
           "interval_80": {
             "lower": 0.0093,
-            "upper": 0.1978
+            "upper": 0.1966
           },
           "tier": "watch",
           "coverage": 0.76,
@@ -9010,10 +9018,10 @@
           },
           "region": "West Asia",
           "asian_cup_2027": false,
-          "probability": 0.0427,
+          "probability": 0.0425,
           "interval_80": {
             "lower": 0.0059,
-            "upper": 0.1554
+            "upper": 0.1553
           },
           "tier": "watch",
           "coverage": 0.72,
@@ -9064,10 +9072,10 @@
           },
           "region": "West Asia",
           "asian_cup_2027": true,
-          "probability": 0.0364,
+          "probability": 0.0363,
           "interval_80": {
             "lower": 0.0058,
-            "upper": 0.1367
+            "upper": 0.1365
           },
           "tier": "watch",
           "coverage": 0.76,
@@ -9090,7 +9098,7 @@
             {
               "key": "continuity",
               "value": 44,
-              "delta": -3.4,
+              "delta": -3.5,
               "direction": "negative"
             },
             {
@@ -9118,10 +9126,10 @@
           },
           "region": "ASEAN",
           "asian_cup_2027": false,
-          "probability": 0.0328,
+          "probability": 0.0327,
           "interval_80": {
             "lower": 0.005,
-            "upper": 0.1354
+            "upper": 0.1348
           },
           "tier": "watch",
           "coverage": 0.7,
@@ -9144,7 +9152,7 @@
             {
               "key": "continuity",
               "value": 36,
-              "delta": -11.4,
+              "delta": -11.5,
               "direction": "negative"
             },
             {
@@ -9172,10 +9180,10 @@
           },
           "region": "South Asia",
           "asian_cup_2027": false,
-          "probability": 0.0212,
+          "probability": 0.0211,
           "interval_80": {
             "lower": 0.003,
-            "upper": 0.088
+            "upper": 0.0878
           },
           "tier": "watch",
           "coverage": 0.7,
@@ -9226,10 +9234,10 @@
           },
           "region": "East Asia",
           "asian_cup_2027": false,
-          "probability": 0.0205,
+          "probability": 0.0204,
           "interval_80": {
             "lower": 0.0026,
-            "upper": 0.0788
+            "upper": 0.0784
           },
           "tier": "watch",
           "coverage": 0.69,
@@ -9252,7 +9260,7 @@
             {
               "key": "continuity",
               "value": 40,
-              "delta": -7.4,
+              "delta": -7.5,
               "direction": "negative"
             },
             {
@@ -9280,10 +9288,10 @@
           },
           "region": "Central Asia",
           "asian_cup_2027": false,
-          "probability": 0.0181,
+          "probability": 0.018,
           "interval_80": {
-            "lower": 0.0023,
-            "upper": 0.0785
+            "lower": 0.0022,
+            "upper": 0.0782
           },
           "tier": "watch",
           "coverage": 0.65,
@@ -9312,7 +9320,7 @@
             {
               "key": "continuity",
               "value": 40,
-              "delta": -7.4,
+              "delta": -7.5,
               "direction": "negative"
             }
           ],
@@ -9334,10 +9342,10 @@
           },
           "region": "West Asia",
           "asian_cup_2027": true,
-          "probability": 0.0154,
+          "probability": 0.0153,
           "interval_80": {
             "lower": 0.0022,
-            "upper": 0.065
+            "upper": 0.0646
           },
           "tier": "watch",
           "coverage": 0.68,
@@ -9391,7 +9399,7 @@
           "probability": 0.0144,
           "interval_80": {
             "lower": 0.002,
-            "upper": 0.0647
+            "upper": 0.0644
           },
           "tier": "watch",
           "coverage": 0.66,
@@ -9408,7 +9416,7 @@
             {
               "key": "continuity",
               "value": 36,
-              "delta": -11.4,
+              "delta": -11.5,
               "direction": "negative"
             },
             {
@@ -9496,10 +9504,10 @@
           },
           "region": "East Asia",
           "asian_cup_2027": false,
-          "probability": 0.0057,
+          "probability": 0.0056,
           "interval_80": {
             "lower": 0.0007,
-            "upper": 0.0321
+            "upper": 0.0322
           },
           "tier": "watch",
           "coverage": 0.58,
@@ -9516,7 +9524,7 @@
             {
               "key": "continuity",
               "value": 28,
-              "delta": -19.4,
+              "delta": -19.5,
               "direction": "negative"
             },
             {
@@ -9553,7 +9561,7 @@
           "probability": 0.0052,
           "interval_80": {
             "lower": 0.0006,
-            "upper": 0.0237
+            "upper": 0.0236
           },
           "tier": "watch",
           "coverage": 0.58,
@@ -9607,7 +9615,7 @@
           "probability": 0.0049,
           "interval_80": {
             "lower": 0.0005,
-            "upper": 0.0255
+            "upper": 0.0254
           },
           "tier": "watch",
           "coverage": 0.55,
@@ -9624,7 +9632,7 @@
             {
               "key": "continuity",
               "value": 24,
-              "delta": -23.4,
+              "delta": -23.5,
               "direction": "negative"
             },
             {
@@ -9661,7 +9669,7 @@
           "probability": 0.0029,
           "interval_80": {
             "lower": 0.0004,
-            "upper": 0.0175
+            "upper": 0.0174
           },
           "tier": "watch",
           "coverage": 0.5,
@@ -9690,7 +9698,7 @@
             {
               "key": "youth",
               "value": 26.3,
-              "delta": -21.7,
+              "delta": -21.8,
               "direction": "negative"
             }
           ],
@@ -9792,7 +9800,7 @@
             {
               "key": "continuity",
               "value": 18,
-              "delta": -29.4,
+              "delta": -29.5,
               "direction": "negative"
             },
             {
@@ -9823,7 +9831,7 @@
           "probability": 0.0021,
           "interval_80": {
             "lower": 0.0002,
-            "upper": 0.013
+            "upper": 0.0129
           },
           "tier": "watch",
           "coverage": 0.48,
@@ -9852,7 +9860,7 @@
             {
               "key": "continuity",
               "value": 24,
-              "delta": -23.4,
+              "delta": -23.5,
               "direction": "negative"
             }
           ],
@@ -9906,7 +9914,7 @@
             {
               "key": "continuity",
               "value": 22,
-              "delta": -25.4,
+              "delta": -25.5,
               "direction": "negative"
             }
           ],
@@ -9931,7 +9939,7 @@
           "probability": 0.0019,
           "interval_80": {
             "lower": 0.0002,
-            "upper": 0.0113
+            "upper": 0.0112
           },
           "tier": "watch",
           "coverage": 0.48,
@@ -9960,7 +9968,7 @@
             {
               "key": "continuity",
               "value": 22,
-              "delta": -25.4,
+              "delta": -25.5,
               "direction": "negative"
             }
           ],
@@ -10008,7 +10016,7 @@
             {
               "key": "continuity",
               "value": 20,
-              "delta": -27.4,
+              "delta": -27.5,
               "direction": "negative"
             },
             {
@@ -10062,7 +10070,7 @@
             {
               "key": "continuity",
               "value": 18,
-              "delta": -29.4,
+              "delta": -29.5,
               "direction": "negative"
             },
             {
@@ -10122,7 +10130,7 @@
             {
               "key": "continuity",
               "value": 18,
-              "delta": -29.4,
+              "delta": -29.5,
               "direction": "negative"
             }
           ],
@@ -10224,7 +10232,7 @@
             {
               "key": "continuity",
               "value": 14,
-              "delta": -33.4,
+              "delta": -33.5,
               "direction": "negative"
             },
             {
@@ -10277,7 +10285,7 @@
             {
               "key": "continuity",
               "value": 14,
-              "delta": -33.4,
+              "delta": -33.5,
               "direction": "negative"
             },
             {
@@ -10383,6 +10391,50 @@
       "checked_at": "2026-07-12",
       "supports": [
         "slot_assumption"
+      ]
+    },
+    {
+      "id": "afc-u23-2026",
+      "type": "official",
+      "label": "AFC U23 Asian Cup Saudi Arabia 2026 in numbers",
+      "url": "https://www.the-afc.com/en/national/afc_u23_asian_cup.html/news/afcu23-saudi-arabia-2026-in-numbers",
+      "checked_at": "2026-12-13",
+      "supports": [
+        "u23_index",
+        "continuity_index"
+      ]
+    },
+    {
+      "id": "afc-u17-2026",
+      "type": "official",
+      "label": "AFC U17 Asian Cup 2026 quarter-final: Saudi Arabia 1-3 China PR",
+      "url": "https://www.the-afc.com/en/national/afc_u17_asian_cup.html/news/afcu17-q-final-saudi-arabia-1-3-china-pr",
+      "checked_at": "2026-12-13",
+      "supports": [
+        "u17_index",
+        "continuity_index"
+      ]
+    },
+    {
+      "id": "asian-games-2026-men",
+      "type": "official",
+      "label": "CFA Asian Games 2026 semi-final report: China 1-2 Korea Republic",
+      "url": "https://www.thecfa.cn/nzyyhxw/20261001/38243.html",
+      "checked_at": "2026-12-13",
+      "supports": [
+        "u23_index",
+        "continuity_index"
+      ]
+    },
+    {
+      "id": "fifa-u17wc-2026",
+      "type": "official",
+      "label": "FIFA U-17 World Cup Qatar 2026 Round-of-32 day two round-up",
+      "url": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/round-of-32-day-two-round-up-doha",
+      "checked_at": "2026-12-13",
+      "supports": [
+        "u17_index",
+        "continuity_index"
       ]
     }
   ]
