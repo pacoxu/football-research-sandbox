@@ -7,12 +7,18 @@ const history = JSON.parse(
 );
 const collection = history.overseas_training_programs;
 
-test("publishes four distinct Chinese overseas training-program models", () => {
+test("publishes five distinct Chinese overseas training-program models", () => {
   assert.deepEqual(
     collection.programs.map((program) => program.id),
-    ["jianlibao-brazil", "olympic-stars-germany", "500-star-portugal", "wanda-spain-plan"]
+    [
+      "jianlibao-brazil",
+      "olympic-stars-germany",
+      "500-star-portugal",
+      "wanda-spain-plan",
+      "zhejiang-wenzhou-overseas-talent-base"
+    ]
   );
-  assert.equal(new Set(collection.programs.map((program) => program.model)).size, 4);
+  assert.equal(new Set(collection.programs.map((program) => program.model)).size, 5);
   assert.ok(collection.programs.every((program) => program.stages.length >= 3));
   assert.ok(collection.programs.every((program) => program.source_links.length >= 2));
 });
@@ -25,6 +31,8 @@ test("retains reported cohort boundaries instead of treating training as registr
   assert.match(byId["500-star-portugal"].participant_scope.zh, /24 人.*41 人/);
   assert.match(byId["wanda-spain-plan"].participant_scope.zh, /第六批/);
   assert.match(byId["wanda-spain-plan"].boundary_note.zh, /不等于.*一线队签约/);
+  assert.match(byId["zhejiang-wenzhou-overseas-talent-base"].participant_scope.zh, /尚无基地长期培养逐名名单.*待核/);
+  assert.match(byId["zhejiang-wenzhou-overseas-talent-base"].boundary_note.zh, /不应写成基地选派成果/);
 });
 
 test("links normalized dossiers and renders the training-program section", async () => {

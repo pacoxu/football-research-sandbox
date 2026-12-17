@@ -2083,11 +2083,13 @@ function validateOverseasSupportPolicies(collection) {
 
   const expectedPolicies = new Set([
     "china-team-youth-inspirational-plan-2026",
-    "future-star-overseas-youth-grant-2026"
+    "future-star-overseas-youth-grant-2026",
+    "wenzhou-overseas-youth-talent-grant-2026"
   ]);
-  const allowedStatuses = new Set(["first-cycle", "application-open"]);
+  const allowedStatuses = new Set(["first-cycle", "application-open", "recipients-noticed", "first-recipients"]);
+  const allowedScopeLevels = new Set(["national", "provincial", "municipal"]);
   const policyIds = new Set();
-  assert(collection.policies.length === expectedPolicies.size, "Expected two overseas support policies");
+  assert(collection.policies.length === expectedPolicies.size, "Expected three overseas support policies");
 
   for (const policy of collection.policies) {
     assert(expectedPolicies.has(policy.id), `Unexpected overseas support policy: ${policy.id}`);
@@ -2095,6 +2097,16 @@ function validateOverseasSupportPolicies(collection) {
     policyIds.add(policy.id);
     assert(policy.name?.zh && policy.name?.en && policy.period, `Incomplete overseas support-policy identity: ${policy.id}`);
     assert(allowedStatuses.has(policy.status), `Invalid overseas support-policy status on ${policy.id}`);
+    assert(allowedScopeLevels.has(policy.scope_level), `Invalid overseas support-policy scope level on ${policy.id}`);
+    if (policy.recipient_list) {
+      const list = policy.recipient_list;
+      assert(isIsoDate(list.published_at), `Invalid recipient-list publication date on ${policy.id}`);
+      assert(isIsoDate(list.notice_period?.start) && isIsoDate(list.notice_period?.end), `Invalid recipient notice period on ${policy.id}`);
+      assert(Array.isArray(list.entries) && list.entries.length > 0, `Empty recipient list on ${policy.id}`);
+      for (const entry of list.entries) {
+        assert(entry.name && Number.isInteger(entry.birth_year) && entry.club && entry.club_country, `Incomplete recipient entry on ${policy.id}`);
+      }
+    }
     assert(Array.isArray(policy.administrators) && policy.administrators.length > 0, `Missing overseas support-policy administrator on ${policy.id}`);
     for (const field of ["target_scope", "application_note", "boundary_note"]) {
       assert(policy[field]?.zh && policy[field]?.en, `Missing localized ${field} on ${policy.id}`);
@@ -2131,12 +2143,64 @@ function validateOverseasSupportPolicies(collection) {
     JSON.stringify(futureStar.support_items.map((item) => item.amount_cny)) === JSON.stringify([450000, 350000, 250000]),
     "Future Star funding tiers changed unexpectedly"
   );
+  assert(futureStar.recipient_list?.entries.length === 28, "Future Star must retain its 28-player public notice");
+  assert(futureStar.recipient_list.notice_period.end === "2026-12-01", "Future Star must retain its notice end date");
+
+  const wenzhou = collection.policies.find((policy) => policy.id === "wenzhou-overseas-youth-talent-grant-2026");
+  assert(wenzhou.scope_level === "municipal", "Wenzhou grant must be labelled municipal");
+  assert(
+    JSON.stringify(wenzhou.support_items.map((item) => item.id)) === JSON.stringify(["category-a", "category-b", "category-c"]),
+    "Wenzhou grant must retain its A/B/C categories"
+  );
+  assert(wenzhou.funding_note?.zh.includes("2000 万元"), "Wenzhou grant must retain its CNY 20 million fund boundary");
+  const futureStarNames = new Set(futureStar.recipient_list.entries.map((entry) => entry.name));
+  for (const name of ["何浩源", "蔡昀翼", "廖子恒"]) {
+    assert(wenzhou.application_note.zh.includes(name) && futureStarNames.has(name), `Wenzhou first recipient ${name} must match the Future Star notice`);
+  }
 
   assert(Array.isArray(collection.non_subsidy_boundaries) && collection.non_subsidy_boundaries.length > 0, "Missing overseas support-policy boundary notes");
   for (const boundary of collection.non_subsidy_boundaries) {
     assert(boundary.id && boundary.label?.zh && boundary.label?.en, "Invalid overseas support-policy boundary identity");
     assert(boundary.note?.zh && boundary.note?.en, `Missing overseas support-policy boundary note on ${boundary.id}`);
     assert(Array.isArray(boundary.source_links) && boundary.source_links.length > 0, `Missing overseas support-policy boundary sources on ${boundary.id}`);
+  }
+}
+
+async function validatePlayerPhotos(collection, dataset) {
+  assert(collection && Array.isArray(collection.photos), "Invalid player photo registry");
+  if (collection.photos.length === 0) {
+    return;
+  }
+
+  assert(isIsoDate(collection.checked_at), "Invalid player photo checked_at");
+  const knownKeys = new Set([
+    ...dataset.players.map((player) => `player:${player.id}`),
+    ...(dataset.europeTopLeaguesJapanKorea?.players ?? []).map((player) => `europe:${player.id}`),
+    ...(dataset.bigFiveU19Appearances?.players ?? []).map((player) => `u19:${player.id}`),
+    ...(dataset.overseasHistory.countries ?? []).flatMap((country) => [
+      ...(country.featured_records ?? []),
+      ...(Array.isArray(country.historical_trial_records) ? country.historical_trial_records : [])
+    ]).map((record) => `history:${record.id}`),
+    ...(dataset.overseasHistory.countries ?? []).flatMap((country) => country.naturalized_players?.profiles ?? []).map((profile) => `naturalized:${profile.id}`),
+    ...(dataset.overseasHistory.market_value_peak_ranking?.entries ?? []).map((entry) => `mvp:${entry.id}`),
+    ...(dataset.overseasHistory.chinese_heritage_players?.profiles ?? []).map((profile) => `heritage:${profile.id}`),
+    ...dataset.dossiers.flatMap((dossier) => dossier.people ?? []).map((person) => `dossier:${person.id}`)
+  ]);
+  const seenKeys = new Set();
+  const seenItems = new Set();
+  for (const photo of collection.photos) {
+    assert(!seenItems.has(photo.wikidata), `Duplicate player photo Wikidata item ${photo.wikidata}`);
+    seenItems.add(photo.wikidata);
+    assert(/^(CC BY|CC BY-SA|CC0|Public domain)/.test(photo.license), `Player photo ${photo.wikidata} is not freely licensed`);
+    assert(photo.author && photo.commons_url, `Player photo ${photo.wikidata} is missing attribution`);
+    await fs.access(path.join(paths.root, photo.src)).catch(() => {
+      throw new Error(`Player photo file is missing: ${photo.src}`);
+    });
+    for (const key of photo.entity_keys) {
+      assert(!seenKeys.has(key), `Player photo key ${key} is assigned to more than one image`);
+      assert(knownKeys.has(key), `Player photo key ${key} does not match a site record`);
+      seenKeys.add(key);
+    }
   }
 }
 
@@ -2150,13 +2214,15 @@ function validateOverseasTrainingPrograms(collection, dossiers, overseasHistory)
     "jianlibao-brazil",
     "olympic-stars-germany",
     "500-star-portugal",
-    "wanda-spain-plan"
+    "wanda-spain-plan",
+    "zhejiang-wenzhou-overseas-talent-base"
   ]);
   const allowedModels = new Set([
     "centralized-national-cohort",
     "national-team-preparation",
     "distributed-club-placement",
-    "elite-academy-placement"
+    "elite-academy-placement",
+    "provincial-overseas-base"
   ]);
   const dossierIds = new Set(dossiers.map((dossier) => dossier.id));
   const specialListIds = new Set(
@@ -2166,7 +2232,7 @@ function validateOverseasTrainingPrograms(collection, dossiers, overseasHistory)
   );
   const programIds = new Set();
 
-  assert(collection.programs.length === expectedPrograms.size, "Expected four overseas training programs");
+  assert(collection.programs.length === expectedPrograms.size, "Expected five overseas training programs");
   for (const program of collection.programs) {
     assert(expectedPrograms.has(program.id), `Unexpected overseas training program: ${program.id}`);
     assert(!programIds.has(program.id), `Duplicate overseas training program: ${program.id}`);
@@ -2198,6 +2264,7 @@ function validateOverseasTrainingPrograms(collection, dossiers, overseasHistory)
   assert(collection.programs.find((program) => program.id === "olympic-stars-germany")?.participant_scope.zh.includes("25/27"), "Olympic Stars must retain the 25/27 reporting conflict");
   assert(collection.programs.find((program) => program.id === "500-star-portugal")?.participant_scope.zh.includes("24 人"), "500 Stars must retain its 24-person launch scope");
   assert(collection.programs.find((program) => program.id === "wanda-spain-plan")?.participant_scope.zh.includes("第六批"), "Wanda must document the sixth-cohort boundary");
+  assert(collection.programs.find((program) => program.id === "zhejiang-wenzhou-overseas-talent-base")?.participant_scope.zh.includes("待核"), "Zhejiang base must flag its unverified poster targets");
 }
 
 function validatePlayerNames(player) {
@@ -4183,6 +4250,7 @@ export async function validateData(
     dataset.overseasHistory
   );
   validateEuropeTopLeaguesJapanKorea(dataset.europeTopLeaguesJapanKorea);
+  await validatePlayerPhotos(dataset.playerPhotos, dataset);
   validateWomenFootball(dataset.womenFootball);
   for (const edition of dataset.womenFootball?.u17_world_cup?.editions ?? []) {
     if (edition.date_range) {

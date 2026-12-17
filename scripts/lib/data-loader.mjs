@@ -341,6 +341,10 @@ export async function loadDataset() {
     path.join(paths.raw, "big-five-u19-appearances.json"),
     null
   );
+  const playerPhotos = await readOptionalJson(
+    path.join(paths.raw, "player-photos.json"),
+    { schema_version: 1, checked_at: null, photos: [] }
+  );
 
   return {
     players,
@@ -365,6 +369,7 @@ export async function loadDataset() {
     womenFootball,
     bigFiveDebutForecast,
     bigFiveU19Appearances,
+    playerPhotos,
     clubNameOverrides,
     tournamentNameOverrides,
     playerMarketValues,

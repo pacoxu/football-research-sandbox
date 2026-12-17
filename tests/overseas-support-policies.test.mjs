@@ -8,11 +8,19 @@ const history = JSON.parse(
 const collection = history.overseas_support_policies;
 const byId = Object.fromEntries(collection.policies.map((policy) => [policy.id, policy]));
 
-test("publishes the two current national overseas player support programs", () => {
-  assert.equal(collection.checked_at, "2026-09-02");
+test("publishes national programs and the Wenzhou municipal matching grant", () => {
+  assert.equal(collection.checked_at, "2026-12-17");
   assert.deepEqual(
     collection.policies.map((policy) => policy.id),
-    ["china-team-youth-inspirational-plan-2026", "future-star-overseas-youth-grant-2026"]
+    [
+      "china-team-youth-inspirational-plan-2026",
+      "future-star-overseas-youth-grant-2026",
+      "wenzhou-overseas-youth-talent-grant-2026"
+    ]
+  );
+  assert.deepEqual(
+    collection.policies.map((policy) => policy.scope_level),
+    ["national", "national", "municipal"]
   );
   assert.ok(collection.policies.every((policy) => policy.source_links.length > 0));
   assert.ok(collection.policies.every((policy) => /不是|不因|不等于/.test(policy.boundary_note.zh)));
@@ -44,6 +52,27 @@ test("retains the Future Star application window, annual tiers and eligible-cost
   assert.equal(policy.covered_costs.length, 3);
   assert.match(policy.target_scope.zh, /15—17 岁.*男女足球员/);
   assert.match(policy.application_note.zh, /唯一入口/);
+});
+
+test("keeps the Future Star public notice separate from signed agreements", () => {
+  const list = byId["future-star-overseas-youth-grant-2026"].recipient_list;
+  assert.equal(list.entries.length, 28);
+  assert.deepEqual(list.notice_period, { start: "2026-11-23", end: "2026-12-01" });
+  const byCountry = {};
+  for (const entry of list.entries) byCountry[entry.club_country] = (byCountry[entry.club_country] ?? 0) + 1;
+  assert.deepEqual(byCountry, { Serbia: 1, Spain: 20, Japan: 3, Italy: 3, Germany: 1 });
+  assert.match(byId["future-star-overseas-youth-grant-2026"].progress_note.zh, /不等于已经签约或到账/);
+});
+
+test("retains Wenzhou tiers, fund size and its three first recipients", () => {
+  const policy = byId["wenzhou-overseas-youth-talent-grant-2026"];
+  assert.deepEqual(
+    policy.support_items.map((item) => [item.id, item.amount_cny_min, item.amount_cny_max]),
+    [["category-a", 10000, 14000], ["category-b", 20000, 64000], ["category-c", 100000, 150000]]
+  );
+  assert.match(policy.funding_note.zh, /各捐 500 万元，共 2000 万元/);
+  assert.match(policy.application_note.zh, /何浩源.*蔡昀翼.*廖子恒/);
+  assert.match(policy.boundary_note.zh, /连续两个赛季无法获得正式出场机会将终止/);
 });
 
 test("separates club training compensation from player and family subsidies", () => {
