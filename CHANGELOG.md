@@ -4,6 +4,19 @@ All notable project data-model, generation, and documentation changes should be 
 
 This project tracks research data, so changelog entries should separate code changes, data-scope changes, major data additions, and corrections.
 
+## 2026-12-17 (Player photos, flags, Wikipedia-style layout and Zhejiang overseas plans)
+
+### Added
+
+- `data/raw/player-photos.json` and `assets/photos/`: 232 freely licensed Wikimedia Commons photos (CC0, public domain, CC BY, CC BY-SA). They cover 300 site records: 69 player-library entries, 100 overseas-history records, 41 Europe snapshot players, 34 U19 records, 34 dossier members, 14 MVP entries, 4 heritage and 4 naturalized players. `scripts/collect-player-photos.mjs` matches records to Wikidata by Transfermarkt ID, by name plus birth date, by name plus country and club, or by multi-script names plus country (ambiguous matches are skipped). It downloads 250 px thumbnails and keeps author, license and Commons file for each image. GFDL-only and non-free files are rejected. Records without a free photo show initials.
+- Player avatars on cards, tables, rankings and dossiers, plus a Wikipedia-style infobox image with author and license on player pages. A new "图片来源 / Photo credits" tab on `data.html` lists every photo's subject, Wikidata item, author, license and Commons file.
+- National flags from the MIT-licensed `flag-icons` project (`assets/flags/`), shown next to country names across the site. Chinese Taipei deliberately gets no flag; historical teams without a current flag show text only.
+- The Future Star (未来之星) 2026 recipient list (28 players, published 2026-11-22, notice period 2026-11-23 to 12-01). The 2026 Wenzhou municipal overseas youth talent grant (¥20M fund, A/B/C tiers, first three recipients on 2026-12-10). The Zhejiang/Wenzhou overseas talent base programme at Valencia, whose first phase opens in 2027 and has no published roster yet. Every support policy now carries `scope_level` (`national` / `municipal`).
+
+### Changed
+
+- Site-wide compact Wikipedia-style theme: white background, serif headings with rules, blue text navigation, wikitable-style tables, smaller cards and spacing, and a 14 px base font. The responsive layout was checked at 390 px with no horizontal overflow.
+
 ## 2026-12-13 (Spain youth development design)
 
 ### Added

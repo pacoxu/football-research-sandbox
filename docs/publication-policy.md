@@ -51,3 +51,11 @@ Pages 构建必须通过 `scripts/stage-pages.mjs` 建立 artifact，不得直�
 - 审计字段默认不公开；需要公开时必须说明用户价值、来源和隐私影响。
 - 修改 Pages artifact 内容时，必须运行 `npm test` 并检查 `tests/pages-publication.test.mjs`。
 - 仓库公开并不等于第三方数据可自由再授权；外部复用仍须遵守原始来源和平台条款。
+
+## 图片与国旗
+
+- 球员照片只收录 Wikimedia Commons 上 CC0、公有领域、CC BY 或 CC BY-SA 许可的文件；GFDL-only、非商用、无许可或来源不明的图片一律不收。新闻、俱乐部或社交媒体照片即使公开可见，也不下载到仓库。
+- `data/raw/player-photos.json` 每张图片必须保存 `author`、`license`、`license_url`、`commons_url` 和 Wikidata 条目。头像悬停显示作者与许可，球员详情页信息框显示完整署名，`data.html` 的“图片来源”页列出全部图片；不得删除署名。
+- 仓库的 LICENSE 不覆盖 `assets/photos/` 中的图片，复用须遵守各文件原许可（CC BY-SA 要求相同方式共享）。
+- 国旗来自 MIT 许可的 `flag-icons`，许可文本保存在 `assets/flags/LICENSE`。中华台北不显示旗帜，已解散或战时队伍只显示文字。
+- 没有自由许可照片的球员显示姓名首字占位，不用相似人物或 AI 生成图片代替。

@@ -1,0 +1,4283 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-17",
+  "source": "Wikidata P18 → Wikimedia Commons",
+  "scope_note": {
+    "zh": "仅收录 Wikimedia Commons 上可自由使用（CC BY / CC BY-SA / CC0 / 公有领域）的球员照片；身份须经 Transfermarkt ID、出生日期或俱乐部/多文字姓名交叉确认。缩略图保存在本站以便国内访问，作者与许可证随图标注。无自由授权照片的球员显示姓名缩写占位。",
+    "en": "Only freely licensed (CC BY, CC BY-SA, CC0 or public domain) Wikimedia Commons portraits are included, and identity must be confirmed by Transfermarkt ID, birth date or club/multi-script name evidence. Thumbnails are hosted locally for mainland access and keep author and licence attribution. Players without a free image show an initials placeholder."
+  },
+  "photos": [
+    {
+      "wikidata": "Q50603",
+      "subject": "Park Ji-sung / 朴智星",
+      "commons_file": "File:Park Ji-sung G20 Seoul Summit Ambassador (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Park_Ji-sung_G20_Seoul_Summit_Ambassador_(cropped).jpg",
+      "src": "assets/photos/Q50603.jpg",
+      "width": 250,
+      "height": 358,
+      "author": "Korea.net / Korean Culture and Information Service",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "match_methods": [
+        "name-country-and-club",
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "history:park-ji-sung-premier-league-2005",
+        "mvp:park-ji-sung"
+      ]
+    },
+    {
+      "wikidata": "Q61886",
+      "subject": "Takashi Inui / 乾贵士",
+      "commons_file": "File:Takashi Inui IAA September 2013.JPG",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Takashi_Inui_IAA_September_2013.JPG",
+      "src": "assets/photos/Q61886.jpg",
+      "width": 250,
+      "height": 329,
+      "author": "Felix König",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:takashi-inui-big-five-2011"
+      ]
+    },
+    {
+      "wikidata": "Q128725",
+      "subject": "Hidetoshi Nakata / 中田英寿",
+      "commons_file": "File:Hidetoshi Nakata in Okinawa (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Hidetoshi_Nakata_in_Okinawa_(cropped).jpg",
+      "src": "assets/photos/Q128725.jpg",
+      "width": 250,
+      "height": 375,
+      "author": "norio nakayama",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:hidetoshi-nakata-serie-a-1998"
+      ]
+    },
+    {
+      "wikidata": "Q133903",
+      "subject": "Virgil van Dijk / 范戴克",
+      "commons_file": "File:20160604 AUT NED 8876 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:20160604_AUT_NED_8876_(cropped).jpg",
+      "src": "assets/photos/Q133903.jpg",
+      "width": 250,
+      "height": 303,
+      "author": "Ailura",
+      "license": "CC BY-SA 3.0 at",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "heritage:virgil-van-dijk"
+      ]
+    },
+    {
+      "wikidata": "Q154708",
+      "subject": "Shinji Kagawa / 香川真司",
+      "commons_file": "File:Shinji Kagawa 2018 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Shinji_Kagawa_2018_(cropped).jpg",
+      "src": "assets/photos/Q154708.jpg",
+      "width": 250,
+      "height": 374,
+      "author": "Кагава Синдзи",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "match_methods": [
+        "multi-script-name-and-country",
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "history:shinji-kagawa-dortmund-2010",
+        "mvp:shinji-kagawa"
+      ]
+    },
+    {
+      "wikidata": "Q164676",
+      "subject": "Makoto Hasebe / 长谷部诚",
+      "commons_file": "File:2022128173751 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0713 - AK8I7448 (Makoto Hasebe cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:2022128173751_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_M%C3%B6nchengladbach_-_Sven_-_1D_X_MK_II_-_0713_-_AK8I7448_(Makoto_Hasebe_cropped).jpg",
+      "src": "assets/photos/Q164676.jpg",
+      "width": 250,
+      "height": 333,
+      "author": "Sven Mandel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:makoto-hasebe-bundesliga-2007"
+      ]
+    },
+    {
+      "wikidata": "Q195620",
+      "subject": "Yuya Osako / 大迫勇也",
+      "commons_file": "File:Yuya Osako 20140804.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Yuya_Osako_20140804.jpg",
+      "src": "assets/photos/Q195620.jpg",
+      "width": 250,
+      "height": 432,
+      "author": "schemen",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:yuya-osako-bundesliga-2014"
+      ]
+    },
+    {
+      "wikidata": "Q197665",
+      "subject": "Zheng Zhi / 郑智",
+      "commons_file": "File:Zheng Zhi.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Zheng_Zhi.jpg",
+      "src": "assets/photos/Q197665.jpg",
+      "width": 250,
+      "height": 334,
+      "author": "Alexchen4836",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:zheng-zhi-charlton-celtic-2007"
+      ]
+    },
+    {
+      "wikidata": "Q197976",
+      "subject": "Zhou Haibin / 周海滨",
+      "commons_file": "File:Zhou Haibin.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Zhou_Haibin.jpg",
+      "src": "assets/photos/Q197976.jpg",
+      "width": 250,
+      "height": 422,
+      "author": "Asaikana",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "dossier:luneng-football-school-周海滨"
+      ]
+    },
+    {
+      "wikidata": "Q202054",
+      "subject": "Keisuke Honda / 本田圭佑",
+      "commons_file": "File:Keisuke Honda 2018 (cropped) (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Keisuke_Honda_2018_(cropped)_(cropped).jpg",
+      "src": "assets/photos/Q202054.jpg",
+      "width": 250,
+      "height": 375,
+      "author": "Светлана Бекетова",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "match_methods": [
+        "name-country-and-club",
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "history:keisuke-honda-serie-a-2014",
+        "mvp:keisuke-honda"
+      ]
+    },
+    {
+      "wikidata": "Q248141",
+      "subject": "Maya Yoshida / 吉田麻也",
+      "commons_file": "File:Maya Yoshida along with Japan National Football Team at the Kantei.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Maya_Yoshida_along_with_Japan_National_Football_Team_at_the_Kantei.jpg",
+      "src": "assets/photos/Q248141.jpg",
+      "width": 250,
+      "height": 334,
+      "author": "内閣官房内閣広報室",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:maya-yoshida-big-five-2012"
+      ]
+    },
+    {
+      "wikidata": "Q310607",
+      "subject": "Atsuto Uchida / 内田笃人",
+      "commons_file": "File:Uchida Schalke 2015.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Uchida_Schalke_2015.jpg",
+      "src": "assets/photos/Q310607.jpg",
+      "width": 250,
+      "height": 354,
+      "author": "Daniel Kraski",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:atsuto-uchida-bundesliga-2010"
+      ]
+    },
+    {
+      "wikidata": "Q310612",
+      "subject": "Shinji Okazaki / 冈崎慎司",
+      "commons_file": "File:Shinji okazaki.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Shinji_okazaki.jpg",
+      "src": "assets/photos/Q310612.jpg",
+      "width": 250,
+      "height": 308,
+      "author": "jeollo von https://www.vfb-exklusiv.de",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:shinji-okazaki-leicester-2015"
+      ]
+    },
+    {
+      "wikidata": "Q310971",
+      "subject": "Cha Du-ri / 车杜里",
+      "commons_file": "File:Cha Du-Ri - celtic.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Cha_Du-Ri_-_celtic.jpg",
+      "src": "assets/photos/Q310971.jpg",
+      "width": 250,
+      "height": 349,
+      "author": "Alasdair Middleton from Rothesay, Scotland",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:cha-du-ri-bundesliga-2002"
+      ]
+    },
+    {
+      "wikidata": "Q311046",
+      "subject": "Aron Winter / 阿隆·温特",
+      "commons_file": "File:Aron Winter.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Aron_Winter.jpg",
+      "src": "assets/photos/Q311046.jpg",
+      "width": 250,
+      "height": 292,
+      "author": "Новикова Юлия",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "heritage:aron-winter"
+      ]
+    },
+    {
+      "wikidata": "Q312512",
+      "subject": "Lee Young-pyo / 李荣杓",
+      "commons_file": "File:Leeyoungpyo.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Leeyoungpyo.jpg",
+      "src": "assets/photos/Q312512.jpg",
+      "width": 250,
+      "height": 346,
+      "author": "Lord Bob",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:lee-young-pyo-premier-league-2005"
+      ]
+    },
+    {
+      "wikidata": "Q313083",
+      "subject": "Ki Sung-yueng / 寄诚庸",
+      "commons_file": "File:240609 FC 서울 팬사인회 (기성용).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:240609_FC_%EC%84%9C%EC%9A%B8_%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C_(%EA%B8%B0%EC%84%B1%EC%9A%A9).jpg",
+      "src": "assets/photos/Q313083.jpg",
+      "width": 250,
+      "height": 313,
+      "author": "Explicit",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:ki-sung-yueng-premier-league-2012"
+      ]
+    },
+    {
+      "wikidata": "Q313968",
+      "subject": "Ahn Jung-hwan / 安贞焕",
+      "commons_file": "File:Ahn Jung-hwan in November 2021.png",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Ahn_Jung-hwan_in_November_2021.png",
+      "src": "assets/photos/Q313968.png",
+      "width": 250,
+      "height": 350,
+      "author": "안정환 19",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:ahn-jung-hwan-big-five-2000"
+      ]
+    },
+    {
+      "wikidata": "Q315305",
+      "subject": "Dong Fangzhuo / 董方卓",
+      "commons_file": "File:Dong Fangzhuo In Hunan Billows (cropped).JPG",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Dong_Fangzhuo_In_Hunan_Billows_(cropped).JPG",
+      "src": "assets/photos/Q315305.jpg",
+      "width": 250,
+      "height": 334,
+      "author": "符环宇",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:dong-fangzhuo-europe-2003"
+      ]
+    },
+    {
+      "wikidata": "Q331938",
+      "subject": "Daisuke Matsui / 松井大辅",
+      "commons_file": "File:T.mitsui-slavia.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:T.mitsui-slavia.jpg",
+      "src": "assets/photos/Q331938.jpg",
+      "width": 250,
+      "height": 381,
+      "author": "Biser Todorov",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:daisuke-matsui-ligue-1-2004"
+      ]
+    },
+    {
+      "wikidata": "Q331975",
+      "subject": "Naohiro Takahara / 高原直泰",
+      "commons_file": "File:Takahara Naohiro, Omiya vs Shimizu 2012 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Takahara_Naohiro,_Omiya_vs_Shimizu_2012_(cropped).jpg",
+      "src": "assets/photos/Q331975.jpg",
+      "width": 250,
+      "height": 440,
+      "author": "norio nakayama",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:naohiro-takahara-bundesliga-2003"
+      ]
+    },
+    {
+      "wikidata": "Q346751",
+      "subject": "Cha Bum-kun / 车范根",
+      "commons_file": "File:Cha Bum Kun.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Cha_Bum_Kun.jpg",
+      "src": "assets/photos/Q346751.jpg",
+      "width": 250,
+      "height": 410,
+      "author": "Nationaal Archief, Den Haag, Rijksfotoarchief: Fotocollectie Algemeen Nederlands Fotopersbureau (ANEFO), 1945-1989 - negatiefstroken zwart/wit, nummer toegang 2.24.01.05, bestanddeelnummer 930-5808",
+      "license": "CC BY-SA 3.0 nl",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:cha-bum-kun-bundesliga-1979"
+      ]
+    },
+    {
+      "wikidata": "Q348543",
+      "subject": "Koo Ja-cheol / 具滋哲",
+      "commons_file": "File:2012.8.16 공군, 구자철 선수 홍보대사로 위촉 Rep.of Korea Airforce (7799743422).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:2012.8.16_%EA%B3%B5%EA%B5%B0,_%EA%B5%AC%EC%9E%90%EC%B2%A0_%EC%84%A0%EC%88%98_%ED%99%8D%EB%B3%B4%EB%8C%80%EC%82%AC%EB%A1%9C_%EC%9C%84%EC%B4%89_Rep.of_Korea_Airforce_(7799743422).jpg",
+      "src": "assets/photos/Q348543.jpg",
+      "width": 250,
+      "height": 319,
+      "author": "대한민국 국군 Republic of Korea Armed Forces",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:koo-ja-cheol-bundesliga-2011"
+      ]
+    },
+    {
+      "wikidata": "Q371788",
+      "subject": "Ji Dong-won / 池东沅",
+      "commons_file": "File:지동원의 FC서울 입단 첫 인터뷰.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:%EC%A7%80%EB%8F%99%EC%9B%90%EC%9D%98_FC%EC%84%9C%EC%9A%B8_%EC%9E%85%EB%8B%A8_%EC%B2%AB_%EC%9D%B8%ED%84%B0%EB%B7%B0.jpg",
+      "src": "assets/photos/Q371788.jpg",
+      "width": 250,
+      "height": 333,
+      "author": "FC SEOUL",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:ji-dong-won-big-five-2011"
+      ]
+    },
+    {
+      "wikidata": "Q375487",
+      "subject": "Sun Jihai / 孙继海",
+      "commons_file": "File:SunJihai.JPG",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:SunJihai.JPG",
+      "src": "assets/photos/Q375487.jpg",
+      "width": 250,
+      "height": 569,
+      "author": "Agnieszka Mieszczak",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:sun-jihai-manchester-city-2002"
+      ]
+    },
+    {
+      "wikidata": "Q439722",
+      "subject": "Son Heung-min / 孙兴慜",
+      "commons_file": "File:Son Heung-min NYCFC v LAFC 17 October 2026-057.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Son_Heung-min_NYCFC_v_LAFC_17_October_2026-057.jpg",
+      "src": "assets/photos/Q439722.jpg",
+      "width": 250,
+      "height": 375,
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "multi-script-name-and-country",
+        "name-country-and-club",
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "history:son-heung-min-big-five-2010",
+        "history:son-heung-min-lafc-2025",
+        "mvp:son-heung-min"
+      ]
+    },
+    {
+      "wikidata": "Q461284",
+      "subject": "Li Weifeng / 李玮锋",
+      "commons_file": "File:Li Weifeng.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Li_Weifeng.jpg",
+      "src": "assets/photos/Q461284.jpg",
+      "width": 250,
+      "height": 762,
+      "author": "신유식",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:li-weifeng-everton-2002"
+      ]
+    },
+    {
+      "wikidata": "Q482992",
+      "subject": "Shao Jiayi / 邵佳一",
+      "commons_file": "File:FileJiayi Shao 2011 2.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:FileJiayi_Shao_2011_2.jpg",
+      "src": "assets/photos/Q482992.jpg",
+      "width": 250,
+      "height": 375,
+      "author": "xtranews.de",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:shao-jiayi-bundesliga-2002"
+      ]
+    },
+    {
+      "wikidata": "Q486701",
+      "subject": "Feng Xiaoting / 冯潇霆",
+      "commons_file": "File:Feng Xiaoting.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Feng_Xiaoting.jpg",
+      "src": "assets/photos/Q486701.jpg",
+      "width": 250,
+      "height": 481,
+      "author": "Вячеслав Евдокимов",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "dossier:olympic-stars-germany-冯潇霆"
+      ]
+    },
+    {
+      "wikidata": "Q558820",
+      "subject": "Gotoku Sakai / 酒井高德",
+      "commons_file": "File:Gotoku Sakai 2018.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Gotoku_Sakai_2018.jpg",
+      "src": "assets/photos/Q558820.jpg",
+      "width": 250,
+      "height": 371,
+      "author": "Светлана Бекетова",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:gotoku-sakai-bundesliga-2012"
+      ]
+    },
+    {
+      "wikidata": "Q558887",
+      "subject": "Hiroki Sakai / 酒井宏树",
+      "commons_file": "File:Hiroki Sakai.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Hiroki_Sakai.jpg",
+      "src": "assets/photos/Q558887.jpg",
+      "width": 250,
+      "height": 374,
+      "author": "Светлана Бекетова",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:hiroki-sakai-big-five-2012"
+      ]
+    },
+    {
+      "wikidata": "Q558944",
+      "subject": "Yasuhiko Okudera / 奥寺康彦",
+      "commons_file": "File:Yasuhiko Okudera.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Yasuhiko_Okudera.jpg",
+      "src": "assets/photos/Q558944.jpg",
+      "width": 250,
+      "height": 252,
+      "author": "https://www.youtube.com/channel/UCGT8-m8F4ymUUS8eRrwqlBg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:yasuhiko-okudera-bundesliga-1977"
+      ]
+    },
+    {
+      "wikidata": "Q562226",
+      "subject": "Sun Xiang / 孙祥",
+      "commons_file": "File:Xiangsun.JPG",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Xiangsun.JPG",
+      "src": "assets/photos/Q562226.jpg",
+      "width": 250,
+      "height": 188,
+      "author": "TFC2006",
+      "license": "Public domain",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:sun-xiang-psv-austria-wien-2007"
+      ]
+    },
+    {
+      "wikidata": "Q703003",
+      "subject": "Li Jinyu / 李金羽",
+      "commons_file": "File:Li Jinyu.JPG",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Li_Jinyu.JPG",
+      "src": "assets/photos/Q703003.jpg",
+      "width": 250,
+      "height": 334,
+      "author": "Alexchen4836",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "history:li-jinyu-nancy-1998"
+      ]
+    },
+    {
+      "wikidata": "Q703418",
+      "subject": "Zhang Shuo / 张烁",
+      "commons_file": "File:Zhang Shuo.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Zhang_Shuo.jpg",
+      "src": "assets/photos/Q703418.jpg",
+      "width": 250,
+      "height": 375,
+      "author": "https://www.flickr.com/photos/petenowakowski/",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "match_methods": [
+        "multi-script-name-and-country",
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:zhang-shuo-newcastle-jets-2010",
+        "history:zhang-shuo-persik-2010"
+      ]
+    },
+    {
+      "wikidata": "Q704325",
+      "subject": "Wang Gang / 王刚",
+      "commons_file": "File:Wang Gang September 2019.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Wang_Gang_September_2019.jpg",
+      "src": "assets/photos/Q704325.jpg",
+      "width": 250,
+      "height": 337,
+      "author": "China News Service",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:wang-gang-portugal-2009"
+      ]
+    },
+    {
+      "wikidata": "Q704545",
+      "subject": "Zhang Linpeng / 张琳芃",
+      "commons_file": "File:Zhang Linpeng.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Zhang_Linpeng.jpg",
+      "src": "assets/photos/Q704545.jpg",
+      "width": 250,
+      "height": 333,
+      "author": "No machine-readable author provided. Alexchen4836 assumed (based on copyright claims).",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "dossier:genbao-football-base-张琳芃"
+      ]
+    },
+    {
+      "wikidata": "Q706255",
+      "subject": "Wang Dalei / 王大雷",
+      "commons_file": "File:Wang Dalei.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Wang_Dalei.jpg",
+      "src": "assets/photos/Q706255.jpg",
+      "width": 250,
+      "height": 350,
+      "author": "Mr.Drax",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "dossier:olympic-stars-germany-王大雷",
+        "history:wang-dalei-inter-2006-trial"
+      ]
+    },
+    {
+      "wikidata": "Q711270",
+      "subject": "Zhang Chengdong / 张呈栋",
+      "commons_file": "File:张呈栋.png",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:%E5%BC%A0%E5%91%88%E6%A0%8B.png",
+      "src": "assets/photos/Q711270.png",
+      "width": 250,
+      "height": 510,
+      "author": "鱼头炮",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:zhang-chengdong-portugal-germany-2009",
+        "history:zhang-chengdong-rayo-2015"
+      ]
+    },
+    {
+      "wikidata": "Q712684",
+      "subject": "Chen Zhizhao / 陈志钊",
+      "commons_file": "File:Zizao2013.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Zizao2013.jpg",
+      "src": "assets/photos/Q712684.jpg",
+      "width": 250,
+      "height": 367,
+      "author": "Ministério da Saúde",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:chen-zhizhao-corinthians-2012"
+      ]
+    },
+    {
+      "wikidata": "Q717212",
+      "subject": "Zheng Zheng / 郑铮",
+      "commons_file": "File:Zheng Zheng 2024-08-13.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Zheng_Zheng_2024-08-13.jpg",
+      "src": "assets/photos/Q717212.jpg",
+      "width": 250,
+      "height": 333,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "dossier:luneng-football-school-郑铮"
+      ]
+    },
+    {
+      "wikidata": "Q776878",
+      "subject": "Takumi Minamino / 南野拓实",
+      "commons_file": "File:Minamino asse asm 2425.png",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Minamino_asse_asm_2425.png",
+      "src": "assets/photos/Q776878.png",
+      "width": 250,
+      "height": 305,
+      "author": "Paté kroute",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-country-and-club",
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "europe:jp-takumi-minamino-monaco-2026",
+        "history:takumi-minamino-big-five-2019",
+        "history:takumi-minamino-monaco-2026",
+        "mvp:takumi-minamino"
+      ]
+    },
+    {
+      "wikidata": "Q982163",
+      "subject": "Genki Haraguchi / 原口元气",
+      "commons_file": "File:Genki Haraguchi Japan 2018.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Genki_Haraguchi_Japan_2018.jpg",
+      "src": "assets/photos/Q982163.jpg",
+      "width": 250,
+      "height": 417,
+      "author": "Endoyatto",
+      "license": "Public domain",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "history:genki-haraguchi-bundesliga-2014"
+      ]
+    },
+    {
+      "wikidata": "Q1255421",
+      "subject": "Tscheu La Ling / 林球立",
+      "commons_file": "File:Aanvaller Tscheu-la Ling, Bestanddeelnr 928-0507.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Aanvaller_Tscheu-la_Ling,_Bestanddeelnr_928-0507.jpg",
+      "src": "assets/photos/Q1255421.jpg",
+      "width": 250,
+      "height": 378,
+      "author": "Anefo",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "heritage:tscheu-la-ling"
+      ]
+    },
+    {
+      "wikidata": "Q1318216",
+      "subject": "Yang Xu / 杨旭",
+      "commons_file": "File:Yang Xu 2019.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Yang_Xu_2019.jpg",
+      "src": "assets/photos/Q1318216.jpg",
+      "width": 250,
+      "height": 348,
+      "author": "中国新闻社",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "dossier:olympic-stars-germany-杨旭"
+      ]
+    },
+    {
+      "wikidata": "Q1367404",
+      "subject": "Zhao Xuri / 赵旭日",
+      "commons_file": "File:Zhao Xuri.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Zhao_Xuri.jpg",
+      "src": "assets/photos/Q1367404.jpg",
+      "width": 250,
+      "height": 248,
+      "author": "Doha Stadium Plus Qatar",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "dossier:olympic-stars-germany-赵旭日"
+      ]
+    },
+    {
+      "wikidata": "Q2011456",
+      "subject": "Gaku Shibasaki / 柴崎岳",
+      "commons_file": "File:Gaku Shibasaki.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Gaku_Shibasaki.jpg",
+      "src": "assets/photos/Q2011456.jpg",
+      "width": 250,
+      "height": 510,
+      "author": "Светлана Бекетова",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:gaku-shibasaki-laliga-2017"
+      ]
+    },
+    {
+      "wikidata": "Q2731855",
+      "subject": "Ma Mingyu / 马明宇",
+      "commons_file": "File:马明宇说中国足球要直面批评.png",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:%E9%A9%AC%E6%98%8E%E5%AE%87%E8%AF%B4%E4%B8%AD%E5%9B%BD%E8%B6%B3%E7%90%83%E8%A6%81%E7%9B%B4%E9%9D%A2%E6%89%B9%E8%AF%84.png",
+      "src": "assets/photos/Q2731855.png",
+      "width": 250,
+      "height": 219,
+      "author": "中国新闻网",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:ma-mingyu-perugia-1999"
+      ]
+    },
+    {
+      "wikidata": "Q4468223",
+      "subject": "Wu Lei / 武磊",
+      "commons_file": "File:Wu Lei 20191101 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Wu_Lei_20191101_(cropped).jpg",
+      "src": "assets/photos/Q4468223.jpg",
+      "width": 250,
+      "height": 333,
+      "author": "El Loko Foto",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-country-and-club",
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "dossier:genbao-football-base-武磊",
+        "history:wu-lei-espanyol-2019",
+        "mvp:wu-lei"
+      ]
+    },
+    {
+      "wikidata": "Q5019063",
+      "subject": "Yan Junling / 颜骏凌",
+      "commons_file": "File:Yan Junling 2026.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Yan_Junling_2026.jpg",
+      "src": "assets/photos/Q5019063.jpg",
+      "width": 250,
+      "height": 333,
+      "author": "中国新闻社",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "dossier:genbao-football-base-颜骏凌"
+      ]
+    },
+    {
+      "wikidata": "Q5103896",
+      "subject": "Wang Shenchao / 王燊超",
+      "commons_file": "File:Wang Shenchao 2025-05-01 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Wang_Shenchao_2025-05-01_(cropped).jpg",
+      "src": "assets/photos/Q5103896.jpg",
+      "width": 250,
+      "height": 583,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "dossier:genbao-football-base-王燊超"
+      ]
+    },
+    {
+      "wikidata": "Q6196237",
+      "subject": "Qin Sheng / 秦升",
+      "commons_file": "File:Qin Sheng.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Qin_Sheng.jpg",
+      "src": "assets/photos/Q6196237.jpg",
+      "width": 250,
+      "height": 393,
+      "author": "Asaikana",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "dossier:olympic-stars-germany-秦升"
+      ]
+    },
+    {
+      "wikidata": "Q6653433",
+      "subject": "Liu Binbin / 刘彬彬",
+      "commons_file": "File:Liu Binbin 2024-08-13 (2) (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Liu_Binbin_2024-08-13_(2)_(cropped).jpg",
+      "src": "assets/photos/Q6653433.jpg",
+      "width": 250,
+      "height": 348,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "dossier:luneng-football-school-刘彬彬"
+      ]
+    },
+    {
+      "wikidata": "Q6673291",
+      "subject": "Long Tan / 谭龙",
+      "commons_file": "File:Long tan.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Long_tan.jpg",
+      "src": "assets/photos/Q6673291.jpg",
+      "width": 250,
+      "height": 375,
+      "author": "wwongbc / Wilson Wong",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:tan-long-north-america-2010"
+      ]
+    },
+    {
+      "wikidata": "Q7375704",
+      "subject": "Ruan Yang / 阮杨",
+      "commons_file": "File:Ruan Yang 2025-05-11 (2) (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Ruan_Yang_2025-05-11_(2)_(cropped).jpg",
+      "src": "assets/photos/Q7375704.jpg",
+      "width": 250,
+      "height": 380,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "dossier:500-star-portugal-阮杨"
+      ]
+    },
+    {
+      "wikidata": "Q8038988",
+      "subject": "Wu Xi / 吴曦",
+      "commons_file": "File:Wu Xi (footballer) September 2019.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Wu_Xi_(footballer)_September_2019.jpg",
+      "src": "assets/photos/Q8038988.jpg",
+      "width": 250,
+      "height": 463,
+      "author": "China News Service",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:cn-wu-xi-1989"
+      ]
+    },
+    {
+      "wikidata": "Q8070154",
+      "subject": "Zhang Chi / 张弛",
+      "commons_file": "File:Zhang Chi 2024-08-13 (4) (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Zhang_Chi_2024-08-13_(4)_(cropped).jpg",
+      "src": "assets/photos/Q8070154.jpg",
+      "width": 250,
+      "height": 381,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "dossier:luneng-football-school-张弛"
+      ]
+    },
+    {
+      "wikidata": "Q8070550",
+      "subject": "Zhao Mingjian / 赵明剑",
+      "commons_file": "File:Zhao Mingjian, Palmeiras x Shandong Luneng 2015 (16798396401) (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Zhao_Mingjian,_Palmeiras_x_Shandong_Luneng_2015_(16798396401)_(cropped).jpg",
+      "src": "assets/photos/Q8070550.jpg",
+      "width": 250,
+      "height": 374,
+      "author": "Roberto Sabino from Campinas SP, Brasil",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "dossier:olympic-stars-germany-赵明剑"
+      ]
+    },
+    {
+      "wikidata": "Q8980792",
+      "subject": "Liu Jianye / 刘建业",
+      "commons_file": "File:Liu Jianye.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Liu_Jianye.jpg",
+      "src": "assets/photos/Q8980792.jpg",
+      "width": 250,
+      "height": 557,
+      "author": "Doha Stadium Plus Qatar",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "dossier:olympic-stars-germany-刘建业"
+      ]
+    },
+    {
+      "wikidata": "Q10526787",
+      "subject": "Wataru Endo / 远藤航",
+      "commons_file": "File:Wataru Endo at Iran-Japan pre-match conference.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Wataru_Endo_at_Iran-Japan_pre-match_conference.jpg",
+      "src": "assets/photos/Q10526787.jpg",
+      "width": 250,
+      "height": 330,
+      "author": "Hadi Abyar",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "europe:jp-wataru-endo-liverpool-2026",
+        "history:wataru-endo-liverpool-2025"
+      ]
+    },
+    {
+      "wikidata": "Q10860948",
+      "subject": "Nikki Havenaar / 尼基·哈夫纳",
+      "commons_file": "File:FC Liefering gegen SV Ried (2023-08-25) 43 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_SV_Ried_(2023-08-25)_43_(cropped).jpg",
+      "src": "assets/photos/Q10860948.jpg",
+      "width": 250,
+      "height": 481,
+      "author": "Werner100359",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "europe:jp-nikki-havenaar-union-sg-2026"
+      ]
+    },
+    {
+      "wikidata": "Q11557367",
+      "subject": "Takuma Asano / 浅野拓磨",
+      "commons_file": "File:Takuma Asano.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Takuma_Asano.jpg",
+      "src": "assets/photos/Q11557367.jpg",
+      "width": 250,
+      "height": 312,
+      "author": "Jeollo von http://www.vfb-exklusiv.de",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:takuma-asano-mallorca-2025"
+      ]
+    },
+    {
+      "wikidata": "Q12597820",
+      "subject": "Paik Seung-ho / 白昇浩",
+      "commons_file": "File:190608 오픈 트레이닝 데이 백승호 1.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:190608_%EC%98%A4%ED%94%88_%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8B%9D_%EB%8D%B0%EC%9D%B4_%EB%B0%B1%EC%8A%B9%ED%98%B8_1.jpg",
+      "src": "assets/photos/Q12597820.jpg",
+      "width": 250,
+      "height": 350,
+      "author": "Nori Picture",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:paik-seung-ho-birmingham-2025"
+      ]
+    },
+    {
+      "wikidata": "Q14633770",
+      "subject": "Li Yuanyi / 李源一",
+      "commons_file": "File:李源一.png",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:%E6%9D%8E%E6%BA%90%E4%B8%80.png",
+      "src": "assets/photos/Q14633770.png",
+      "width": 250,
+      "height": 569,
+      "author": "鱼头炮",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "dossier:500-star-portugal-李源一"
+      ]
+    },
+    {
+      "wikidata": "Q15895665",
+      "subject": "Tyias Browning / 蒋光太",
+      "commons_file": "File:Tyias Browning 2014.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Tyias_Browning_2014.jpg",
+      "src": "assets/photos/Q15895665.jpg",
+      "width": 250,
+      "height": 456,
+      "author": "Федченко Владислав",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:jiang-guangtai-everton-2014",
+        "naturalized:jiang-guangtai-tyias-browning"
+      ]
+    },
+    {
+      "wikidata": "Q15964397",
+      "subject": "Sérgio Antônio Soler de Oliveira Júnior / 塞尔吉尼奥",
+      "commons_file": "File:Serginho 2025-06-06 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Serginho_2025-06-06_(cropped).jpg",
+      "src": "assets/photos/Q15964397.jpg",
+      "width": 250,
+      "height": 334,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "naturalized:serginho-sergio-antonio"
+      ]
+    },
+    {
+      "wikidata": "Q16174734",
+      "subject": "Lee Kang-in / 李刚仁",
+      "commons_file": "File:Lee Kang-in - 2022 (52551771501) (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Lee_Kang-in_-_2022_(52551771501)_(cropped).jpg",
+      "src": "assets/photos/Q16174734.jpg",
+      "width": 250,
+      "height": 375,
+      "author": "Republic of Korea from Seoul, Republic of Korea",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "match_methods": [
+        "multi-script-name-and-country",
+        "name-country-and-club",
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "europe:kr-lee-kang-in-atletico-2026",
+        "history:lee-kang-in-atletico-2026",
+        "history:lee-kang-in-mallorca-2021",
+        "history:lee-kang-in-psg-2025",
+        "mvp:lee-kang-in"
+      ]
+    },
+    {
+      "wikidata": "Q16234741",
+      "subject": "Lee Jae-sung / 李在城",
+      "commons_file": "File:이재성 (축구 선수).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:%EC%9D%B4%EC%9E%AC%EC%84%B1_(%EC%B6%95%EA%B5%AC_%EC%84%A0%EC%88%98).jpg",
+      "src": "assets/photos/Q16234741.jpg",
+      "width": 250,
+      "height": 233,
+      "author": "GOAL TV",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "europe:kr-lee-jae-sung-mainz-2026",
+        "history:lee-jae-sung-bundesliga-2018",
+        "history:lee-jae-sung-mainz-2026"
+      ]
+    },
+    {
+      "wikidata": "Q16235588",
+      "subject": "Luo Jing / 罗竞",
+      "commons_file": "File:Luo Jing 2025-05-11 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Luo_Jing_2025-05-11_(cropped).jpg",
+      "src": "assets/photos/Q16235588.jpg",
+      "width": 250,
+      "height": 345,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "dossier:500-star-portugal-罗竞"
+      ]
+    },
+    {
+      "wikidata": "Q16337465",
+      "subject": "Fernando Henrique da Conceição / 费南多",
+      "commons_file": "File:Fernando Henrique da Conceição.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Fernando_Henrique_da_Concei%C3%A7%C3%A3o.jpg",
+      "src": "assets/photos/Q16337465.jpg",
+      "width": 250,
+      "height": 270,
+      "author": "中国新闻社",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "naturalized:fei-nanduo-fernandinho"
+      ]
+    },
+    {
+      "wikidata": "Q16685375",
+      "subject": "John Hou Sæter / 侯永永",
+      "commons_file": "File:John Hou Sæter 2025-05-11 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:John_Hou_S%C3%A6ter_2025-05-11_(cropped).jpg",
+      "src": "assets/photos/Q16685375.jpg",
+      "width": 250,
+      "height": 317,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "naturalized:hou-yongyong-john-hou-saeter"
+      ]
+    },
+    {
+      "wikidata": "Q17160970",
+      "subject": "Shogo Taniguchi / 谷口彰悟",
+      "commons_file": "File:Shogo Taniguchi.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Shogo_Taniguchi.jpg",
+      "src": "assets/photos/Q17160970.jpg",
+      "width": 250,
+      "height": 276,
+      "author": "Whispered11",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "europe:jp-shogo-taniguchi-stvv-2026"
+      ]
+    },
+    {
+      "wikidata": "Q17489721",
+      "subject": "Liu Yiming / 刘奕鸣",
+      "commons_file": "File:Liu Yiming, China - Iran, AFC Asian Cup 2019 08 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Liu_Yiming,_China_-_Iran,_AFC_Asian_Cup_2019_08_(cropped).jpg",
+      "src": "assets/photos/Q17489721.jpg",
+      "width": 250,
+      "height": 390,
+      "author": "Parto Joghataee",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "dossier:500-star-portugal-刘奕鸣"
+      ]
+    },
+    {
+      "wikidata": "Q18123811",
+      "subject": "Shihao Wei / 韦世豪",
+      "commons_file": "File:251104 FC 서울 vs 청두 룽청 (Wei Shihao) 2.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:251104_FC_%EC%84%9C%EC%9A%B8_vs_%EC%B2%AD%EB%91%90_%EB%A3%BD%EC%B2%AD_(Wei_Shihao)_2.jpg",
+      "src": "assets/photos/Q18123811.jpg",
+      "width": 250,
+      "height": 313,
+      "author": "Explicit",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:cn-wei-shihao-1995"
+      ]
+    },
+    {
+      "wikidata": "Q18551518",
+      "subject": "Hwang Hee-chan / 黄喜灿",
+      "commons_file": "File:240622 황희찬 풋볼 페스티벌.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:240622_%ED%99%A9%ED%9D%AC%EC%B0%AC_%ED%92%8B%EB%B3%BC_%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C.jpg",
+      "src": "assets/photos/Q18551518.jpg",
+      "width": 250,
+      "height": 313,
+      "author": "Explicit",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "multi-script-name-and-country",
+        "name-country-and-club",
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "europe:kr-hwang-hee-chan-schalke-2026",
+        "history:hwang-hee-chan-big-five-2017",
+        "history:hwang-hee-chan-schalke-2026",
+        "mvp:hwang-hee-chan"
+      ]
+    },
+    {
+      "wikidata": "Q19595468",
+      "subject": "He Guan / 贺惯",
+      "commons_file": "File:He Guan 2019.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:He_Guan_2019.jpg",
+      "src": "assets/photos/Q19595468.jpg",
+      "width": 250,
+      "height": 298,
+      "author": "中国新闻社",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "dossier:genbao-football-base-贺惯"
+      ]
+    },
+    {
+      "wikidata": "Q19603924",
+      "subject": "Hwang In-beom / 黄仁范",
+      "commons_file": "File:240611 대한민국 vs 중국 (황인범).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:240611_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_vs_%EC%A4%91%EA%B5%AD_(%ED%99%A9%EC%9D%B8%EB%B2%94).jpg",
+      "src": "assets/photos/Q19603924.jpg",
+      "width": 250,
+      "height": 313,
+      "author": "Explicit",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "europe:kr-hwang-in-beom-porto-2026",
+        "history:hwang-in-beom-feyenoord-2025",
+        "history:hwang-in-beom-porto-2026"
+      ]
+    },
+    {
+      "wikidata": "Q20038711",
+      "subject": "Ko Itakura / 板仓滉",
+      "commons_file": "File:Kō Itakura - 板倉堰.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:K%C5%8D_Itakura_-_%E6%9D%BF%E5%80%89%E5%A0%B0.jpg",
+      "src": "assets/photos/Q20038711.jpg",
+      "width": 250,
+      "height": 348,
+      "author": "McRonaldo9",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "multi-script-name-and-country",
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "europe:jp-ko-itakura-gladbach-2026",
+        "history:ko-itakura-ajax-2025",
+        "history:ko-itakura-gladbach-2026"
+      ]
+    },
+    {
+      "wikidata": "Q20039495",
+      "subject": "Daichi Kamada / 镰田大地",
+      "commons_file": "File:2022128173756 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0725 - AK8I7460 (Daichi Kamada cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:2022128173756_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_M%C3%B6nchengladbach_-_Sven_-_1D_X_MK_II_-_0725_-_AK8I7460_(Daichi_Kamada_cropped).jpg",
+      "src": "assets/photos/Q20039495.jpg",
+      "width": 250,
+      "height": 333,
+      "author": "Sven Mandel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-country-and-club",
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "europe:jp-daichi-kamada-crystal-palace-2026",
+        "history:daichi-kamada-crystal-palace-2025",
+        "mvp:daichi-kamada"
+      ]
+    },
+    {
+      "wikidata": "Q20630956",
+      "subject": "Ritsu Doan / 堂安律",
+      "commons_file": "File:Ritsu Doan 20191301 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Ritsu_Doan_20191301_(cropped).jpg",
+      "src": "assets/photos/Q20630956.jpg",
+      "width": 250,
+      "height": 375,
+      "author": "El Loko Foto",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "europe:jp-ritsu-doan-frankfurt-2026",
+        "history:ritsu-doan-frankfurt-2025"
+      ]
+    },
+    {
+      "wikidata": "Q21057329",
+      "subject": "Zhang Yuning / 张玉宁",
+      "commons_file": "File:Zhang Yuning 2026.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Zhang_Yuning_2026.jpg",
+      "src": "assets/photos/Q21057329.jpg",
+      "width": 250,
+      "height": 334,
+      "author": "中国新闻社",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:cn-zhang-yuning-1997"
+      ]
+    },
+    {
+      "wikidata": "Q21070549",
+      "subject": "Lin Liangming / 林良铭",
+      "commons_file": "File:Lin Liangming 2024-07-17 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Lin_Liangming_2024-07-17_(cropped).jpg",
+      "src": "assets/photos/Q21070549.jpg",
+      "width": 250,
+      "height": 305,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:lin-liangming-spain-2015"
+      ]
+    },
+    {
+      "wikidata": "Q21286402",
+      "subject": "Takehiro Tomiyasu / 富安健洋",
+      "commons_file": "File:Takehiro Tomiyasu, 2019 AFC Asian Cup 1.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Takehiro_Tomiyasu,_2019_AFC_Asian_Cup_1.jpg",
+      "src": "assets/photos/Q21286402.jpg",
+      "width": 250,
+      "height": 337,
+      "author": "Amir Ostovari",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "multi-script-name-and-country",
+        "name-country-and-club",
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "europe:jp-takehiro-tomiyasu-crystal-palace-2026",
+        "history:takehiro-tomiyasu-ajax-2026",
+        "history:takehiro-tomiyasu-big-five-2019",
+        "history:takehiro-tomiyasu-crystal-palace-2026",
+        "mvp:takehiro-tomiyasu"
+      ]
+    },
+    {
+      "wikidata": "Q22910803",
+      "subject": "Koki Machida / 町田浩树",
+      "commons_file": "File:Koki Machida USG 2024.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Koki_Machida_USG_2024.jpg",
+      "src": "assets/photos/Q22910803.jpg",
+      "width": 250,
+      "height": 315,
+      "author": "Sidney.Cortez",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "europe:jp-koki-machida-hoffenheim-2026"
+      ]
+    },
+    {
+      "wikidata": "Q23005609",
+      "subject": "Tomoki Iwata / 岩田智辉",
+      "commons_file": "File:2023.07.19 Yokohama F. Marinos - Celtic Glasgow (6-4) - 53063437508 (Tomoki Iwata).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:2023.07.19_Yokohama_F._Marinos_-_Celtic_Glasgow_(6-4)_-_53063437508_(Tomoki_Iwata).jpg",
+      "src": "assets/photos/Q23005609.jpg",
+      "width": 250,
+      "height": 465,
+      "author": "pantkiewicz",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:tomoki-iwata-birmingham-2025"
+      ]
+    },
+    {
+      "wikidata": "Q26898381",
+      "subject": "La’Vere Corbin-Ong / 科尔宾-翁",
+      "commons_file": "File:La'Vere Corbin-Ong vs Hong Kong 2022.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:La%27Vere_Corbin-Ong_vs_Hong_Kong_2022.jpg",
+      "src": "assets/photos/Q26898381.jpg",
+      "width": 250,
+      "height": 433,
+      "author": "3skandar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "heritage:lavere-corbin-ong"
+      ]
+    },
+    {
+      "wikidata": "Q27067753",
+      "subject": "Takefusa Kubo / 久保建英",
+      "commons_file": "File:Takefusa Kubo (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Takefusa_Kubo_(cropped).jpg",
+      "src": "assets/photos/Q27067753.jpg",
+      "width": 250,
+      "height": 375,
+      "author": "Ali Mohammed Mahdi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-country-and-club",
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "europe:jp-takefusa-kubo-real-sociedad-2026",
+        "history:takefusa-kubo-real-sociedad-2025",
+        "mvp:takefusa-kubo"
+      ]
+    },
+    {
+      "wikidata": "Q27920148",
+      "subject": "Ao Tanaka / 田中碧",
+      "commons_file": "File:Fumio Kishida with Japan National Football Team after Qatar World Cup (5) (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Fumio_Kishida_with_Japan_National_Football_Team_after_Qatar_World_Cup_(5)_(cropped).jpg",
+      "src": "assets/photos/Q27920148.jpg",
+      "width": 250,
+      "height": 318,
+      "author": "内閣官房内閣広報室",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "europe:jp-ao-tanaka-leeds-2026",
+        "history:ao-tanaka-leeds-2025"
+      ]
+    },
+    {
+      "wikidata": "Q27990906",
+      "subject": "Daizen Maeda / 前田大然",
+      "commons_file": "File:Celtic-20240722-018 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Celtic-20240722-018_(cropped).jpg",
+      "src": "assets/photos/Q27990906.jpg",
+      "width": 250,
+      "height": 360,
+      "author": "Hameltion",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "multi-script-name-and-country",
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "europe:jp-daizen-maeda-ipswich-2026",
+        "history:daizen-maeda-celtic-2025",
+        "history:daizen-maeda-ipswich-2026"
+      ]
+    },
+    {
+      "wikidata": "Q27990922",
+      "subject": "Ayumu Seko / 濑古步梦",
+      "commons_file": "File:Ayumu Seko Japan 2025 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Ayumu_Seko_Japan_2025_(cropped).jpg",
+      "src": "assets/photos/Q27990922.jpg",
+      "width": 250,
+      "height": 355,
+      "author": "Keiteay",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "europe:jp-ayumu-seko-le-havre-2026"
+      ]
+    },
+    {
+      "wikidata": "Q28690600",
+      "subject": "Kyogo Furuhashi / 古桥亨梧",
+      "commons_file": "File:2023.07.19 Yokohama F. Marinos - Celtic Glasgow (6-4) - 53063133069 (Kyogo Furuhashi).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:2023.07.19_Yokohama_F._Marinos_-_Celtic_Glasgow_(6-4)_-_53063133069_(Kyogo_Furuhashi).jpg",
+      "src": "assets/photos/Q28690600.jpg",
+      "width": 250,
+      "height": 338,
+      "author": "pantkiewicz",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "history:kyogo-furuhashi-birmingham-2025",
+        "history:kyogo-furuhashi-la-galaxy-2026"
+      ]
+    },
+    {
+      "wikidata": "Q28699707",
+      "subject": "Kim Min-jae / 金玟哉",
+      "commons_file": "File:FC Red Bull Salzburg gegen Bayern München (2025-01-06 Testspiel) 26.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_(2025-01-06_Testspiel)_26.jpg",
+      "src": "assets/photos/Q28699707.jpg",
+      "width": 250,
+      "height": 326,
+      "author": "Werner100359",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-country-and-club",
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "europe:kr-kim-min-jae-bayern-2026",
+        "history:kim-min-jae-bayern-2025",
+        "mvp:kim-min-jae"
+      ]
+    },
+    {
+      "wikidata": "Q29333673",
+      "subject": "Liu Junshuai / 刘军帅",
+      "commons_file": "File:Liu Junshuai 2024-08-10.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Liu_Junshuai_2024-08-10.jpg",
+      "src": "assets/photos/Q29333673.jpg",
+      "width": 250,
+      "height": 333,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "dossier:500-star-portugal-刘军帅"
+      ]
+    },
+    {
+      "wikidata": "Q30933054",
+      "subject": "Hiroki Ito / 伊藤洋辉",
+      "commons_file": "File:Hiroki Ito VfB Stuttgart.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Hiroki_Ito_VfB_Stuttgart.jpg",
+      "src": "assets/photos/Q30933054.jpg",
+      "width": 250,
+      "height": 312,
+      "author": "Jeollo von VfB-exklusiv.de",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "mvp:hiroki-ito"
+      ]
+    },
+    {
+      "wikidata": "Q33112872",
+      "subject": "Chen Binbin / 陈彬彬",
+      "commons_file": "File:Chen Binbin 2025-05-03 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Chen_Binbin_2025-05-03_(cropped).jpg",
+      "src": "assets/photos/Q33112872.jpg",
+      "width": 250,
+      "height": 371,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "dossier:genbao-football-base-陈彬彬",
+        "history:chen-binbin-toyama-2022"
+      ]
+    },
+    {
+      "wikidata": "Q36346274",
+      "subject": "Jeong Woo-yeong / 郑优营",
+      "commons_file": "File:인가 헷갈리는 정우영이 밝히는 이강인과의 호흡.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:%EC%9D%B8%EA%B0%80_%ED%97%B7%EA%B0%88%EB%A6%AC%EB%8A%94_%EC%A0%95%EC%9A%B0%EC%98%81%EC%9D%B4_%EB%B0%9D%ED%9E%88%EB%8A%94_%EC%9D%B4%EA%B0%95%EC%9D%B8%EA%B3%BC%EC%9D%98_%ED%98%B8%ED%9D%A1.jpg",
+      "src": "assets/photos/Q36346274.jpg",
+      "width": 250,
+      "height": 313,
+      "author": "GOAL TV",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "match_methods": [
+        "multi-script-name-and-country",
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:jeong-woo-yeong-bundesliga-2019",
+        "history:jeong-woo-yeong-union-berlin-2026"
+      ]
+    },
+    {
+      "wikidata": "Q39117170",
+      "subject": "Daiki Hashioka / 桥冈大树",
+      "commons_file": "File:Daiki Hashioka 27022024.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Daiki_Hashioka_27022024.jpg",
+      "src": "assets/photos/Q39117170.jpg",
+      "width": 250,
+      "height": 248,
+      "author": "Pinkd56",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "multi-script-name-and-country",
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "europe:jp-daiki-hashioka-gladbach-2026",
+        "history:daiki-hashioka-gent-2025",
+        "history:daiki-hashioka-gladbach-2026",
+        "history:daiki-hashioka-slavia-2026"
+      ]
+    },
+    {
+      "wikidata": "Q44395063",
+      "subject": "Kaoru Mitoma / 三笘薰",
+      "commons_file": "File:Kaoru Mitoma 00-01-48.01.png",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Kaoru_Mitoma_00-01-48.01.png",
+      "src": "assets/photos/Q44395063.png",
+      "width": 250,
+      "height": 313,
+      "author": "AFC Bournemouth",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "match_methods": [
+        "name-country-and-club",
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "europe:jp-kaoru-mitoma-brighton-2026",
+        "history:kaoru-mitoma-brighton-2025",
+        "mvp:kaoru-mitoma"
+      ]
+    },
+    {
+      "wikidata": "Q45819496",
+      "subject": "Keito Nakamura / 中村敬斗",
+      "commons_file": "File:FC Red Bull Salzburg gegen Linzer ASK (2022-10-01)a 02.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Linzer_ASK_(2022-10-01)a_02.jpg",
+      "src": "assets/photos/Q45819496.jpg",
+      "width": 250,
+      "height": 282,
+      "author": "Werner100359",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "multi-script-name-and-country",
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "europe:jp-keito-nakamura-lyon-2026",
+        "history:keito-nakamura-lyon-2026",
+        "history:keito-nakamura-reims-2025"
+      ]
+    },
+    {
+      "wikidata": "Q47582288",
+      "subject": "Shuto Machino / 町野修斗",
+      "commons_file": "File:Shūto Machino 20221208.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Sh%C5%ABto_Machino_20221208.jpg",
+      "src": "assets/photos/Q47582288.jpg",
+      "width": 250,
+      "height": 333,
+      "author": "内閣官房内閣広報室",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "europe:jp-shuto-machino-gladbach-2026",
+        "history:shuto-machino-gladbach-2025"
+      ]
+    },
+    {
+      "wikidata": "Q50073536",
+      "subject": "Yukinari Sugawara / 菅原由势",
+      "commons_file": "File:Yukinari Sugawara 2212024 (5).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Yukinari_Sugawara_2212024_(5).jpg",
+      "src": "assets/photos/Q50073536.jpg",
+      "width": 250,
+      "height": 416,
+      "author": "Timmy96",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "europe:jp-yukinari-sugawara-cagliari-2026",
+        "history:yukinari-sugawara-cagliari-2026"
+      ]
+    },
+    {
+      "wikidata": "Q52319875",
+      "subject": "Wu Shaocong / 吴少聪",
+      "commons_file": "File:FC Liefering gegen China U20 (17. Juli 2018) 50.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_China_U20_(17._Juli_2018)_50.jpg",
+      "src": "assets/photos/Q52319875.jpg",
+      "width": 250,
+      "height": 297,
+      "author": "Werner100359",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:wu-shaocong-turkey-poland-2023"
+      ]
+    },
+    {
+      "wikidata": "Q55541843",
+      "subject": "Reo Hatate / 旗手怜央",
+      "commons_file": "File:Celtic-20240722-037 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Celtic-20240722-037_(cropped).jpg",
+      "src": "assets/photos/Q55541843.jpg",
+      "width": 250,
+      "height": 380,
+      "author": "Hameltion",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "multi-script-name-and-country",
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:reo-hatate-burnley-2026",
+        "history:reo-hatate-celtic-2025"
+      ]
+    },
+    {
+      "wikidata": "Q55642758",
+      "subject": "Zhou Junchen / 周俊辰",
+      "commons_file": "File:Zhou Junchen 2024-08-04 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Zhou_Junchen_2024-08-04_(cropped).jpg",
+      "src": "assets/photos/Q55642758.jpg",
+      "width": 250,
+      "height": 539,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "dossier:genbao-football-base-周俊辰"
+      ]
+    },
+    {
+      "wikidata": "Q55760343",
+      "subject": "Zhu Chenjie / 朱辰杰",
+      "commons_file": "File:Zhu Chenjie September 2019.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Zhu_Chenjie_September_2019.jpg",
+      "src": "assets/photos/Q55760343.jpg",
+      "width": 250,
+      "height": 417,
+      "author": "China News Service",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-country-and-club",
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "dossier:genbao-football-base-朱辰杰",
+        "player:cn-zhu-chenjie-2000"
+      ]
+    },
+    {
+      "wikidata": "Q55760345",
+      "subject": "Jiang Shenglong / 蒋圣龙",
+      "commons_file": "File:FC Liefering versus China U20 (17. Juli 2018) 19.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:FC_Liefering_versus_China_U20_(17._Juli_2018)_19.jpg",
+      "src": "assets/photos/Q55760345.jpg",
+      "width": 250,
+      "height": 686,
+      "author": "Werner100359",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "dossier:genbao-football-base-蒋圣龙"
+      ]
+    },
+    {
+      "wikidata": "Q56254739",
+      "subject": "Hidemasa Morita / 守田英正",
+      "commons_file": "File:守田英正 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:%E5%AE%88%E7%94%B0%E8%8B%B1%E6%AD%A3_(cropped).jpg",
+      "src": "assets/photos/Q56254739.jpg",
+      "width": 250,
+      "height": 363,
+      "author": "阿文",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "europe:jp-hidemasa-morita-hull-2026",
+        "history:hidemasa-morita-hull-2026"
+      ]
+    },
+    {
+      "wikidata": "Q57585073",
+      "subject": "Xu Haoyang / 徐皓阳",
+      "commons_file": "File:Xu Haoyang 2024-08-04.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Xu_Haoyang_2024-08-04.jpg",
+      "src": "assets/photos/Q57585073.jpg",
+      "width": 250,
+      "height": 333,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "dossier:genbao-football-base-徐皓阳"
+      ]
+    },
+    {
+      "wikidata": "Q61058085",
+      "subject": "Leo Brian Kokubo / 小久保玲央·布赖恩",
+      "commons_file": "File:Leo Kokubo 2020.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Leo_Kokubo_2020.jpg",
+      "src": "assets/photos/Q61058085.jpg",
+      "width": 250,
+      "height": 363,
+      "author": "Sport Lisboa e Benfica",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "europe:jp-leo-brian-kokubo-stvv-2026"
+      ]
+    },
+    {
+      "wikidata": "Q61905360",
+      "subject": "Hong Hyun-seok / 洪贤锡",
+      "commons_file": "File:홍현석 인터뷰.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:%ED%99%8D%ED%98%84%EC%84%9D_%EC%9D%B8%ED%84%B0%EB%B7%B0.jpg",
+      "src": "assets/photos/Q61905360.jpg",
+      "width": 250,
+      "height": 239,
+      "author": "OSEN SPORTS",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:hong-hyun-seok-gent-2026"
+      ]
+    },
+    {
+      "wikidata": "Q62085112",
+      "subject": "Tatsuhiro Sakamoto / 坂元达裕",
+      "commons_file": "File:Tatshurio Sakamoto.png",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Tatshurio_Sakamoto.png",
+      "src": "assets/photos/Q62085112.png",
+      "width": 250,
+      "height": 296,
+      "author": "MilesaMFC",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "europe:jp-tatsuhiro-sakamoto-coventry-2026"
+      ]
+    },
+    {
+      "wikidata": "Q62085431",
+      "subject": "Ayase Ueda / 上田绮世",
+      "commons_file": "File:Go Ahead Eagles - Feyenoord - 53679351240 (Ayase Ueda).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Go_Ahead_Eagles_-_Feyenoord_-_53679351240_(Ayase_Ueda).jpg",
+      "src": "assets/photos/Q62085431.jpg",
+      "width": 250,
+      "height": 252,
+      "author": "Carlo Bruil Fotografie",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "europe:jp-ayase-ueda-lille-2026",
+        "history:ayase-ueda-lille-2026"
+      ]
+    },
+    {
+      "wikidata": "Q63344470",
+      "subject": "Oh Hyeon-gyu / 吴贤揆",
+      "commons_file": "File:오현규 2022년 카타르 월드컵.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:%EC%98%A4%ED%98%84%EA%B7%9C_2022%EB%85%84_%EC%B9%B4%ED%83%80%EB%A5%B4_%EC%9B%94%EB%93%9C%EC%BB%B5.jpg",
+      "src": "assets/photos/Q63344470.jpg",
+      "width": 250,
+      "height": 328,
+      "author": "OSEN SPORTS",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:oh-hyeon-gyu-besiktas-2025"
+      ]
+    },
+    {
+      "wikidata": "Q64747450",
+      "subject": "Taishi Brandon Nozawa / 野泽大志·布兰登",
+      "commons_file": "File:Japan-vs-Thailand-Football-International-Friendly-Match--2024-01-01 0022 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Japan-vs-Thailand-Football-International-Friendly-Match--2024-01-01_0022_(cropped).jpg",
+      "src": "assets/photos/Q64747450.jpg",
+      "width": 250,
+      "height": 384,
+      "author": "RuinDig/Yuki Uchida",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "europe:jp-taishi-brandon-nozawa-antwerp-2026"
+      ]
+    },
+    {
+      "wikidata": "Q65029955",
+      "subject": "Kaishu Sano / 佐野海舟",
+      "commons_file": "File:Kaishu Sano 2024 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Kaishu_Sano_2024_(cropped).jpg",
+      "src": "assets/photos/Q65029955.jpg",
+      "width": 250,
+      "height": 331,
+      "author": "RuinDig/Yuki Uchida",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "europe:jp-kaishu-sano-mainz-2026"
+      ]
+    },
+    {
+      "wikidata": "Q65030433",
+      "subject": "Huang Jiahui / 黄嘉辉",
+      "commons_file": "File:Huang Jiahui 2025-04-20 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Huang_Jiahui_2025-04-20_(cropped).jpg",
+      "src": "assets/photos/Q65030433.jpg",
+      "width": 250,
+      "height": 340,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "dossier:wanda-spain-plan-黄嘉辉"
+      ]
+    },
+    {
+      "wikidata": "Q66686003",
+      "subject": "Chen Pu / 陈蒲",
+      "commons_file": "File:Chen Pu 2024-08-13 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Chen_Pu_2024-08-13_(cropped).jpg",
+      "src": "assets/photos/Q66686003.jpg",
+      "width": 250,
+      "height": 311,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "dossier:luneng-football-school-陈蒲"
+      ]
+    },
+    {
+      "wikidata": "Q67498669",
+      "subject": "Zion Suzuki / 铃木彩艳",
+      "commons_file": "File:ZION SUZUKI - JPN vs THA - Friendly Match - 2024.01.01.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:ZION_SUZUKI_-_JPN_vs_THA_-_Friendly_Match_-_2024.01.01.jpg",
+      "src": "assets/photos/Q67498669.jpg",
+      "width": 250,
+      "height": 341,
+      "author": "RuinDig/Yuki Uchida",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "europe:jp-zion-suzuki-aston-villa-2026",
+        "history:zion-suzuki-aston-villa-2026"
+      ]
+    },
+    {
+      "wikidata": "Q69696822",
+      "subject": "Cho Gue-sung / 曹圭成",
+      "commons_file": "File:191130 부산아이파크 VS FC안양 플레이오프, 조규성 2.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:191130_%EB%B6%80%EC%82%B0%EC%95%84%EC%9D%B4%ED%8C%8C%ED%81%AC_VS_FC%EC%95%88%EC%96%91_%ED%94%8C%EB%A0%88%EC%9D%B4%EC%98%A4%ED%94%84,_%EC%A1%B0%EA%B7%9C%EC%84%B1_2.jpg",
+      "src": "assets/photos/Q69696822.jpg",
+      "width": 250,
+      "height": 350,
+      "author": "Nori Picture",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:cho-gue-sung-midtjylland-2025"
+      ]
+    },
+    {
+      "wikidata": "Q75107816",
+      "subject": "Guntapon Keereeleang",
+      "commons_file": "File:MuangkanUtdGuntaponKeereeleang23AprilHOMEvsNavyNo9.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:MuangkanUtdGuntaponKeereeleang23AprilHOMEvsNavyNo9.jpg",
+      "src": "assets/photos/Q75107816.jpg",
+      "width": 250,
+      "height": 302,
+      "author": "Lady.Melon",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:th-guntapon-keereeleang-2001"
+      ]
+    },
+    {
+      "wikidata": "Q81925975",
+      "subject": "Mohammed Marran",
+      "commons_file": "File:AFC Elite League Western, Azadi Stadium, Persepolis 0-0 Al Nassr, 17 February 2025, Mohammed Maran.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:AFC_Elite_League_Western,_Azadi_Stadium,_Persepolis_0-0_Al_Nassr,_17_February_2025,_Mohammed_Maran.jpg",
+      "src": "assets/photos/Q81925975.jpg",
+      "width": 250,
+      "height": 235,
+      "author": "Meghdad Madadi",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:sa-mohammed-marran-2001"
+      ]
+    },
+    {
+      "wikidata": "Q84081342",
+      "subject": "Jasurbek Jaloliddinov",
+      "commons_file": "File:Jasur Jaloliddinov.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Jasur_Jaloliddinov.jpg",
+      "src": "assets/photos/Q84081342.jpg",
+      "width": 250,
+      "height": 167,
+      "author": "NOC of Uzbekistan",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:uz-jasurbek-jaloliddinov-2002"
+      ]
+    },
+    {
+      "wikidata": "Q85584053",
+      "subject": "Seiya Maikuma / 每熊晟矢",
+      "commons_file": "File:Seiya Maikuma 2024 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Seiya_Maikuma_2024_(cropped).jpg",
+      "src": "assets/photos/Q85584053.jpg",
+      "width": 250,
+      "height": 350,
+      "author": "RuinDig/Yuki Uchida",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "europe:jp-seiya-maikuma-az-2026"
+      ]
+    },
+    {
+      "wikidata": "Q85884126",
+      "subject": "Yuito Suzuki / 铃木唯人",
+      "commons_file": "File:Suzuki buteur.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Suzuki_buteur.jpg",
+      "src": "assets/photos/Q85884126.jpg",
+      "width": 250,
+      "height": 167,
+      "author": "Hugob67",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "europe:jp-yuito-suzuki-freiburg-2026"
+      ]
+    },
+    {
+      "wikidata": "Q97205258",
+      "subject": "Seol Young-woo / 薛英佑",
+      "commons_file": "File:(추꾸미) '울산 합류' 설영우.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:(%EC%B6%94%EA%BE%B8%EB%AF%B8)_%27%EC%9A%B8%EC%82%B0_%ED%95%A9%EB%A5%98%27_%EC%84%A4%EC%98%81%EC%9A%B0.jpg",
+      "src": "assets/photos/Q97205258.jpg",
+      "width": 250,
+      "height": 313,
+      "author": "OSEN SPORTS",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "europe:kr-seol-young-woo-augsburg-2026"
+      ]
+    },
+    {
+      "wikidata": "Q97750710",
+      "subject": "Zhang Linyan / 张琳艳",
+      "commons_file": "File:张琳艳.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:%E5%BC%A0%E7%90%B3%E8%89%B3.jpg",
+      "src": "assets/photos/Q97750710.jpg",
+      "width": 250,
+      "height": 249,
+      "author": "中国新闻社",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "dossier:evergrande-football-school-张琳艳"
+      ]
+    },
+    {
+      "wikidata": "Q100256267",
+      "subject": "Warinthon Jamnongwat",
+      "commons_file": "File:ChainatWarinthonJamnongwat13december2020.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:ChainatWarinthonJamnongwat13december2020.jpg",
+      "src": "assets/photos/Q100256267.jpg",
+      "width": 250,
+      "height": 530,
+      "author": "Lady.Melon",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:th-warinthon-jamnongwat-2002"
+      ]
+    },
+    {
+      "wikidata": "Q101198640",
+      "subject": "Sota Kitano / 北野飒太",
+      "commons_file": "File:FC Red Bull Salzburg gegen Grazer AK (2025-08-09 Bundesliga Zweite Runde) 31.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Grazer_AK_(2025-08-09_Bundesliga_Zweite_Runde)_31.jpg",
+      "src": "assets/photos/Q101198640.jpg",
+      "width": 250,
+      "height": 318,
+      "author": "Werner100359",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:jp-sota-kitano-2004"
+      ]
+    },
+    {
+      "wikidata": "Q105258272",
+      "subject": "Shunsuke Mito / 三户舜介",
+      "commons_file": "File:Sparta - Go Ahead Eagles - 53478973925 (Shunsuke Mito).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Sparta_-_Go_Ahead_Eagles_-_53478973925_(Shunsuke_Mito).jpg",
+      "src": "assets/photos/Q105258272.jpg",
+      "width": 250,
+      "height": 328,
+      "author": "Carlo Bruil Fotografie",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "europe:jp-shunsuke-mito-sparta-2026",
+        "history:shunsuke-mito-sparta-2025"
+      ]
+    },
+    {
+      "wikidata": "Q105856564",
+      "subject": "Kang Seongjin",
+      "commons_file": "File:250329 FC 서울 vs 대구 (강성진) 4.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:250329_FC_%EC%84%9C%EC%9A%B8_vs_%EB%8C%80%EA%B5%AC_(%EA%B0%95%EC%84%B1%EC%A7%84)_4.jpg",
+      "src": "assets/photos/Q105856564.jpg",
+      "width": 250,
+      "height": 313,
+      "author": "Explicit",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:kr-kang-seongjin-2003"
+      ]
+    },
+    {
+      "wikidata": "Q105896342",
+      "subject": "Eom Ji-sung / 严智星",
+      "commons_file": "File:230917 FC 서울 vs 광주 FC (엄지성).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:230917_FC_%EC%84%9C%EC%9A%B8_vs_%EA%B4%91%EC%A3%BC_FC_(%EC%97%84%EC%A7%80%EC%84%B1).jpg",
+      "src": "assets/photos/Q105896342.jpg",
+      "width": 250,
+      "height": 313,
+      "author": "Explicit",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "history:eom-ji-sung-swansea-2025"
+      ]
+    },
+    {
+      "wikidata": "Q106779330",
+      "subject": "Lee Han-beom / 李韩范",
+      "commons_file": "File:230422 FC 서울 vs 수원 삼성 블루윙즈 (이한범).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:230422_FC_%EC%84%9C%EC%9A%B8_vs_%EC%88%98%EC%9B%90_%EC%82%BC%EC%84%B1_%EB%B8%94%EB%A3%A8%EC%9C%99%EC%A6%88_(%EC%9D%B4%ED%95%9C%EB%B2%94).jpg",
+      "src": "assets/photos/Q106779330.jpg",
+      "width": 250,
+      "height": 313,
+      "author": "Explicit",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "multi-script-name-and-country",
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "europe:kr-lee-han-beom-club-brugge-2026",
+        "history:lee-han-beom-midtjylland-2025"
+      ]
+    },
+    {
+      "wikidata": "Q107353266",
+      "subject": "Xie Longfei / 谢龙飞",
+      "commons_file": "File:Xie Longfei 2025-06-15 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Xie_Longfei_2025-06-15_(cropped).jpg",
+      "src": "assets/photos/Q107353266.jpg",
+      "width": 250,
+      "height": 525,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "dossier:wanda-spain-plan-谢龙飞"
+      ]
+    },
+    {
+      "wikidata": "Q108440500",
+      "subject": "Soponwit Rakyart",
+      "commons_file": "File:Soponwit Rakyart.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Soponwit_Rakyart.jpg",
+      "src": "assets/photos/Q108440500.jpg",
+      "width": 250,
+      "height": 344,
+      "author": "Lady.Melon",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:th-soponwit-rakyart-2001"
+      ]
+    },
+    {
+      "wikidata": "Q109406875",
+      "subject": "Teerasak Poeiphimai",
+      "commons_file": "File:Teerasak Poeiphimai in 2024.jpeg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Teerasak_Poeiphimai_in_2024.jpeg",
+      "src": "assets/photos/Q109406875.jpg",
+      "width": 250,
+      "height": 357,
+      "author": "RuinDig/Yuki Uchida",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:th-teerasak-poeiphimai-2002"
+      ]
+    },
+    {
+      "wikidata": "Q109796451",
+      "subject": "Alex Badolato",
+      "commons_file": "File:Alex Badolato 2024.png",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Alex_Badolato_2024.png",
+      "src": "assets/photos/Q109796451.png",
+      "width": 250,
+      "height": 342,
+      "author": "Western Sydney Wanderers FC",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:au-alex-badolato-2005"
+      ]
+    },
+    {
+      "wikidata": "Q110617216",
+      "subject": "Anrie Chase / 蔡斯·安里",
+      "commons_file": "File:Anrie Chase (January 6, 2026).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Anrie_Chase_(January_6,_2026).jpg",
+      "src": "assets/photos/Q110617216.jpg",
+      "width": 250,
+      "height": 333,
+      "author": "Werner100359",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:jp-anrie-chase-2004"
+      ]
+    },
+    {
+      "wikidata": "Q110969381",
+      "subject": "Kodai Sano / 佐野航大",
+      "commons_file": "File:Kodai Sano.JPG",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Kodai_Sano.JPG",
+      "src": "assets/photos/Q110969381.jpg",
+      "width": 250,
+      "height": 309,
+      "author": "Hans Reefman",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-country-and-club",
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "europe:jp-kodai-sano-psv-2026",
+        "player:jp-kodai-sano-2003"
+      ]
+    },
+    {
+      "wikidata": "Q111479885",
+      "subject": "Abdukodir Khusanov / 胡桑洛夫",
+      "commons_file": "File:Abdukodir Khusanov (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Abdukodir_Khusanov_(cropped).jpg",
+      "src": "assets/photos/Q111479885.jpg",
+      "width": 250,
+      "height": 373,
+      "author": "olympic.uz",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:uz-abdukodir-khusanov-2004"
+      ]
+    },
+    {
+      "wikidata": "Q112023232",
+      "subject": "Park Seonghoon",
+      "commons_file": "File:260505 FC 서울 vs 안양 (박성훈) 2.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:260505_FC_%EC%84%9C%EC%9A%B8_vs_%EC%95%88%EC%96%91_(%EB%B0%95%EC%84%B1%ED%9B%88)_2.jpg",
+      "src": "assets/photos/Q112023232.jpg",
+      "width": 250,
+      "height": 313,
+      "author": "Explicit",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:kr-park-seonghoon-2003"
+      ]
+    },
+    {
+      "wikidata": "Q113690029",
+      "subject": "Zakaria Hawsawi",
+      "commons_file": "File:Zakaria Hawsawi.png",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Zakaria_Hawsawi.png",
+      "src": "assets/photos/Q113690029.png",
+      "width": 250,
+      "height": 381,
+      "author": "OmarZi64",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:sa-zakaria-hawsawi-2001"
+      ]
+    },
+    {
+      "wikidata": "Q113704154",
+      "subject": "Lamine Yamal",
+      "commons_file": "File:Lamine Yamal Argentina v Spain 19 July 2026-214 (new cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Argentina_v_Spain_19_July_2026-214_(new_cropped).jpg",
+      "src": "assets/photos/Q113704154.jpg",
+      "width": 250,
+      "height": 338,
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:laliga-lamine-yamal-362150"
+      ]
+    },
+    {
+      "wikidata": "Q114027518",
+      "subject": "Ethan Nwaneri",
+      "commons_file": "File:Ethan Nwaneri.png",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Ethan_Nwaneri.png",
+      "src": "assets/photos/Q114027518.png",
+      "width": 250,
+      "height": 270,
+      "author": "WorldWide1z",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:bundesliga-ethan-nwaneri-349733"
+      ]
+    },
+    {
+      "wikidata": "Q116008479",
+      "subject": "Umarali Rakhmonaliev",
+      "commons_file": "File:Umarali rakhmonaliyev in 2026 (9).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Umarali_rakhmonaliyev_in_2026_(9).jpg",
+      "src": "assets/photos/Q116008479.jpg",
+      "width": 250,
+      "height": 353,
+      "author": "Aykhan Zayedzadeh",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:uz-umarali-rakhmonaliev-2003"
+      ]
+    },
+    {
+      "wikidata": "Q116077683",
+      "subject": "Chris Rigg",
+      "commons_file": "File:Chrisriggsafcplayerawards.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Chrisriggsafcplayerawards.jpg",
+      "src": "assets/photos/Q116077683.jpg",
+      "width": 250,
+      "height": 359,
+      "author": "Loaf 1212",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:premier-league-chris-rigg-356295"
+      ]
+    },
+    {
+      "wikidata": "Q116908741",
+      "subject": "Baihelamu Abuduwaili / 拜合拉木·阿卜杜外力",
+      "commons_file": "File:Behram Abduweli 2025-04-26 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Behram_Abduweli_2025-04-26_(cropped).jpg",
+      "src": "assets/photos/Q116908741.jpg",
+      "width": 250,
+      "height": 351,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:cn-baihelamu-abuduwaili-2003"
+      ]
+    },
+    {
+      "wikidata": "Q117000107",
+      "subject": "Paul Okon-Engstler",
+      "commons_file": "File:Paul Okon-Engstler Australia v USA 19 June 2026-20.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Paul_Okon-Engstler_Australia_v_USA_19_June_2026-20.jpg",
+      "src": "assets/photos/Q117000107.jpg",
+      "width": 250,
+      "height": 375,
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:au-paul-okon-engstler-2005"
+      ]
+    },
+    {
+      "wikidata": "Q117075316",
+      "subject": "Li Hao / 李昊",
+      "commons_file": "File:Li Hao 2025-06-17 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Li_Hao_2025-06-17_(cropped).jpg",
+      "src": "assets/photos/Q117075316.jpg",
+      "width": 250,
+      "height": 469,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:cn-li-hao-2004"
+      ]
+    },
+    {
+      "wikidata": "Q117207006",
+      "subject": "Shea Lacey",
+      "commons_file": "File:Shea Lacey.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Shea_Lacey.jpg",
+      "src": "assets/photos/Q117207006.jpg",
+      "width": 250,
+      "height": 312,
+      "author": "Jahrenvisuals",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:premier-league-shea-lacey-358180"
+      ]
+    },
+    {
+      "wikidata": "Q117277515",
+      "subject": "Kim Ji-soo / 金志洙",
+      "commons_file": "File:Kim Ji-soo 18102026 (4).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Kim_Ji-soo_18102026_(4).jpg",
+      "src": "assets/photos/Q117277515.jpg",
+      "width": 250,
+      "height": 456,
+      "author": "Timmy96",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "europe:kr-kim-ji-soo-brentford-2026",
+        "history:kim-ji-soo-brentford-2026",
+        "history:kim-ji-soo-kaiserslautern-2025"
+      ]
+    },
+    {
+      "wikidata": "Q117289729",
+      "subject": "Ruslanbek Jiyanov",
+      "commons_file": "File:Ruslanbek Jiyanov (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Ruslanbek_Jiyanov_(cropped).jpg",
+      "src": "assets/photos/Q117289729.jpg",
+      "width": 250,
+      "height": 225,
+      "author": "NOC of Uzbekistan",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:uz-ruslanbek-jiyanov-2001"
+      ]
+    },
+    {
+      "wikidata": "Q117356097",
+      "subject": "Vladimir Nazarov",
+      "commons_file": "File:Vladimir Nazarov in training.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Vladimir_Nazarov_in_training.jpg",
+      "src": "assets/photos/Q117356097.jpg",
+      "width": 250,
+      "height": 282,
+      "author": "NOC of Uzbekistan",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:uz-vladimir-nazarov-2002"
+      ]
+    },
+    {
+      "wikidata": "Q118473161",
+      "subject": "Pau Cubarsí",
+      "commons_file": "File:Pau Cubarsi Argentina v Spain 19 July 2026-181 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Pau_Cubarsi_Argentina_v_Spain_19_July_2026-181_(cropped).jpg",
+      "src": "assets/photos/Q118473161.jpg",
+      "width": 250,
+      "height": 381,
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:laliga-pau-cubarsi-368992"
+      ]
+    },
+    {
+      "wikidata": "Q118696545",
+      "subject": "Yuto Tsunashima / 纲岛悠斗",
+      "commons_file": "File:Yuto Tsunashima 01082026 (2).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Yuto_Tsunashima_01082026_(2).jpg",
+      "src": "assets/photos/Q118696545.jpg",
+      "width": 250,
+      "height": 329,
+      "author": "Timmy96",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "europe:jp-yuto-tsunashima-antwerp-2026"
+      ]
+    },
+    {
+      "wikidata": "Q118978780",
+      "subject": "Bae Jun-ho / 裴俊浩",
+      "commons_file": "File:Bae Jun-ho 20092025 (2).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Bae_Jun-ho_20092025_(2).jpg",
+      "src": "assets/photos/Q118978780.jpg",
+      "width": 250,
+      "height": 289,
+      "author": "Timmy96",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "history:bae-jun-ho-stoke-2025"
+      ]
+    },
+    {
+      "wikidata": "Q119432102",
+      "subject": "Kang Sangyoon",
+      "commons_file": "File:250503 FC 서을 vs 전북 (강상윤).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:250503_FC_%EC%84%9C%EC%9D%84_vs_%EC%A0%84%EB%B6%81_(%EA%B0%95%EC%83%81%EC%9C%A4).jpg",
+      "src": "assets/photos/Q119432102.jpg",
+      "width": 250,
+      "height": 313,
+      "author": "Explicit",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:kr-kang-sangyoon-2004"
+      ]
+    },
+    {
+      "wikidata": "Q119432156",
+      "subject": "Joung Jihun",
+      "commons_file": "File:250921 FC 서울 vs 광주 (정지훈).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:250921_FC_%EC%84%9C%EC%9A%B8_vs_%EA%B4%91%EC%A3%BC_(%EC%A0%95%EC%A7%80%ED%9B%88).jpg",
+      "src": "assets/photos/Q119432156.jpg",
+      "width": 250,
+      "height": 313,
+      "author": "Explicit",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:kr-joung-jihun-2004"
+      ]
+    },
+    {
+      "wikidata": "Q120763210",
+      "subject": "Mio Backhaus / 长田澪",
+      "commons_file": "File:Mio backhaus-1695107703 (cropped).jpeg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Mio_backhaus-1695107703_(cropped).jpeg",
+      "src": "assets/photos/Q120763210.jpg",
+      "width": 250,
+      "height": 374,
+      "author": "Stefan van Nierop",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "europe:jp-mio-backhaus-freiburg-2026"
+      ]
+    },
+    {
+      "wikidata": "Q121982284",
+      "subject": "Marc Bernal",
+      "commons_file": "File:Marc Bernal (2025).png",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Marc_Bernal_(2025).png",
+      "src": "assets/photos/Q121982284.png",
+      "width": 250,
+      "height": 270,
+      "author": "Unknown authorUnknown author",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:laliga-marc-bernal-376423"
+      ]
+    },
+    {
+      "wikidata": "Q122493538",
+      "subject": "Alibek Davronov",
+      "commons_file": "File:Alibek Davronov.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Alibek_Davronov.jpg",
+      "src": "assets/photos/Q122493538.jpg",
+      "width": 250,
+      "height": 375,
+      "author": "Umarxon III",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:uz-alibek-davronov-2002"
+      ]
+    },
+    {
+      "wikidata": "Q122971833",
+      "subject": "Ayyoub Bouaddi",
+      "commons_file": "File:Ayyoub Bouaddi Morocco v Norway 7 June 2026-71.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Ayyoub_Bouaddi_Morocco_v_Norway_7_June_2026-71.jpg",
+      "src": "assets/photos/Q122971833.jpg",
+      "width": 250,
+      "height": 375,
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:premier-league-ayyoub-bouaddi-373927"
+      ]
+    },
+    {
+      "wikidata": "Q123120869",
+      "subject": "Otabek Jurakuziyev",
+      "commons_file": "File:Juraqoʻziyev (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Juraqo%CA%BBziyev_(cropped).jpg",
+      "src": "assets/photos/Q123120869.jpg",
+      "width": 250,
+      "height": 336,
+      "author": "UmirovaDilshoda",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:uz-otabek-jurakuziyev-2002"
+      ]
+    },
+    {
+      "wikidata": "Q123235832",
+      "subject": "Daniel Bennie",
+      "commons_file": "File:Daniel Bennie 15032025 (1).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Daniel_Bennie_15032025_(1).jpg",
+      "src": "assets/photos/Q123235832.jpg",
+      "width": 250,
+      "height": 517,
+      "author": "Timmy96",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:au-daniel-bennie-2006"
+      ]
+    },
+    {
+      "wikidata": "Q123289726",
+      "subject": "Franco Mastantuono",
+      "commons_file": "File:Franco Mastantuono in 2025 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Franco_Mastantuono_in_2025_(cropped).jpg",
+      "src": "assets/photos/Q123289726.jpg",
+      "width": 250,
+      "height": 363,
+      "author": "Crispybeatle",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:serie-a-franco-mastantuono-376473"
+      ]
+    },
+    {
+      "wikidata": "Q123367931",
+      "subject": "Trey Nyoni",
+      "commons_file": "File:Trey Nyoni 04012026 (1).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Trey_Nyoni_04012026_(1).jpg",
+      "src": "assets/photos/Q123367931.jpg",
+      "width": 250,
+      "height": 217,
+      "author": "Timmy96",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:premier-league-trey-nyoni-356075"
+      ]
+    },
+    {
+      "wikidata": "Q123417505",
+      "subject": "Rento Takaoka / 高冈伶飒",
+      "commons_file": "File:Rento Takaoka Patro Eisden Maasmechelen.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Rento_Takaoka_Patro_Eisden_Maasmechelen.jpg",
+      "src": "assets/photos/Q123417505.jpg",
+      "width": 250,
+      "height": 486,
+      "author": "Paul Hermans",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:jp-rento-takaoka-2007"
+      ]
+    },
+    {
+      "wikidata": "Q123991342",
+      "subject": "Joshua Inserra",
+      "commons_file": "File:Joshua Inserra.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Joshua_Inserra.jpg",
+      "src": "assets/photos/Q123991342.jpg",
+      "width": 250,
+      "height": 471,
+      "author": "JaumeBG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:au-joshua-inserra-2005"
+      ]
+    },
+    {
+      "wikidata": "Q124129232",
+      "subject": "Diyor Kholmatov",
+      "commons_file": "File:Diyor Xolmatov.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Diyor_Xolmatov.jpg",
+      "src": "assets/photos/Q124129232.jpg",
+      "width": 250,
+      "height": 337,
+      "author": "Хасан Пирмухамедов",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:uz-diyor-kholmatov-2002"
+      ]
+    },
+    {
+      "wikidata": "Q124129502",
+      "subject": "Muhammadkodir Hamraliev",
+      "commons_file": "File:Muhammadqodir Hamroliyev.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Muhammadqodir_Hamroliyev.jpg",
+      "src": "assets/photos/Q124129502.jpg",
+      "width": 250,
+      "height": 336,
+      "author": "Хасан Пирмухамедов",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:uz-muhammadkodir-hamraliev-2001"
+      ]
+    },
+    {
+      "wikidata": "Q124314197",
+      "subject": "Xu Bin / 徐彬",
+      "commons_file": "File:Xu Bin 2025-06-17 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Xu_Bin_2025-06-17_(cropped).jpg",
+      "src": "assets/photos/Q124314197.jpg",
+      "width": 250,
+      "height": 419,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "multi-script-name-and-country",
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "dossier:evergrande-football-school-徐彬",
+        "dossier:qingdao-west-coast-academy-徐彬",
+        "player:cn-xu-bin-2004"
+      ]
+    },
+    {
+      "wikidata": "Q124396752",
+      "subject": "Mukhammadali Urinboev",
+      "commons_file": "File:Mukhammadali Urinboev 02082026 (1).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Mukhammadali_Urinboev_02082026_(1).jpg",
+      "src": "assets/photos/Q124396752.jpg",
+      "width": 250,
+      "height": 246,
+      "author": "Timmy96",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:uz-mukhammadali-urinboev-2005"
+      ]
+    },
+    {
+      "wikidata": "Q124416502",
+      "subject": "Nathan De Cat",
+      "commons_file": "File:Nathan De Cat USMNT v Belgium Mar 28 2026-18 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Nathan_De_Cat_USMNT_v_Belgium_Mar_28_2026-18_(cropped).jpg",
+      "src": "assets/photos/Q124416502.jpg",
+      "width": 250,
+      "height": 333,
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:bundesliga-nathan-de-cat-386884"
+      ]
+    },
+    {
+      "wikidata": "Q125501869",
+      "subject": "Yu Jinyong / 于金永",
+      "commons_file": "File:Yu Jinyong 2024-08-13 (2) (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Yu_Jinyong_2024-08-13_(2)_(cropped).jpg",
+      "src": "assets/photos/Q125501869.jpg",
+      "width": 250,
+      "height": 412,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:cn-yu-jinyong-2004"
+      ]
+    },
+    {
+      "wikidata": "Q125543505",
+      "subject": "Hu Hetao / 胡荷韬",
+      "commons_file": "File:251104 FC 서울 vs 청두 룽청 (Hu Hetao).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:251104_FC_%EC%84%9C%EC%9A%B8_vs_%EC%B2%AD%EB%91%90_%EB%A3%BD%EC%B2%AD_(Hu_Hetao).jpg",
+      "src": "assets/photos/Q125543505.jpg",
+      "width": 250,
+      "height": 313,
+      "author": "Explicit",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:cn-hu-hetao-2003"
+      ]
+    },
+    {
+      "wikidata": "Q125697857",
+      "subject": "Wang Yudong / 王钰栋",
+      "commons_file": "File:Wang Yudong 2025-06-06 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Wang_Yudong_2025-06-06_(cropped).jpg",
+      "src": "assets/photos/Q125697857.jpg",
+      "width": 250,
+      "height": 333,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:cn-wang-yudong-2006"
+      ]
+    },
+    {
+      "wikidata": "Q126258395",
+      "subject": "Tahsin Mohammed Jamshid",
+      "commons_file": "File:Tahsin Jamshid Canada v Qatar 18 June 2026-076 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Tahsin_Jamshid_Canada_v_Qatar_18_June_2026-076_(cropped).jpg",
+      "src": "assets/photos/Q126258395.jpg",
+      "width": 250,
+      "height": 355,
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:qa-tahsin-mohammed-jamshid-2006"
+      ]
+    },
+    {
+      "wikidata": "Q126286305",
+      "subject": "Abdurauf Buriev",
+      "commons_file": "File:Abdurauf Boʻriyev (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Abdurauf_Bo%CA%BBriyev_(cropped).jpg",
+      "src": "assets/photos/Q126286305.jpg",
+      "width": 250,
+      "height": 343,
+      "author": "UmirovaDilshoda",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:uz-abdurauf-buriev-2002"
+      ]
+    },
+    {
+      "wikidata": "Q127230765",
+      "subject": "Alisher Odilov",
+      "commons_file": "File:Alisher Odilov.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Alisher_Odilov.jpg",
+      "src": "assets/photos/Q127230765.jpg",
+      "width": 250,
+      "height": 175,
+      "author": "NOC of Uzbekistan",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:uz-alisher-odilov-2001"
+      ]
+    },
+    {
+      "wikidata": "Q128210255",
+      "subject": "Ibrokhim Ibragimov",
+      "commons_file": "File:Ibrohim Ibrohimov.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Ibrohim_Ibrohimov.jpg",
+      "src": "assets/photos/Q128210255.jpg",
+      "width": 250,
+      "height": 284,
+      "author": "NOC of Uzbekistan",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:uz-ibrokhim-ibragimov-2001"
+      ]
+    },
+    {
+      "wikidata": "Q128210259",
+      "subject": "Saidazamat Mirsaidov",
+      "commons_file": "File:Saidazamat Mirsaidov.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Saidazamat_Mirsaidov.jpg",
+      "src": "assets/photos/Q128210259.jpg",
+      "width": 250,
+      "height": 234,
+      "author": "NOC of Uzbekistan",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:uz-saidazamat-mirsaidov-2001"
+      ]
+    },
+    {
+      "wikidata": "Q129088593",
+      "subject": "Ibrahim Mbaye",
+      "commons_file": "File:Ibrahim Mbaye France v Senegal 16 June 2026-256.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Ibrahim_Mbaye_France_v_Senegal_16_June_2026-256.jpg",
+      "src": "assets/photos/Q129088593.jpg",
+      "width": 250,
+      "height": 375,
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:premier-league-ibrahim-mbaye-388522"
+      ]
+    },
+    {
+      "wikidata": "Q129887028",
+      "subject": "Sean Steur",
+      "commons_file": "File:Sean Steur 07112026 (1).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Sean_Steur_07112026_(1).jpg",
+      "src": "assets/photos/Q129887028.jpg",
+      "width": 250,
+      "height": 325,
+      "author": "Timmy96",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:premier-league-sean-steur-384372"
+      ]
+    },
+    {
+      "wikidata": "Q130442747",
+      "subject": "Max Dowman",
+      "commons_file": "File:1 max dowman 2026b (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:1_max_dowman_2026b_(cropped).jpg",
+      "src": "assets/photos/Q130442747.jpg",
+      "width": 250,
+      "height": 282,
+      "author": "Chensiyuan",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:premier-league-max-dowman-397263"
+      ]
+    },
+    {
+      "wikidata": "Q130539491",
+      "subject": "Shin Minha",
+      "commons_file": "File:261024 FC 서울 vs 강원 (신민하).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:261024_FC_%EC%84%9C%EC%9A%B8_vs_%EA%B0%95%EC%9B%90_(%EC%8B%A0%EB%AF%BC%ED%95%98).jpg",
+      "src": "assets/photos/Q130539491.jpg",
+      "width": 250,
+      "height": 313,
+      "author": "Explicit",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:kr-shin-minha-2005"
+      ]
+    },
+    {
+      "wikidata": "Q130539494",
+      "subject": "Jung Seungbae",
+      "commons_file": "File:250524 FC 서울 vs 수원 (정승배).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:250524_FC_%EC%84%9C%EC%9A%B8_vs_%EC%88%98%EC%9B%90_(%EC%A0%95%EC%8A%B9%EB%B0%B0).jpg",
+      "src": "assets/photos/Q130539494.jpg",
+      "width": 250,
+      "height": 313,
+      "author": "Explicit",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:kr-jung-seungbae-2003"
+      ]
+    },
+    {
+      "wikidata": "Q130902510",
+      "subject": "Alexander Røssing-Lelesiit",
+      "commons_file": "File:2025-03-10 Alexander Røssing-Lelesiit HSV 1.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:2025-03-10_Alexander_R%C3%B8ssing-Lelesiit_HSV_1.jpg",
+      "src": "assets/photos/Q130902510.jpg",
+      "width": 250,
+      "height": 327,
+      "author": "Lanthan2003",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:bundesliga-alexander-r-ssing-lelesiit-384471"
+      ]
+    },
+    {
+      "wikidata": "Q131090282",
+      "subject": "Otto Stange",
+      "commons_file": "File:2025-03-05 Otto Stange HSV pic1.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:2025-03-05_Otto_Stange_HSV_pic1.jpg",
+      "src": "assets/photos/Q131090282.jpg",
+      "width": 250,
+      "height": 295,
+      "author": "Lanthan2003",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:bundesliga-otto-stange-376056"
+      ]
+    },
+    {
+      "wikidata": "Q131379516",
+      "subject": "Yotsakorn Natthasit",
+      "commons_file": "File:Yotsakorn Natthasit Sept11 2026 PTU VS Police TEro.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Yotsakorn_Natthasit_Sept11_2026_PTU_VS_Police_TEro.jpg",
+      "src": "assets/photos/Q131379516.jpg",
+      "width": 250,
+      "height": 553,
+      "author": "Siam.Soccer",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:th-yotsakorn-natthasit-2004"
+      ]
+    },
+    {
+      "wikidata": "Q131460157",
+      "subject": "Ruziboy Fayzullaev",
+      "commons_file": "File:Ruziboy Fayzullaev.webp",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Ruziboy_Fayzullaev.webp",
+      "src": "assets/photos/Q131460157.webp",
+      "width": 250,
+      "height": 310,
+      "author": "NOC of Uzbekistan",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:uz-ruziboy-fayzullaev-2005"
+      ]
+    },
+    {
+      "wikidata": "Q131460159",
+      "subject": "Giyosjon Rizakulov",
+      "commons_file": "File:Giyosjon Rizakulov.webp",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Giyosjon_Rizakulov.webp",
+      "src": "assets/photos/Q131460159.webp",
+      "width": 250,
+      "height": 290,
+      "author": "NOC of Uzbekistan",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:uz-giyosjon-rizakulov-2005"
+      ]
+    },
+    {
+      "wikidata": "Q131460181",
+      "subject": "Samandar Muratbaev",
+      "commons_file": "File:Samandar Murodboyev.webp",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Samandar_Murodboyev.webp",
+      "src": "assets/photos/Q131460181.webp",
+      "width": 250,
+      "height": 234,
+      "author": "NOC of Uzbekistan",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:uz-samandar-muratbaev-2005"
+      ]
+    },
+    {
+      "wikidata": "Q131466230",
+      "subject": "Rio Ngumoha",
+      "commons_file": "File:Rio Ngumoha 04012026 (6).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Rio_Ngumoha_04012026_(6).jpg",
+      "src": "assets/photos/Q131466230.jpg",
+      "width": 250,
+      "height": 315,
+      "author": "Timmy96",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:premier-league-rio-ngumoha-379588"
+      ]
+    },
+    {
+      "wikidata": "Q131471137",
+      "subject": "Asilbek Jumaev",
+      "commons_file": "File:Asilbek Jumayev.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Asilbek_Jumayev.jpg",
+      "src": "assets/photos/Q131471137.jpg",
+      "width": 250,
+      "height": 298,
+      "author": "NOC of Uzbekistan",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:uz-asilbek-jumaev-2005"
+      ]
+    },
+    {
+      "wikidata": "Q131635468",
+      "subject": "Wumitijiang Yusupu / 吾米提江·玉苏普",
+      "commons_file": "File:Umidjan Yusup 2025-05-01 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Umidjan_Yusup_2025-05-01_(cropped).jpg",
+      "src": "assets/photos/Q131635468.jpg",
+      "width": 250,
+      "height": 350,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:cn-wumitijiang-yusupu-2004"
+      ]
+    },
+    {
+      "wikidata": "Q131638263",
+      "subject": "Djylian N'Guessan",
+      "commons_file": "File:N'Guessan asse sr 2425.png",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:N%27Guessan_asse_sr_2425.png",
+      "src": "assets/photos/Q131638263.png",
+      "width": 250,
+      "height": 429,
+      "author": "Paté kroute",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:ligue-1-djylian-n-guessan-398380"
+      ]
+    },
+    {
+      "wikidata": "Q131826846",
+      "subject": "Robinio Vaz",
+      "commons_file": "File:Vaz asse om cdf 2024.png",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Vaz_asse_om_cdf_2024.png",
+      "src": "assets/photos/Q131826846.png",
+      "width": 250,
+      "height": 288,
+      "author": "Paté kroute",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:premier-league-robinio-vaz-377894"
+      ]
+    },
+    {
+      "wikidata": "Q132432615",
+      "subject": "Shion Shinkawa / 新川志音",
+      "commons_file": "File:Azerbaijan U-20 v. Japan U-20, 6 October 2026 (78043).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Azerbaijan_U-20_v._Japan_U-20,_6_October_2026_(78043).jpg",
+      "src": "assets/photos/Q132432615.jpg",
+      "width": 250,
+      "height": 418,
+      "author": "Aykhan Zayedzadeh",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-country-and-club"
+      ],
+      "entity_keys": [
+        "europe:jp-shion-shinkawa-stvv-2026"
+      ]
+    },
+    {
+      "wikidata": "Q132472999",
+      "subject": "Mao Weijie / 毛伟杰",
+      "commons_file": "File:Mao Weijie 2025-04-26 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Mao_Weijie_2025-04-26_(cropped).jpg",
+      "src": "assets/photos/Q132472999.jpg",
+      "width": 250,
+      "height": 298,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:cn-mao-weijie-2005"
+      ]
+    },
+    {
+      "wikidata": "Q132527259",
+      "subject": "Kuai Jiwen / 蒯纪闻",
+      "commons_file": "File:Kuai Jiwen 2025-05-01 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Kuai_Jiwen_2025-05-01_(cropped).jpg",
+      "src": "assets/photos/Q132527259.jpg",
+      "width": 250,
+      "height": 321,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "dossier:genbao-football-base-蒯纪闻"
+      ]
+    },
+    {
+      "wikidata": "Q132672501",
+      "subject": "Alex Xi Yang / 杨希",
+      "commons_file": "File:Alex Yang 2025-06-17 (3) (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Alex_Yang_2025-06-17_(3)_(cropped).jpg",
+      "src": "assets/photos/Q132672501.jpg",
+      "width": 250,
+      "height": 468,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:cn-yang-alex-2005"
+      ]
+    },
+    {
+      "wikidata": "Q132827448",
+      "subject": "Liu Haofan / 刘浩帆",
+      "commons_file": "File:Liu Haofan 2025-04-20 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Liu_Haofan_2025-04-20_(cropped).jpg",
+      "src": "assets/photos/Q132827448.jpg",
+      "width": 250,
+      "height": 381,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:cn-liu-haofan-2003"
+      ]
+    },
+    {
+      "wikidata": "Q133043082",
+      "subject": "Sardorbek Bakhromov",
+      "commons_file": "File:Sardorbek Bahromov.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Sardorbek_Bahromov.jpg",
+      "src": "assets/photos/Q133043082.jpg",
+      "width": 250,
+      "height": 255,
+      "author": "Umarxon III",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:uz-sardorbek-bakhromov-2005"
+      ]
+    },
+    {
+      "wikidata": "Q133105064",
+      "subject": "Lucas Herrington / 卢卡斯·赫林顿",
+      "commons_file": "File:Lucas Herrington Australia v USA 19 June 2026-98 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Lucas_Herrington_Australia_v_USA_19_June_2026-98_(cropped).jpg",
+      "src": "assets/photos/Q133105064.jpg",
+      "width": 250,
+      "height": 375,
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-and-birth-date",
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:au-lucas-herrington-2007",
+        "u19:premier-league-lucas-herrington-392320"
+      ]
+    },
+    {
+      "wikidata": "Q133455007",
+      "subject": "Luca Williams-Barnett",
+      "commons_file": "File:Luca Williams-Barnett No.1 31.10.26.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Luca_Williams-Barnett_No.1_31.10.26.jpg",
+      "src": "assets/photos/Q133455007.jpg",
+      "width": 250,
+      "height": 297,
+      "author": "Ecco4k",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:premier-league-luca-williams-barnett-395939"
+      ]
+    },
+    {
+      "wikidata": "Q133455848",
+      "subject": "He Yiran / 贺一然",
+      "commons_file": "File:He Yiran 2025-06-14 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:He_Yiran_2025-06-14_(cropped).jpg",
+      "src": "assets/photos/Q133455848.jpg",
+      "width": 250,
+      "height": 399,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:cn-he-yiran-2005"
+      ]
+    },
+    {
+      "wikidata": "Q133462797",
+      "subject": "Brian Madjo",
+      "commons_file": "File:Brian Madjo July 2026 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Brian_Madjo_July_2026_(cropped).jpg",
+      "src": "assets/photos/Q133462797.jpg",
+      "width": 250,
+      "height": 355,
+      "author": "MintyGel",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:premier-league-brian-madjo-401451"
+      ]
+    },
+    {
+      "wikidata": "Q133726749",
+      "subject": "Li Xinxiang / 李新翔",
+      "commons_file": "File:Li Xinxiang 2025-05-01 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Li_Xinxiang_2025-05-01_(cropped).jpg",
+      "src": "assets/photos/Q133726749.jpg",
+      "width": 250,
+      "height": 284,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:cn-li-xinxiang-2005"
+      ]
+    },
+    {
+      "wikidata": "Q133733095",
+      "subject": "Kyllian Antonio",
+      "commons_file": "File:Antonio rcl asse 2425.png",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Antonio_rcl_asse_2425.png",
+      "src": "assets/photos/Q133733095.png",
+      "width": 250,
+      "height": 354,
+      "author": "Paté kroute",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:ligue-1-kyllian-antonio-393432"
+      ]
+    },
+    {
+      "wikidata": "Q133866377",
+      "subject": "Jay Robinson",
+      "commons_file": "File:Jay Robinson 22112025 (1) (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Jay_Robinson_22112025_(1)_(cropped).jpg",
+      "src": "assets/photos/Q133866377.jpg",
+      "width": 250,
+      "height": 270,
+      "author": "Timmy96",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:serie-a-jay-robinson-355359"
+      ]
+    },
+    {
+      "wikidata": "Q134513932",
+      "subject": "Hamza Abdelkarim",
+      "commons_file": "File:Hamza Abdelkarim Argentina v Egypt 7 July 2026-005.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Hamza_Abdelkarim_Argentina_v_Egypt_7_July_2026-005.jpg",
+      "src": "assets/photos/Q134513932.jpg",
+      "width": 250,
+      "height": 375,
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:laliga-hamza-abdelkarim-399200"
+      ]
+    },
+    {
+      "wikidata": "Q134530010",
+      "subject": "Yousef Mazraeh",
+      "commons_file": "File:یوسف مزرعه.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:%DB%8C%D9%88%D8%B3%D9%81_%D9%85%D8%B2%D8%B1%D8%B9%D9%87.jpg",
+      "src": "assets/photos/Q134530010.jpg",
+      "width": 250,
+      "height": 313,
+      "author": "Rajabi08",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:ir-yousef-mazraeh-2005"
+      ]
+    },
+    {
+      "wikidata": "Q134543047",
+      "subject": "Mathys Detourbet",
+      "commons_file": "File:Mathys Detourbet sous les couleurs de l'ESTAC Troyes en 2025 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Mathys_Detourbet_sous_les_couleurs_de_l%27ESTAC_Troyes_en_2025_(cropped).jpg",
+      "src": "assets/photos/Q134543047.jpg",
+      "width": 250,
+      "height": 312,
+      "author": "Ybarthaux",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:ligue-1-mathys-detourbet-397994"
+      ]
+    },
+    {
+      "wikidata": "Q134547817",
+      "subject": "Stephen Mfuni",
+      "commons_file": "File:ManCity20240722-044.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:ManCity20240722-044.jpg",
+      "src": "assets/photos/Q134547817.jpg",
+      "width": 250,
+      "height": 167,
+      "author": "Hameltion",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:premier-league-stephen-mfuni-374220"
+      ]
+    },
+    {
+      "wikidata": "Q134570389",
+      "subject": "Ilyas Azizi",
+      "commons_file": "File:Ilyas Azizi.png",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Ilyas_Azizi.png",
+      "src": "assets/photos/Q134570389.png",
+      "width": 250,
+      "height": 457,
+      "author": "Stbann",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:ligue-1-ilyas-azizi-403310"
+      ]
+    },
+    {
+      "wikidata": "Q134608317",
+      "subject": "Emmanuel Mbemba",
+      "commons_file": "File:Emmanuel Mbemba.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Emmanuel_Mbemba.jpg",
+      "src": "assets/photos/Q134608317.jpg",
+      "width": 250,
+      "height": 313,
+      "author": "Malikosp",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:ligue-1-emmanuel-mbemba-403843"
+      ]
+    },
+    {
+      "wikidata": "Q134695414",
+      "subject": "Medin Memeti",
+      "commons_file": "File:Medin Memeti.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Medin_Memeti.jpg",
+      "src": "assets/photos/Q134695414.jpg",
+      "width": 250,
+      "height": 717,
+      "author": "JaumeBG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:au-medin-memeti-2007"
+      ]
+    },
+    {
+      "wikidata": "Q135011891",
+      "subject": "Kang Minjun",
+      "commons_file": "File:250629 FC 서울 vs 포항 (강민준) 3.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:250629_FC_%EC%84%9C%EC%9A%B8_vs_%ED%8F%AC%ED%95%AD_(%EA%B0%95%EB%AF%BC%EC%A4%80)_3.jpg",
+      "src": "assets/photos/Q135011891.jpg",
+      "width": 250,
+      "height": 313,
+      "author": "Explicit",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:kr-kang-minjun-2003"
+      ]
+    },
+    {
+      "wikidata": "Q135484764",
+      "subject": "Zhang Jiaming / 张家鸣",
+      "commons_file": "File:Zhang Jiaming 2025-04-22 (1) (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Zhang_Jiaming_2025-04-22_(1)_(cropped).jpg",
+      "src": "assets/photos/Q135484764.jpg",
+      "width": 250,
+      "height": 573,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:cn-zhang-jiaming-2007"
+      ]
+    },
+    {
+      "wikidata": "Q135909229",
+      "subject": "Huo Shenping / 霍深坪",
+      "commons_file": "File:Huo Shenping 2025-04-20 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Huo_Shenping_2025-04-20_(cropped).jpg",
+      "src": "assets/photos/Q135909229.jpg",
+      "width": 250,
+      "height": 361,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "multi-script-name-and-country",
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "dossier:evergrande-football-school-霍深坪",
+        "player:cn-huo-shenping-2003"
+      ]
+    },
+    {
+      "wikidata": "Q135935620",
+      "subject": "Alexis Vossah",
+      "commons_file": "File:Alexis Vossah.png",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Alexis_Vossah.png",
+      "src": "assets/photos/Q135935620.png",
+      "width": 250,
+      "height": 320,
+      "author": "Stbann",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:ligue-1-alexis-vossah-408251"
+      ]
+    },
+    {
+      "wikidata": "Q136448992",
+      "subject": "Bae Hyunseo / 裴贤瑞",
+      "commons_file": "File:250824 FC 서울 vs 울산 (배현서) 2.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:250824_FC_%EC%84%9C%EC%9A%B8_vs_%EC%9A%B8%EC%82%B0_(%EB%B0%B0%ED%98%84%EC%84%9C)_2.jpg",
+      "src": "assets/photos/Q136448992.jpg",
+      "width": 250,
+      "height": 313,
+      "author": "Explicit",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:kr-bae-hyunseo-2005"
+      ]
+    },
+    {
+      "wikidata": "Q136888329",
+      "subject": "Yang Mingrui / 杨铭锐",
+      "commons_file": "File:Yang Mingrui 2025-04-26 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Yang_Mingrui_2025-04-26_(cropped).jpg",
+      "src": "assets/photos/Q136888329.jpg",
+      "width": 250,
+      "height": 451,
+      "author": "IDontHaveSkype",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:cn-yang-mingrui-2007"
+      ]
+    },
+    {
+      "wikidata": "Q137570377",
+      "subject": "George Hemmings",
+      "commons_file": "File:George Hemmings (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:George_Hemmings_(cropped).jpg",
+      "src": "assets/photos/Q137570377.jpg",
+      "width": 250,
+      "height": 390,
+      "author": "MintyGel",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:premier-league-george-hemmings-366248"
+      ]
+    },
+    {
+      "wikidata": "Q137733792",
+      "subject": "Bara Sapoko Ndiaye",
+      "commons_file": "File:Bara Ndiaye France v Senegal 16 June 2026-229 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Bara_Ndiaye_France_v_Senegal_16_June_2026-229_(cropped).jpg",
+      "src": "assets/photos/Q137733792.jpg",
+      "width": 250,
+      "height": 375,
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:bundesliga-bara-sapoko-ndiaye-409016"
+      ]
+    },
+    {
+      "wikidata": "Q139185338",
+      "subject": "Linus Güther",
+      "commons_file": "File:Linus Güther (2025–26).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Linus_G%C3%BCther_(2025%E2%80%9326).jpg",
+      "src": "assets/photos/Q139185338.jpg",
+      "width": 250,
+      "height": 362,
+      "author": "FriederRöcklerII",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:bundesliga-linus-guther-421735"
+      ]
+    },
+    {
+      "wikidata": "Q139671600",
+      "subject": "Koki Ando / 安藤晃希",
+      "commons_file": "File:Koki Ando 02082026 (2).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Koki_Ando_02082026_(2).jpg",
+      "src": "assets/photos/Q139671600.jpg",
+      "width": 250,
+      "height": 227,
+      "author": "Timmy96",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "multi-script-name-and-country"
+      ],
+      "entity_keys": [
+        "europe:jp-koki-ando-antwerp-2026"
+      ]
+    },
+    {
+      "wikidata": "Q139821864",
+      "subject": "Akol Akon",
+      "commons_file": "File:Akol Akon celebrating with teamate Victor Campuzano during Sydney Derby.png",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Akol_Akon_celebrating_with_teamate_Victor_Campuzano_during_Sydney_Derby.png",
+      "src": "assets/photos/Q139821864.png",
+      "width": 250,
+      "height": 354,
+      "author": "Bol.in.a.bowl",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "player:au-akol-akon-2009"
+      ]
+    },
+    {
+      "wikidata": "Q140057067",
+      "subject": "Saidkhon Khamidov",
+      "commons_file": "File:Saidkhon Khamidov.webp",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Saidkhon_Khamidov.webp",
+      "src": "assets/photos/Q140057067.webp",
+      "width": 250,
+      "height": 272,
+      "author": "NOC of Uzbekistan",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:uz-saidkhon-khamidov-2005"
+      ]
+    },
+    {
+      "wikidata": "Q141158470",
+      "subject": "Mathis Mout",
+      "commons_file": "File:Mathis Mout, Monza vs. Sassuolo 2026-09-18 01 (cropped).jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Mathis_Mout,_Monza_vs._Sassuolo_2026-09-18_01_(cropped).jpg",
+      "src": "assets/photos/Q141158470.jpg",
+      "width": 250,
+      "height": 375,
+      "author": "Nehme1499",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "u19:serie-a-mathis-mout-416515"
+      ]
+    },
+    {
+      "wikidata": "Q141321936",
+      "subject": "Jirapong Pungviravong",
+      "commons_file": "File:Jirapong Pungviravong Sept11 2026 PTU VS Police TEro.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Jirapong_Pungviravong_Sept11_2026_PTU_VS_Police_TEro.jpg",
+      "src": "assets/photos/Q141321936.jpg",
+      "width": 250,
+      "height": 292,
+      "author": "Siam.Soccer",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:th-jirapong-pungviravong-2006"
+      ]
+    },
+    {
+      "wikidata": "Q141441283",
+      "subject": "Anis Soubeir",
+      "commons_file": "File:Anis Soubeir.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Anis_Soubeir.jpg",
+      "src": "assets/photos/Q141441283.jpg",
+      "width": 250,
+      "height": 334,
+      "author": "Biso",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "transfermarkt-id"
+      ],
+      "entity_keys": [
+        "u19:ligue-1-anis-soubeir-3124795"
+      ]
+    },
+    {
+      "wikidata": "Q141749496",
+      "subject": "Jung Hawon / 정하원",
+      "commons_file": "File:260912 전북 vs FC 서울 (정하원) 3.jpg",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:260912_%EC%A0%84%EB%B6%81_vs_FC_%EC%84%9C%EC%9A%B8_(%EC%A0%95%ED%95%98%EC%9B%90)_3.jpg",
+      "src": "assets/photos/Q141749496.jpg",
+      "width": 250,
+      "height": 313,
+      "author": "Explicit",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_methods": [
+        "name-and-birth-date"
+      ],
+      "entity_keys": [
+        "player:kr-jung-hawon-2009"
+      ]
+    }
+  ]
+}

@@ -246,6 +246,8 @@ const UI_COPY = {
     "common.updatedAt": "聚合生成：{date}",
     "common.pageRenderErrorTitle": "页面渲染失败",
     "common.pending": "待补",
+    "photo.credit": "照片：{author}，{license}，来自 Wikimedia Commons",
+    "photo.creditShort": "{license} · {author}",
     "common.none": "暂无",
     "common.unknown": "未知",
     "common.noTags": "无标签",
@@ -664,6 +666,16 @@ const UI_COPY = {
     "dataCenter.tabs.countries": "国家对比",
     "dataCenter.tabs.projects": "青训项目",
     "dataCenter.tabs.coaches": "教练目录",
+    "dataCenter.tabs.photos": "图片来源",
+    "dataCenter.photos.eyebrow": "Photo Credits",
+    "dataCenter.photos.title": "球员照片来源与授权",
+    "dataCenter.photos.summary": "共 {count} 张球员照片，覆盖 {records} 条站内记录，核对日期 {date}。仅收录 Wikimedia Commons 上 CC BY、CC BY-SA、CC0 或公有领域授权的图片；没有自由授权照片的球员显示姓名首字占位。",
+    "dataCenter.photos.flags": "国旗图标来自 flag-icons（MIT 许可，© Panayiotis Lipiridis）。",
+    "dataCenter.photos.player": "球员",
+    "dataCenter.photos.author": "作者",
+    "dataCenter.photos.license": "授权",
+    "dataCenter.photos.file": "Commons 文件",
+    "dataCenter.photos.empty": "当前没有收录球员照片。",
     "dataCenter.quality.eyebrow": "Coverage Quality",
     "dataCenter.quality.title": "数据集覆盖与待补字段",
     "dataCenter.quality.empty": "当前没有可展示的质量元信息。",
@@ -1305,7 +1317,7 @@ const UI_COPY = {
     "overseas.heritage.worldCup.final-squad": "终报名名单",
     "overseas.heritage.worldCup.played": "已出场",
     "overseas.support.eyebrow": "Overseas Player Support",
-    "overseas.support.title": "中国足协海外球员资助政策",
+    "overseas.support.title": "海外球员资助政策（全国与地方）",
     "overseas.support.meta": "{count} 项政策 · 核验至 {date}",
     "overseas.support.empty": "当前还没有可展示的海外资助政策。",
     "overseas.support.scope": "收录口径",
@@ -1324,6 +1336,19 @@ const UI_COPY = {
     "overseas.support.window": "申报期：{start}—{end} {time}（北京时间）",
     "overseas.support.status.first-cycle": "首个周期已启动",
     "overseas.support.status.application-open": "2026 申报中",
+    "overseas.support.status.recipients-noticed": "2026 拟资助名单已公示",
+    "overseas.support.status.first-recipients": "首批受助球员已公布",
+    "overseas.support.level.national": "全国",
+    "overseas.support.level.provincial": "省级",
+    "overseas.support.level.municipal": "市级",
+    "overseas.support.progress": "最新进展",
+    "overseas.support.fund": "资金来源",
+    "overseas.support.recipients": "{label} · {count} 人",
+    "overseas.support.recipientNotice": "公示期：{start}—{end}；{order}",
+    "overseas.support.recipientName": "姓名",
+    "overseas.support.recipientBirth": "出生",
+    "overseas.support.recipientClub": "现效力俱乐部",
+    "overseas.support.recipientCountry": "俱乐部所在国",
     "overseas.training.eyebrow": "Overseas Training Programs",
     "overseas.training.title": "中国球员出国培训计划",
     "overseas.training.meta": "{count} 个计划 · 核验至 {date}",
@@ -1342,6 +1367,7 @@ const UI_COPY = {
     "overseas.training.model.national-team-preparation": "大赛备战集训",
     "overseas.training.model.distributed-club-placement": "多俱乐部分流",
     "overseas.training.model.elite-academy-placement": "精英学院嵌入",
+    "overseas.training.model.provincial-overseas-base": "省市共建海外基地",
     "overseas.coaches.eyebrow": "Coaches",
     "overseas.coaches.title": "五大联赛亚洲教练",
     "overseas.coaches.empty": "当前还没有可展示的五大联赛亚洲教练记录。",
@@ -1539,6 +1565,8 @@ const UI_COPY = {
     "common.updatedAt": "Aggregated: {date}",
     "common.pageRenderErrorTitle": "Page render failed",
     "common.pending": "TBD",
+    "photo.credit": "Photo: {author}, {license}, via Wikimedia Commons",
+    "photo.creditShort": "{license} · {author}",
     "common.none": "N/A",
     "common.unknown": "Unknown",
     "common.noTags": "No tags",
@@ -1957,6 +1985,16 @@ const UI_COPY = {
     "dataCenter.tabs.countries": "Country comparison",
     "dataCenter.tabs.projects": "Programmes",
     "dataCenter.tabs.coaches": "Coaches",
+    "dataCenter.tabs.photos": "Photo credits",
+    "dataCenter.photos.eyebrow": "Photo Credits",
+    "dataCenter.photos.title": "Player photo sources and licences",
+    "dataCenter.photos.summary": "{count} player photos cover {records} site records (checked {date}). Only Wikimedia Commons images under CC BY, CC BY-SA, CC0 or public-domain terms are used; players without a free photo show an initials placeholder.",
+    "dataCenter.photos.flags": "Flag icons come from flag-icons (MIT licence, © Panayiotis Lipiridis).",
+    "dataCenter.photos.player": "Player",
+    "dataCenter.photos.author": "Author",
+    "dataCenter.photos.license": "Licence",
+    "dataCenter.photos.file": "Commons file",
+    "dataCenter.photos.empty": "No player photos are registered yet.",
     "dataCenter.quality.eyebrow": "Coverage Quality",
     "dataCenter.quality.title": "Dataset coverage and missing fields",
     "dataCenter.quality.empty": "No quality metadata is available.",
@@ -2598,7 +2636,7 @@ const UI_COPY = {
     "overseas.heritage.worldCup.final-squad": "Final squad",
     "overseas.heritage.worldCup.played": "Appeared",
     "overseas.support.eyebrow": "Overseas Player Support",
-    "overseas.support.title": "CFA overseas player support policies",
+    "overseas.support.title": "Overseas player support policies (national and local)",
     "overseas.support.meta": "{count} policies · checked through {date}",
     "overseas.support.empty": "No overseas player support policy is available yet.",
     "overseas.support.scope": "Coverage",
@@ -2617,6 +2655,19 @@ const UI_COPY = {
     "overseas.support.window": "Application: {start}–{end} {time} (China time)",
     "overseas.support.status.first-cycle": "First cycle launched",
     "overseas.support.status.application-open": "2026 applications open",
+    "overseas.support.status.recipients-noticed": "2026 recipients on public notice",
+    "overseas.support.status.first-recipients": "First recipients named",
+    "overseas.support.level.national": "National",
+    "overseas.support.level.provincial": "Provincial",
+    "overseas.support.level.municipal": "Municipal",
+    "overseas.support.progress": "Latest progress",
+    "overseas.support.fund": "Funding source",
+    "overseas.support.recipients": "{label} · {count} players",
+    "overseas.support.recipientNotice": "Notice period: {start}–{end}; {order}",
+    "overseas.support.recipientName": "Name",
+    "overseas.support.recipientBirth": "Born",
+    "overseas.support.recipientClub": "Current club",
+    "overseas.support.recipientCountry": "Club country",
     "overseas.training.eyebrow": "Overseas Training Programs",
     "overseas.training.title": "China player development programs abroad",
     "overseas.training.meta": "{count} programs · checked through {date}",
@@ -2635,6 +2686,7 @@ const UI_COPY = {
     "overseas.training.model.national-team-preparation": "Tournament preparation",
     "overseas.training.model.distributed-club-placement": "Distributed club placements",
     "overseas.training.model.elite-academy-placement": "Elite academy placement",
+    "overseas.training.model.provincial-overseas-base": "Provincial–city overseas base",
     "overseas.coaches.eyebrow": "Coaches",
     "overseas.coaches.title": "Asian head coaches in the big five leagues",
     "overseas.coaches.empty": "No big-five Asian coach record is available yet.",
@@ -3951,12 +4003,137 @@ function getSortLocale() {
   return state.language === "en" ? "en" : "zh-CN";
 }
 
+const COUNTRY_FLAG_CODES = {
+  Afghanistan: "af", Albania: "al", Algeria: "dz", Argentina: "ar", Australia: "au", Austria: "at",
+  Azerbaijan: "az", Bahrain: "bh", Bangladesh: "bd", Belarus: "by", Belgium: "be", Bhutan: "bt",
+  "Bosnia and Herzegovina": "ba", Brazil: "br", "Brunei Darussalam": "bn", Cambodia: "kh", Cameroon: "cm",
+  Canada: "ca", Chile: "cl", China: "cn", "China PR": "cn", CHN: "cn", Colombia: "co", "Costa Rica": "cr",
+  "Côte d'Ivoire": "ci", "Ivory Coast": "ci", Croatia: "hr", Cuba: "cu", "Curaçao": "cw", Denmark: "dk",
+  "DPR Korea": "kp", "Korea DPR": "kp", "Dominican Republic": "do", Ecuador: "ec", Egypt: "eg",
+  England: "gb-eng", Fiji: "fj", Finland: "fi", France: "fr", Gabon: "ga", Germany: "de", Greece: "gr",
+  Guam: "gu", "Guinea-Bissau": "gw", Haiti: "ht", Honduras: "hn", "Hong Kong, China": "hk", India: "in",
+  Indonesia: "id", "IR Iran": "ir", Iran: "ir", Iraq: "iq", Israel: "il", Italy: "it", Jamaica: "jm",
+  Japan: "jp", JPN: "jp", Jordan: "jo", "Korea Republic": "kr", KOR: "kr", "South Korea": "kr", Kuwait: "kw",
+  "Kyrgyz Republic": "kg", Laos: "la", Lebanon: "lb", Macau: "mo", Malaysia: "my", Maldives: "mv", Mali: "ml",
+  Mauritania: "mr", Mexico: "mx", Mongolia: "mn", Montenegro: "me", Morocco: "ma", Mozambique: "mz",
+  Myanmar: "mm", Nepal: "np", Netherlands: "nl", "New Caledonia": "nc", "New Zealand": "nz", Nigeria: "ng",
+  "Northern Ireland": "gb-nir", "Northern Mariana Islands": "mp", Norway: "no", Oman: "om", Pakistan: "pk",
+  Palestine: "ps", Panama: "pa", Paraguay: "py", Peru: "pe", Philippines: "ph", Poland: "pl", Portugal: "pt",
+  Qatar: "qa", "Republic of Ireland": "ie", Romania: "ro", Russia: "ru", "Saudi Arabia": "sa",
+  Scotland: "gb-sct", Senegal: "sn", Serbia: "rs", "Sierra Leone": "sl", Singapore: "sg", Slovakia: "sk",
+  Slovenia: "si", Spain: "es", "Sri Lanka": "lk", Sweden: "se", Switzerland: "ch", Syria: "sy", Tahiti: "pf",
+  Tajikistan: "tj", Tanzania: "tz", Thailand: "th", "Trinidad and Tobago": "tt", Turkey: "tr", "Türkiye": "tr",
+  Turkmenistan: "tm", Uganda: "ug", Ukraine: "ua", "United Arab Emirates": "ae", "United States": "us",
+  USA: "us", Uruguay: "uy", Uzbekistan: "uz", Venezuela: "ve", Vietnam: "vn", Wales: "gb-wls", Yemen: "ye"
+};
+
 function formatCountryName(value) {
   if (!value) {
     return t("common.pending");
   }
 
   return COUNTRY_LABELS[state.language]?.[value] ?? COUNTRY_LABELS.zh[value] ?? value;
+}
+
+function resolveCountryFlagCodes(value) {
+  const text = String(value ?? "").trim();
+  if (!text) {
+    return [];
+  }
+
+  const direct = COUNTRY_FLAG_CODES[text] ?? COUNTRY_FLAG_CODES[text.replace(/\s+U-?\d+$/i, "")];
+  if (direct) {
+    return [direct];
+  }
+
+  if (text.includes(" / ")) {
+    const codes = text.split(" / ").map((part) => COUNTRY_FLAG_CODES[part.trim()]);
+    return codes.every(Boolean) ? [...new Set(codes)].slice(0, 6) : [];
+  }
+
+  const region = text.includes(",") ? COUNTRY_FLAG_CODES[text.split(",").pop().trim()] : null;
+  return region ? [region] : [];
+}
+
+function renderCountryFlag(value) {
+  return resolveCountryFlagCodes(value)
+    .map((code) => `<img class="flag-icon" src="./assets/flags/${code}.svg" alt="" width="20" height="15" loading="lazy" decoding="async">`)
+    .join("");
+}
+
+function renderCountryLabel(value, label = formatCountryName(value)) {
+  const flag = renderCountryFlag(value);
+  return flag ? `<span class="country-label">${flag}${escapeHtml(label)}</span>` : escapeHtml(label);
+}
+
+let playerPhotoIndexSource = null;
+let playerPhotoIndex = new Map();
+
+function getPlayerPhotoIndex() {
+  const registry = state.overview?.player_photos ?? null;
+  if (registry !== playerPhotoIndexSource) {
+    playerPhotoIndexSource = registry;
+    playerPhotoIndex = new Map();
+    for (const photo of registry?.photos ?? []) {
+      for (const key of photo.entity_keys ?? []) {
+        playerPhotoIndex.set(key, photo);
+      }
+    }
+  }
+  return playerPhotoIndex;
+}
+
+function findPlayerPhoto(keys) {
+  const index = getPlayerPhotoIndex();
+  for (const key of [keys].flat()) {
+    if (key && index.has(key)) {
+      return index.get(key);
+    }
+  }
+  return null;
+}
+
+function getNameInitials(name) {
+  const text = String(name ?? "").trim();
+  if (!text) {
+    return "?";
+  }
+  if (/[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/.test(text)) {
+    return [...text.replace(/[\s·・]/g, "")][0];
+  }
+  return text
+    .split(/[\s-]+/)
+    .filter(Boolean)
+    .slice(0, 2)
+    .map((part) => part[0].toUpperCase())
+    .join("");
+}
+
+function renderPlayerAvatar(keys, name, size = "sm") {
+  const photo = findPlayerPhoto(keys);
+  if (!photo) {
+    return `<span class="player-avatar player-avatar-${size} player-avatar-placeholder" aria-hidden="true">${escapeHtml(getNameInitials(name))}</span>`;
+  }
+  const credit = t("photo.credit", { author: photo.author, license: photo.license });
+  return `<img class="player-avatar player-avatar-${size}" src="./${escapeHtml(photo.src)}" alt="${escapeHtml(name)}" title="${escapeHtml(credit)}" loading="lazy" decoding="async">`;
+}
+
+function renderPlayerInfoboxImage(keys, name) {
+  const photo = findPlayerPhoto(keys);
+  if (!photo) {
+    return "";
+  }
+  const license = photo.license_url
+    ? `<a href="${escapeHtml(photo.license_url)}" target="_blank" rel="noreferrer">${escapeHtml(photo.license)}</a>`
+    : escapeHtml(photo.license);
+  return `
+    <figure class="infobox-image">
+      <a href="${escapeHtml(photo.commons_url)}" target="_blank" rel="noreferrer">
+        <img src="./${escapeHtml(photo.src)}" alt="${escapeHtml(name)}" width="${Number(photo.width)}" height="${Number(photo.height)}" loading="lazy" decoding="async">
+      </a>
+      <figcaption>${escapeHtml(name)}<br><span class="photo-credit">${escapeHtml(photo.author)} · ${license} · <a href="${escapeHtml(photo.commons_url)}" target="_blank" rel="noreferrer">Wikimedia Commons</a></span></figcaption>
+    </figure>
+  `;
 }
 
 function formatPosition(value) {
@@ -4707,6 +4884,7 @@ function renderDossierPlayer(player, member = null, dossier = null) {
   return `
     <article class="academy-player-card">
       <div class="academy-player-heading">
+        ${renderPlayerAvatar([`dossier:${player.id}`, player.player_id ? `player:${player.player_id}` : ""], player.local_name || player.name, "md")}
         <div>
           <h4>${nameMarkup}</h4>
           <p class="small-note">${escapeHtml(player.name)} · ${escapeHtml(localizeText(player.role))}</p>
@@ -5723,7 +5901,7 @@ function renderTournamentTeamRosterCard(team) {
   return `
     <details class="archive-lineup-toggle team-roster-card"${team.role === "china" ? " open" : ""}>
       <summary>
-        <strong>${escapeHtml(formatCountryName(team.country))}</strong>
+        <strong>${renderCountryLabel(team.country)}</strong>
         · ${escapeHtml(formatTournamentGroupName(team.group))}
         · ${escapeHtml(t(`tournamentDetail.teams.status.${team.squad_status}`))}
         ${entries.length > 0 ? `· ${escapeHtml(t("tournamentDetail.teams.listed", { count: entries.length }))}` : ""}
@@ -5764,7 +5942,7 @@ function renderRegionalHistorySummaryCard(entry) {
 
   return `
     <article class="stack-card">
-      <h3>${escapeHtml(formatCountryName(entry.country))}</h3>
+      <h3>${renderCountryLabel(entry.country)}</h3>
       <p>${escapeHtml(t("tournamentDetail.history.appearances", { count: entry.appearances ?? 0 }))}</p>
       <p>${escapeHtml(t("tournamentDetail.history.bestFinish", { stage: formatTournamentHistoryStage(entry.best_finish) }))}</p>
       ${bestYears ? `<p class="small-note">${escapeHtml(t("tournamentDetail.history.bestYears", { years: bestYears }))}</p>` : ""}
@@ -5797,7 +5975,7 @@ function renderRegionalHistoryTable(history) {
               (row) => `
                 <tr>
                   <td>${escapeHtml(String(row.edition ?? "-"))}</td>
-                  <td>${escapeHtml(formatCountryName(row.host ?? "-"))}</td>
+                  <td>${renderCountryLabel(row.host ?? "-")}</td>
                   <td>${escapeHtml(formatTournamentHistoryStage(row.china_pr))}</td>
                   <td>${escapeHtml(formatTournamentHistoryStage(row.japan))}</td>
                   <td>${escapeHtml(formatTournamentHistoryStage(row.korea_republic))}</td>
@@ -5845,7 +6023,7 @@ function renderRegionalWatchGroupCard(group, regionalWatch) {
 
   return `
     <article class="stack-card">
-      <h3>${escapeHtml(formatCountryName(group.country))}</h3>
+      <h3>${renderCountryLabel(group.country)}</h3>
       <div class="chip-row">
         <span class="chip">${escapeHtml(t("tournamentDetail.watch.sampleCount", { count: players.length, label: poolLabel }))}</span>
         <span class="chip">${escapeHtml(t("tournamentDetail.watch.overseasCount", { count: overseasPlayers.length }))}</span>
@@ -5861,7 +6039,7 @@ function renderRegionalWatchGroupCard(group, regionalWatch) {
               ${overseasPlayers
                 .map(
                   (player) =>
-                    `<li>${renderPlayerLink(player)} · ${escapeHtml(formatClubName(player.registration_club?.name ?? t("common.pending")))} · ${escapeHtml(formatCountryName(player.registration_club?.country ?? t("common.pending")))}</li>`
+                    `<li>${renderPlayerLink(player)} · ${escapeHtml(formatClubName(player.registration_club?.name ?? t("common.pending")))} · ${renderCountryLabel(player.registration_club?.country ?? t("common.pending"))}</li>`
                 )
                 .join("")}
             </ul>
@@ -6822,7 +7000,7 @@ function renderScoutingWatchlist() {
       return `
         <article class="player-card">
           <div class="chip-row">
-            <span class="chip">${escapeHtml(formatCountryName(record.country))}</span>
+            <span class="chip">${renderCountryLabel(record.country)}</span>
             <span class="chip">${escapeHtml(String(record.birth_year))}</span>
             <span class="chip">${escapeHtml(t(`players.scouting.type.${record.report_type}`))}</span>
           </div>
@@ -6844,7 +7022,7 @@ function renderScoutingWatchlist() {
       .map(
         (collection) => `
           <a class="primary-link primary-link-inline" href="${escapeHtml(collection.url)}" target="_blank" rel="noreferrer">
-            ${escapeHtml(localizeText(collection.name))} · ${escapeHtml(formatCountryName(collection.country))}
+            ${escapeHtml(localizeText(collection.name))} · ${renderCountryLabel(collection.country)}
           </a>
         `
       )
@@ -6870,7 +7048,7 @@ function renderScoutingWatchlist() {
       .map((lead) => `
         <article class="player-card">
           <div class="chip-row">
-            <span class="chip">${escapeHtml(formatCountryName(lead.nationality))}</span>
+            <span class="chip">${renderCountryLabel(lead.nationality)}</span>
             <span class="chip">${escapeHtml(String(lead.birth_year))}</span>
             <span class="chip">${escapeHtml(t("players.scouting.eyeball.relation"))}</span>
             <span class="chip">${escapeHtml(t("players.scouting.eyeball.boundary"))}</span>
@@ -7032,9 +7210,10 @@ function renderPlayerMarketValueRankingPanel(title, coverageLabel, players, amou
                 (player, index) => `
                   <article class="market-ranking-row">
                     <span class="market-ranking-rank">${String(index + 1).padStart(2, "0")}</span>
+                    ${renderPlayerAvatar(`player:${player.id}`, getPlayerPrimaryName(player))}
                     <div class="market-ranking-body">
                       <a class="market-ranking-link" href="${buildPlayerDetailUrl(player.id)}">${escapeHtml(getPlayerPrimaryName(player))}</a>
-                      <p class="small-note">${escapeHtml(formatCountryName(player.country))} · ${escapeHtml(formatAgeBand(player.age_band))} · ${escapeHtml(formatPosition(player.primary_position))} · ${escapeHtml(getPlayerAffiliation(player).directoryTeam)}</p>
+                      <p class="small-note">${renderCountryLabel(player.country)} · ${escapeHtml(formatAgeBand(player.age_band))} · ${escapeHtml(formatPosition(player.primary_position))} · ${escapeHtml(getPlayerAffiliation(player).directoryTeam)}</p>
                       <p class="small-note">${escapeHtml(metaBuilder(player))}</p>
                     </div>
                     <div class="market-ranking-value">
@@ -7088,9 +7267,10 @@ function renderHistoricalMarketValueRankingPanel() {
                 return `
                   <article class="market-ranking-row">
                     <span class="market-ranking-rank">${String(rank).padStart(2, "0")}</span>
+                    ${renderPlayerAvatar(`mvp:${entry.id}`, primaryName)}
                     <div class="market-ranking-body">
                       <a class="market-ranking-link" href="${escapeHtml(entry.transfermarkt.market_value_url)}" target="_blank" rel="noreferrer">${escapeHtml(primaryName)}</a>
-                      <p class="small-note">${escapeHtml(secondaryName)} · ${escapeHtml(formatCountryName(entry.country))}</p>
+                      <p class="small-note">${escapeHtml(secondaryName)} · ${renderCountryLabel(entry.country)}</p>
                       <p class="small-note">${escapeHtml(t("players.rankings.historyMeta", {
                         club: formatClubName(entry.peak.club),
                         date: formatDate(entry.peak.date),
@@ -7206,12 +7386,17 @@ function renderPlayerCard(player, compact) {
   return `
     <article class="player-card ${compact ? "player-card-compact" : ""}">
       <div class="chip-row">
-        <span class="chip">${escapeHtml(formatCountryName(player.country))}</span>
+        <span class="chip">${renderCountryLabel(player.country)}</span>
         <span class="chip">${formatAgeBand(player.age_band)}</span>
         ${player.foreignRegistration ? `<span class="chip accent-chip">${formatBucket(player.overseasBucket)}</span>` : ""}
       </div>
-      <h3>${escapeHtml(primaryName)}</h3>
-      ${secondaryNames ? `<p class="small-note">${escapeHtml(secondaryNames)}</p>` : ""}
+      <div class="player-card-head">
+        ${renderPlayerAvatar(`player:${player.id}`, primaryName, "md")}
+        <div>
+          <h3>${escapeHtml(primaryName)}</h3>
+          ${secondaryNames ? `<p class="small-note">${escapeHtml(secondaryNames)}</p>` : ""}
+        </div>
+      </div>
       <p>${escapeHtml(formatPosition(player.primary_position))} · ${escapeHtml(formatAge(player.age))}</p>
       <p class="small-note">${escapeHtml(affiliation.directoryTeam || t("players.card.clubPending"))} · ${escapeHtml(formatLeagueSystem(player.currentLeagueSystem))}</p>
       ${marketValueSummary ? `<p class="small-note">${escapeHtml(marketValueSummary)}</p>` : ""}
@@ -7249,14 +7434,19 @@ function renderCurrentOverseasItem(item, compact) {
   return `
     <article class="player-card ${compact ? "player-card-compact" : ""}">
       <div class="chip-row">
-        <span class="chip">${escapeHtml(formatCountryName(item.country))}</span>
+        <span class="chip">${renderCountryLabel(item.country)}</span>
         <span class="chip accent-chip">${formatBucket(item.overseasBucket)}</span>
         <span class="chip team-level-chip team-level-${escapeHtml(item.overseasTeamLevel)}">${escapeHtml(formatOverseasTeamLevel(item.overseasTeamLevel))}</span>
         ${historical ? "" : `<span class="chip">${formatAgeBand(item.age_band)}</span>`}
         ${renderOverseasReviewChip(item)}
       </div>
-      <h3>${escapeHtml(primaryName)}</h3>
-      ${secondaryNames ? `<p class="small-note">${escapeHtml(secondaryNames)}</p>` : ""}
+      <div class="player-card-head">
+        ${renderPlayerAvatar(historical ? `history:${item.id}` : `player:${item.id}`, primaryName, "md")}
+        <div>
+          <h3>${escapeHtml(primaryName)}</h3>
+          ${secondaryNames ? `<p class="small-note">${escapeHtml(secondaryNames)}</p>` : ""}
+        </div>
+      </div>
       ${historical ? "" : `<p>${escapeHtml(formatPosition(item.primary_position))} · ${escapeHtml(formatAge(item.age))}</p>`}
       <p>${escapeHtml(t("overseas.card.affiliation", { value: club || t("players.card.clubPending") }))}</p>
       <p>${escapeHtml(t("home.overseasCard.league", { value: league || t("common.unknown") }))}</p>
@@ -7300,10 +7490,15 @@ function renderPlayerTableRow(player) {
   return `
     <tr>
       <td>
-        <strong>${escapeHtml(primaryName)}</strong>
-        <div class="small-note">${escapeHtml(secondaryNames || "-")}</div>
+        <div class="table-player">
+          ${renderPlayerAvatar(`player:${player.id}`, primaryName)}
+          <div>
+            <strong>${escapeHtml(primaryName)}</strong>
+            <div class="small-note">${escapeHtml(secondaryNames || "-")}</div>
+          </div>
+        </div>
       </td>
-      <td>${escapeHtml(formatCountryName(player.country))}</td>
+      <td>${renderCountryLabel(player.country)}</td>
       <td>${escapeHtml(formatAge(player.age))}</td>
       <td>${renderPlayerTableMarketValue(player)}</td>
       <td>${escapeHtml(affiliation.directoryTeam || "-")}</td>
@@ -7338,7 +7533,7 @@ function renderDetailInfoCard(eyebrow, title, items) {
             (item) => `
               <div class="info-row">
                 <dt>${escapeHtml(item.label)}</dt>
-                <dd>${escapeHtml(item.value)}</dd>
+                <dd>${item.html ?? escapeHtml(item.value)}</dd>
               </div>
             `
           )
@@ -7493,7 +7688,7 @@ function renderPlayerDetailPage() {
         .map((text) => `<p class="hero-milestone">${escapeHtml(text)}</p>`)
         .join("")}
       <div class="chip-row">
-        <span class="chip">${escapeHtml(formatCountryName(player.country))}</span>
+        <span class="chip">${renderCountryLabel(player.country)}</span>
         <span class="chip">${formatAgeBand(player.age_band)}</span>
         <span class="chip">${escapeHtml(affiliation.system)}</span>
         ${(player.focus_tags ?? []).slice(0, 5).map((tag) => `<span class="chip">${escapeHtml(formatTag(tag))}</span>`).join("")}
@@ -7505,6 +7700,7 @@ function renderPlayerDetailPage() {
       </div>
     </div>
     <aside class="hero-spotlight status-spotlight">
+      ${renderPlayerInfoboxImage(`player:${player.id}`, displayName)}
       <p class="eyebrow">${escapeHtml(t("playerDetail.status.eyebrow"))}</p>
       <h2>${escapeHtml(t("playerDetail.status.title"))}</h2>
       <dl class="status-list">
@@ -7541,7 +7737,7 @@ function renderPlayerDetailPage() {
       : []),
     { label: t("playerDetail.stats.nameEn"), value: names.en || t("common.pending") },
     { label: t("playerDetail.stats.birthYear"), value: birthYear },
-    { label: t("playerDetail.stats.country"), value: formatCountryName(player.country) },
+    { label: t("playerDetail.stats.country"), value: formatCountryName(player.country), html: renderCountryLabel(player.country) },
     { label: t("playerDetail.stats.position"), value: formatPosition(player.primary_position) },
     { label: t("playerDetail.stats.tags"), value: formatTagList((player.focus_tags ?? []).slice(0, 5)) }
   ];
@@ -7742,7 +7938,7 @@ function renderTournamentGroupCard(group) {
       <h3>${escapeHtml(formatTournamentGroupName(group.name))}</h3>
       ${group.host ? `<p class="small-note">${escapeHtml(t("tournamentDetail.field.groupHost", { host: formatCountryName(group.host) }))}</p>` : ""}
       <div class="chip-row">
-        ${(group.teams ?? []).map((team) => `<span class="chip">${escapeHtml(formatCountryName(team))}</span>`).join("")}
+        ${(group.teams ?? []).map((team) => `<span class="chip">${renderCountryLabel(team)}</span>`).join("")}
       </div>
     </article>
   `;
@@ -7772,7 +7968,7 @@ function renderTournamentField(tournament, elements) {
           .map(
             (entry) => `
               <span class="chip tournament-team-chip">
-                ${escapeHtml(formatCountryName(entry.team))}
+                ${renderCountryLabel(entry.team)}
                 <small>${escapeHtml(getTournamentEntryStatusLabel(entry.entry_status))}</small>
               </span>
             `
@@ -7958,7 +8154,7 @@ function renderKnockoutFixtureCard(match, round) {
   const detail = match.winner
     ? `${localizeText({ zh: "晋级", en: "Advanced" })}：${formatCountryName(match.winner)}${penalty}`
     : `${localizeText({ zh: "待赛", en: "Scheduled" })}${match.venue ? ` · ${escapeHtml(match.venue)}` : ""}`;
-  return `<article class="stack-card"><p class="eyebrow">${escapeHtml(formatDate(match.date))} · ${escapeHtml(round)}</p><h3>${escapeHtml(formatCountryName(match.home))}${score}${escapeHtml(formatCountryName(match.away))}</h3><p class="small-note">${escapeHtml(detail)}</p></article>`;
+  return `<article class="stack-card"><p class="eyebrow">${escapeHtml(formatDate(match.date))} · ${escapeHtml(round)}</p><h3>${renderCountryLabel(match.home)}${score}${renderCountryLabel(match.away)}</h3><p class="small-note">${escapeHtml(detail)}</p></article>`;
 }
 
 function renderCfiScoutingMap(report) {
@@ -8009,8 +8205,8 @@ function renderU17WorldCupPage() {
     return `
       <article class="stack-card">
         <p class="eyebrow">${escapeHtml(formatDate(match.date))}</p>
-        <h3>${escapeHtml(formatCountryName(match.home))} ${escapeHtml(match.score)} ${escapeHtml(formatCountryName(match.away))}${penalty}</h3>
-        <p class="small-note">晋级：${escapeHtml(formatCountryName(match.winner))}</p>
+        <h3>${renderCountryLabel(match.home)} ${escapeHtml(match.score)} ${renderCountryLabel(match.away)}${penalty}</h3>
+        <p class="small-note">晋级：${renderCountryLabel(match.winner)}</p>
       </article>
     `;
   }).join("");
@@ -8037,7 +8233,7 @@ function renderU17WorldCupPage() {
   document.querySelector("#u17ChinaMatches").innerHTML = tournament.china_matches.map((match) => `
     <article class="stack-card">
       <p class="eyebrow">${escapeHtml(formatDate(match.date))} · ${escapeHtml(match.stage)}</p>
-      <h3>${escapeHtml(formatCountryName("China PR"))} ${match.score_for}-${match.score_against} ${escapeHtml(formatCountryName(match.opponent))}</h3>
+      <h3>${renderCountryLabel("China PR")} ${match.score_for}-${match.score_against} ${renderCountryLabel(match.opponent)}</h3>
       <p class="small-note">${match.result === "W" ? "胜" : match.result === "D" ? "平" : "负"}</p>
     </article>
   `).join("");
@@ -8180,7 +8376,7 @@ function renderTournamentDetailPage() {
               ? `
                 <p class="timeline-label">${escapeHtml(t("tournamentDetail.context.focusTeams"))}</p>
                 <div class="chip-row">
-                  ${focusTeams.map((team) => `<span class="chip">${escapeHtml(formatCountryName(team))}</span>`).join("")}
+                  ${focusTeams.map((team) => `<span class="chip">${renderCountryLabel(team)}</span>`).join("")}
                 </div>
               `
               : ""
@@ -8267,7 +8463,7 @@ function renderTournamentDetailPage() {
         const reportName = player && entry.name !== getPlayerPrimaryName(player)
           ? ` <span class="small-note">(${escapeHtml(entry.name)})</span>` : "";
         const score = entry.score == null ? "" : ` · ${escapeHtml(localizeText({ zh: "角色评分", en: "Role score" }))}: ${entry.score}`;
-        return `<article class="stack-card"><h3>${name}${reportName}</h3><p>${escapeHtml(formatCountryName(entry.country))} · ${escapeHtml(entry.role)}${score}</p></article>`;
+        return `<article class="stack-card"><h3>${name}${reportName}</h3><p>${renderCountryLabel(entry.country)} · ${escapeHtml(entry.role)}${score}</p></article>`;
       }).join("");
     }
   }
@@ -8286,14 +8482,14 @@ function renderTournamentDetailPage() {
       const chinaMatch = archiveTournament.china_knockout_match;
       const chinaCard = chinaMatch
         ? chinaMatch.status === "played"
-          ? `<article class="stack-card"><h3>${escapeHtml(localizeText({ zh: "中国队 32 强赛", en: "China PR Round of 32" }))}</h3><p>${escapeHtml(formatDate(chinaMatch.date))} · ${escapeHtml(formatCountryName("China PR"))} ${escapeHtml(chinaMatch.score)} ${escapeHtml(formatCountryName(chinaMatch.opponent))}</p><p class="small-note">${escapeHtml(localizeText({ zh: "止步 32 强", en: "Eliminated in the Round of 32" }))}</p></article>`
-          : `<article class="stack-card"><h3>${escapeHtml(localizeText({ zh: "中国队下一场", en: "China PR next match" }))}</h3><p>${escapeHtml(formatDate(chinaMatch.date))} · ${escapeHtml(localizeText({ zh: "三十二强赛", en: chinaMatch.stage }))}</p><p>${escapeHtml(formatCountryName("China PR"))} vs ${escapeHtml(formatCountryName(chinaMatch.opponent))}</p><p class="small-note">${escapeHtml(formatFixtureKickoffs(chinaMatch))}</p></article>`
+          ? `<article class="stack-card"><h3>${escapeHtml(localizeText({ zh: "中国队 32 强赛", en: "China PR Round of 32" }))}</h3><p>${escapeHtml(formatDate(chinaMatch.date))} · ${renderCountryLabel("China PR")} ${escapeHtml(chinaMatch.score)} ${renderCountryLabel(chinaMatch.opponent)}</p><p class="small-note">${escapeHtml(localizeText({ zh: "止步 32 强", en: "Eliminated in the Round of 32" }))}</p></article>`
+          : `<article class="stack-card"><h3>${escapeHtml(localizeText({ zh: "中国队下一场", en: "China PR next match" }))}</h3><p>${escapeHtml(formatDate(chinaMatch.date))} · ${escapeHtml(localizeText({ zh: "三十二强赛", en: chinaMatch.stage }))}</p><p>${renderCountryLabel("China PR")} vs ${renderCountryLabel(chinaMatch.opponent)}</p><p class="small-note">${escapeHtml(formatFixtureKickoffs(chinaMatch))}</p></article>`
         : "";
       const resultCards = knockoutUpdate.round_of_32_results.map((match) => {
         const penalty = match.penalty_score
           ? ` · ${escapeHtml(localizeText({ zh: "点球", en: "pens" }))} ${escapeHtml(match.penalty_score)}`
           : "";
-        return `<article class="stack-card"><p class="eyebrow">${escapeHtml(formatDate(match.date))} · ${escapeHtml(localizeText({ zh: "32 强", en: "Round of 32" }))}</p><h3>${escapeHtml(formatCountryName(match.home))} ${escapeHtml(match.score)} ${escapeHtml(formatCountryName(match.away))}${penalty}</h3><p class="small-note">${escapeHtml(localizeText({ zh: "晋级", en: "Advanced" }))}：${escapeHtml(formatCountryName(match.winner))}</p></article>`;
+        return `<article class="stack-card"><p class="eyebrow">${escapeHtml(formatDate(match.date))} · ${escapeHtml(localizeText({ zh: "32 强", en: "Round of 32" }))}</p><h3>${renderCountryLabel(match.home)} ${escapeHtml(match.score)} ${renderCountryLabel(match.away)}${penalty}</h3><p class="small-note">${escapeHtml(localizeText({ zh: "晋级", en: "Advanced" }))}：${renderCountryLabel(match.winner)}</p></article>`;
       }).join("");
       const roundOf16Cards = (knockoutUpdate.round_of_16_matches ?? []).map((match) =>
         renderKnockoutFixtureCard(match, localizeText({ zh: "16 强", en: "Round of 16" }))
@@ -9026,7 +9222,7 @@ function renderPathwaysPage() {
 
   intro.innerHTML = `
     <div>
-      <p class="eyebrow">${escapeHtml(formatCountryName(system.country))}</p>
+      <p class="eyebrow">${renderCountryLabel(system.country)}</p>
       <h2>${escapeHtml(localizeText(system.name))}</h2>
       <p>${escapeHtml(localizeText(system.summary))}</p>
     </div>
@@ -9125,7 +9321,7 @@ function getCatalogQuality(kind, entry) {
 
 function initializeDataCenterPage() {
   const params = new URLSearchParams(window.location.search);
-  const allowedViews = new Set(["quality", "countries", "projects", "coaches"]);
+  const allowedViews = new Set(["quality", "countries", "projects", "coaches", "photos"]);
   state.dataCenter.view = allowedViews.has(params.get("view")) ? params.get("view") : "quality";
   state.dataCenter.projectQuery = params.get("pq") ?? "";
   state.dataCenter.projectCountry = params.get("pcountry") ?? "all";
@@ -9171,7 +9367,48 @@ function renderDataCenterPage() {
   renderDataDirectoryControls();
   renderProjectDirectory();
   renderCoachDirectory();
+  renderPhotoCredits();
   renderDataCenterView();
+}
+
+function renderPhotoCredits() {
+  const node = document.querySelector("#dataPhotoCredits");
+  if (!node) return;
+  const registry = state.overview?.player_photos;
+  const photos = registry?.photos ?? [];
+  if (photos.length === 0) {
+    node.innerHTML = `<div class="empty-inline">${escapeHtml(t("dataCenter.photos.empty"))}</div>`;
+    return;
+  }
+  const records = photos.reduce((total, photo) => total + (photo.entity_keys?.length ?? 0), 0);
+  const rows = [...photos]
+    .sort((left, right) => (left.subject ?? left.wikidata).localeCompare(right.subject ?? right.wikidata, getSortLocale()))
+    .map((photo) => {
+      const license = photo.license_url
+        ? `<a href="${escapeHtml(photo.license_url)}" target="_blank" rel="noreferrer">${escapeHtml(photo.license)}</a>`
+        : escapeHtml(photo.license);
+      const label = photo.commons_file.replace(/^File:/, "").replace(/\.[a-z]+$/i, "").replace(/_/g, " ");
+      return `
+        <tr>
+          <td><img class="player-avatar player-avatar-sm" src="./${escapeHtml(photo.src)}" alt="" loading="lazy" decoding="async"></td>
+          <td>${escapeHtml(photo.subject ?? "-")} <a class="small-note" href="https://www.wikidata.org/wiki/${escapeHtml(photo.wikidata)}" target="_blank" rel="noreferrer">${escapeHtml(photo.wikidata)}</a></td>
+          <td>${escapeHtml(photo.author)}</td>
+          <td class="nowrap-cell">${license}</td>
+          <td><a href="${escapeHtml(photo.commons_url)}" target="_blank" rel="noreferrer">${escapeHtml(label)}</a></td>
+        </tr>
+      `;
+    })
+    .join("");
+  node.innerHTML = `
+    <p class="section-note">${escapeHtml(t("dataCenter.photos.summary", { count: photos.length, records, date: formatDate(registry.checked_at) }))}</p>
+    <p class="small-note">${escapeHtml(t("dataCenter.photos.flags"))} <a href="https://github.com/lipis/flag-icons" target="_blank" rel="noreferrer">github.com/lipis/flag-icons</a></p>
+    <div class="table-shell">
+      <table class="wikitable photo-credit-table">
+        <thead><tr><th></th><th>${escapeHtml(t("dataCenter.photos.player"))}</th><th>${escapeHtml(t("dataCenter.photos.author"))}</th><th>${escapeHtml(t("dataCenter.photos.license"))}</th><th>${escapeHtml(t("dataCenter.photos.file"))}</th></tr></thead>
+        <tbody>${rows}</tbody>
+      </table>
+    </div>
+  `;
 }
 
 function renderDataCenterView() {
@@ -9283,7 +9520,7 @@ function renderDataCountryComparison() {
       </tr></thead>
       <tbody>${rows.map((row) => `
         <tr>
-          <th>${escapeHtml(formatCountryName(row.country))}</th>
+          <th>${renderCountryLabel(row.country)}</th>
           <td>${escapeHtml(row.system_nodes)}</td>
           <td>${escapeHtml(row.registration_categories)}</td>
           <td>${escapeHtml(row.age_bands.join(" / "))}</td>
@@ -9374,7 +9611,7 @@ function renderProjectDirectoryCard(entry) {
         <span class="chip quality-chip quality-${escapeHtml(entry.quality.status)}">${escapeHtml(getLabel(DATA_QUALITY_STATUS_LABELS, entry.quality.status, entry.quality.status))}</span>
       </div>
       <h3>${escapeHtml(localizeText(entry.name))}</h3>
-      <p class="small-note">${escapeHtml(formatCountryName(entry.country))} · ${escapeHtml(getLabel(YOUTH_COMPETITION_TYPE_LABELS, entry.project_type, humanizeTag(entry.project_type)))}</p>
+      <p class="small-note">${renderCountryLabel(entry.country)} · ${escapeHtml(getLabel(YOUTH_COMPETITION_TYPE_LABELS, entry.project_type, humanizeTag(entry.project_type)))}</p>
       <p>${escapeHtml(localizeText(entry.summary))}</p>
       <p class="small-note">${escapeHtml(t("dataCenter.card.sources", { count: entry.sources.length, tier: getLabel(DATA_SOURCE_TIER_LABELS, tier, tier) }))}</p>
       <p class="small-note">${escapeHtml(t("dataCenter.card.checked", { date: entry.quality.checked_at ? formatDate(entry.quality.checked_at) : t("common.pending") }))}</p>
@@ -9434,7 +9671,7 @@ function renderCoachDirectoryCard(entry) {
         <span class="chip quality-chip quality-${escapeHtml(entry.quality.status)}">${escapeHtml(getLabel(DATA_QUALITY_STATUS_LABELS, entry.quality.status, entry.quality.status))}</span>
       </div>
       <h3>${escapeHtml(displayName)}</h3>
-      <p class="small-note">${escapeHtml(entry.nationality ? formatCountryName(entry.nationality) : t("common.pending"))}</p>
+      <p class="small-note">${renderCountryLabel(entry.nationality)}</p>
       <p>${escapeHtml(entry.roles.join(" / ") || t("common.pending"))}</p>
       <p class="small-note">${escapeHtml(entry.organizations.join(" · ") || t("common.pending"))}</p>
       ${recordSummary ? `<p class="small-note">${escapeHtml(recordSummary)}</p>` : ""}
@@ -9582,7 +9819,7 @@ function renderArchiveTournamentCard(tournament) {
           <span class="chip">${formatStatus(tournament.status)}</span>
         </div>
       </div>
-      <p>${formatRange(tournament.date_range)} · ${escapeHtml(formatCountryName(tournament.host))}</p>
+      <p>${formatRange(tournament.date_range)} · ${renderCountryLabel(tournament.host)}</p>
       <p>${escapeHtml(titleResult)}</p>
       ${fieldSummary}
       <p class="small-note">${escapeHtml(t("tournaments.archive.chinaSummary", { summary: localizeText(tournament.china_summary) }))}</p>
@@ -10019,8 +10256,13 @@ function renderEuropeTopLeaguePlayerName(player) {
     : [player.name?.native, player.name?.en];
   const secondary = [...new Set(secondaryNames.filter((name) => name && name !== primary))].join(" · ");
   return `
-    <strong>${escapeHtml(primary)}</strong>
-    ${secondary ? `<div class="small-note">${escapeHtml(secondary)}</div>` : ""}
+    <div class="table-player">
+      ${renderPlayerAvatar(`europe:${player.id}`, primary)}
+      <div>
+        <strong>${escapeHtml(primary)}</strong>
+        ${secondary ? `<div class="small-note">${escapeHtml(secondary)}</div>` : ""}
+      </div>
+    </div>
   `;
 }
 
@@ -10106,7 +10348,7 @@ function renderEuropeTopLeaguesSnapshot() {
           <div class="europe-league-rank">#${league.rank}</div>
           <div>
             <h3>${escapeHtml(league.league)}</h3>
-            <p class="small-note">${escapeHtml(formatEuropeTopLeagueCountry(league.association))}</p>
+            <p class="small-note">${renderCountryLabel(league.association, formatEuropeTopLeagueCountry(league.association))}</p>
           </div>
           <div class="europe-league-numbers">
             <p><span>${escapeHtml(t("overseas.europeTop.coefficient"))}</span><strong>${league.coefficient.toFixed(3)}</strong></p>
@@ -10160,7 +10402,7 @@ function renderEuropeTopLeaguesSnapshot() {
                     (player) => `
                       <tr>
                         <td>${renderEuropeTopLeaguePlayerName(player)}</td>
-                        <td>${escapeHtml(formatEuropeTopLeagueCountry(player.country))}</td>
+                        <td>${renderCountryLabel(player.country, formatEuropeTopLeagueCountry(player.country))}</td>
                         <td>${escapeHtml(player.club)}</td>
                         <td>${escapeHtml(formatEuropeTopLeaguePosition(player.position))}</td>
                         <td>${escapeHtml(t(player.loan ? "overseas.europeTop.loan" : "overseas.europeTop.registered"))}</td>
@@ -10207,7 +10449,7 @@ function renderEuropeTopLeaguesSnapshot() {
               <tr>
                 <td><strong>${displayedRank}</strong></td>
                 <td>${renderEuropeTopLeaguePlayerName(player)}</td>
-                <td>${escapeHtml(formatEuropeTopLeagueCountry(player.country))}</td>
+                <td>${renderCountryLabel(player.country, formatEuropeTopLeagueCountry(player.country))}</td>
                 <td>${escapeHtml(player.league)}</td>
                 <td>${escapeHtml(player.club)}</td>
                 <td><strong>${escapeHtml(player.market_value.display)}</strong></td>
@@ -10394,7 +10636,7 @@ function renderBigFivePage() {
         <thead>
           <tr>
             <th>${escapeHtml(t("bigFive.matrix.league"))}</th>
-            ${BIG_FIVE_COUNTRY_ORDER.map((country) => `<th>${escapeHtml(formatEuropeTopLeagueCountry(country))}</th>`).join("")}
+            ${BIG_FIVE_COUNTRY_ORDER.map((country) => `<th>${renderCountryLabel(country, formatEuropeTopLeagueCountry(country))}</th>`).join("")}
           </tr>
         </thead>
         <tbody>
@@ -10437,7 +10679,7 @@ function renderBigFivePage() {
       return `
         <section class="big-five-country">
           <header>
-            <h3>${escapeHtml(formatEuropeTopLeagueCountry(country))}</h3>
+            <h3>${renderCountryLabel(country, formatEuropeTopLeagueCountry(country))}</h3>
             <span class="section-note">${group.length}</span>
           </header>
           ${
@@ -10573,9 +10815,9 @@ function renderBigFiveU19() {
               return `
                 <tr>
                   <td>${index + 1}</td>
-                  <td><a href="${escapeHtml(player.source_url)}" target="_blank" rel="noreferrer"><strong>${escapeHtml(player.name)}</strong></a></td>
+                  <td><div class="table-player">${renderPlayerAvatar(`u19:${player.id}`, player.name)}<a href="${escapeHtml(player.source_url)}" target="_blank" rel="noreferrer"><strong>${escapeHtml(player.name)}</strong></a></div></td>
                   <td>${escapeHtml(player.birth_date)}${tmBirth}</td>
-                  <td>${escapeHtml(player.nationality ? formatCountryName(player.nationality) : "-")}</td>
+                  <td>${player.nationality ? renderCountryLabel(player.nationality) : "-"}</td>
                   <td>${escapeHtml(player.position ? formatEuropeTopLeaguePosition(BIG_FIVE_U19_POSITIONS[player.position]) : "-")}</td>
                   <td>${escapeHtml(formatClubName(player.club))}</td>
                   <td>${escapeHtml(league ? leagueName(league) : player.league_id)}</td>
@@ -10685,7 +10927,7 @@ function renderOverseasPage() {
     .map(
       (entry) => `
         <article class="stat-card">
-          <p class="stat-label">${escapeHtml(formatCountryName(entry.country))}</p>
+          <p class="stat-label">${renderCountryLabel(entry.country)}</p>
           <p class="stat-value">${entry.currentCount}</p>
           <p class="small-note">${escapeHtml(t("overseas.comparison.current"))}</p>
           <p class="small-note">${escapeHtml(t("overseas.comparison.history", { count: entry.verifiedRecords }))}</p>
@@ -10732,7 +10974,7 @@ function renderOverseasPage() {
     .map((item, index) => {
       if (historicalYearMode) return renderHistoricalRecordCard(item);
       const heading = index === 0 || filteredCurrent[index - 1].country !== item.country
-        ? `<h3 class="overseas-country-heading">${escapeHtml(formatCountryName(item.country))}</h3>` : "";
+        ? `<h3 class="overseas-country-heading">${renderCountryLabel(item.country)}</h3>` : "";
       return heading + renderCurrentOverseasItem(item, false);
     })
     .join("");
@@ -10761,7 +11003,7 @@ function renderOverseasPage() {
   countryNotes.innerHTML = selectedCountry
     ? `
         <article class="stack-card">
-          <h3>${escapeHtml(formatCountryName(selectedCountry.country))}</h3>
+          <h3>${renderCountryLabel(selectedCountry.country)}</h3>
           <p class="small-note">${escapeHtml(localizeText(selectedCountry.notes, t("overseas.countryNotes.noNote")))}</p>
         </article>
         ${
@@ -10960,9 +11202,12 @@ function renderChinaNaturalizedPlayerCard(profile) {
         <span class="chip">${escapeHtml(t(`overseas.naturalized.status.${profile.china_team_status}`))}</span>
         <span class="chip">${escapeHtml(t(`overseas.naturalized.path.${profile.naturalization_path}`))}</span>
       </div>
-      <h3>${escapeHtml(profile.china_name)} / ${escapeHtml(profile.name)}</h3>
+      <div class="player-card-head">
+        ${renderPlayerAvatar(`naturalized:${profile.id}`, profile.china_name || profile.name, "md")}
+        <h3>${escapeHtml(profile.china_name)} / ${escapeHtml(profile.name)}</h3>
+      </div>
       ${formerNames.length > 0 ? `<p class="small-note">${escapeHtml(formerNames.join(" · "))}</p>` : ""}
-      <p class="small-note">${escapeHtml(t("overseas.naturalized.birthCountry", { country: formatCountryName(profile.birth_country) }))} · ${escapeHtml(t("overseas.naturalized.position", { position: profile.position }))}</p>
+      <p class="small-note">${escapeHtml(t("overseas.naturalized.birthCountry", { country: "" }))}${renderCountryLabel(profile.birth_country)} · ${escapeHtml(t("overseas.naturalized.position", { position: profile.position }))}</p>
       <p>${escapeHtml(localizeText(profile.summary))}</p>
       <p class="timeline-label">${escapeHtml(t("overseas.naturalized.career"))}</p>
       <ul class="mini-bullet-list coach-record-list">
@@ -10999,7 +11244,10 @@ function renderChineseHeritagePlayerCard(profile) {
         <span class="chip">${escapeHtml(teamLine)}</span>
         ${worldCup ? `<span class="chip">${escapeHtml(t(`overseas.heritage.worldCup.${worldCup.squad_status}`))}</span>` : ""}
       </div>
-      <h3>${escapeHtml(displayName)}</h3>
+      <div class="player-card-head">
+        ${renderPlayerAvatar(`heritage:${profile.id}`, profile.local_name || profile.name, "md")}
+        <h3>${escapeHtml(displayName)}</h3>
+      </div>
       <p class="timeline-label">${escapeHtml(t("overseas.heritage.heritage"))}</p>
       <p>${escapeHtml(localizeText(profile.heritage_summary))}</p>
       <p class="timeline-label">${escapeHtml(t("overseas.heritage.football"))}</p>
@@ -11040,6 +11288,7 @@ function renderOverseasSupportPolicyCard(policy) {
   return `
     <article class="story-card">
       <div class="chip-row">
+        ${policy.scope_level ? `<span class="chip">${escapeHtml(t(`overseas.support.level.${policy.scope_level}`))}</span>` : ""}
         <span class="chip">${escapeHtml(t(`overseas.support.status.${policy.status}`))}</span>
         <span class="chip">${escapeHtml(policy.period)}</span>
       </div>
@@ -11070,13 +11319,62 @@ function renderOverseasSupportPolicyCard(policy) {
           ${policy.covered_costs.map((item) => `<li>${escapeHtml(localizeText(item))}</li>`).join("")}
         </ul>
       ` : ""}
+      ${policy.funding_note ? `
+        <p class="timeline-label">${escapeHtml(t("overseas.support.fund"))}</p>
+        <p>${escapeHtml(localizeText(policy.funding_note))}</p>
+      ` : ""}
       <p class="timeline-label">${escapeHtml(t("overseas.support.application"))}</p>
       <p>${escapeHtml(localizeText(policy.application_note))}</p>
+      ${policy.progress_note ? `
+        <p class="timeline-label">${escapeHtml(t("overseas.support.progress"))}</p>
+        <p>${escapeHtml(localizeText(policy.progress_note))}</p>
+      ` : ""}
+      ${renderOverseasSupportRecipientList(policy.recipient_list)}
       <p class="timeline-label">${escapeHtml(t("overseas.support.boundary"))}</p>
       <p class="small-note">${escapeHtml(localizeText(policy.boundary_note))}</p>
       <p class="timeline-label">${escapeHtml(t("overseas.support.sources"))}</p>
       <div class="pill-row">${renderLinkPills(policy.source_links ?? [])}</div>
     </article>
+  `;
+}
+
+function renderOverseasSupportRecipientList(list) {
+  if (!list?.entries?.length) {
+    return "";
+  }
+  return `
+    <details class="support-recipient-list">
+      <summary>${escapeHtml(t("overseas.support.recipients", { label: localizeText(list.label), count: list.entries.length }))}</summary>
+      <p class="small-note">${escapeHtml(t("overseas.support.recipientNotice", {
+        start: formatDate(list.notice_period?.start),
+        end: formatDate(list.notice_period?.end),
+        order: localizeText(list.ordering_note)
+      }))}</p>
+      <div class="table-wrap">
+        <table class="wikitable">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>${escapeHtml(t("overseas.support.recipientName"))}</th>
+              <th>${escapeHtml(t("overseas.support.recipientBirth"))}</th>
+              <th>${escapeHtml(t("overseas.support.recipientClub"))}</th>
+              <th>${escapeHtml(t("overseas.support.recipientCountry"))}</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${list.entries.map((entry, index) => `
+              <tr>
+                <td>${index + 1}</td>
+                <td>${escapeHtml(entry.name)}</td>
+                <td>${escapeHtml(String(entry.birth_year))}</td>
+                <td>${escapeHtml(entry.club)}</td>
+                <td>${renderCountryLabel(entry.club_country)}</td>
+              </tr>
+            `).join("")}
+          </tbody>
+        </table>
+      </div>
+    </details>
   `;
 }
 
@@ -11131,7 +11429,7 @@ function renderHistoricalRecordCard(record) {
   return `
     <article class="story-card">
       <div class="chip-row">
-        <span class="chip">${escapeHtml(formatCountryName(record.country))}</span>
+        <span class="chip">${renderCountryLabel(record.country)}</span>
         <span class="chip">${formatBucket(record.bucket)}</span>
         <span class="chip">${escapeHtml(record.season)}</span>
       </div>
@@ -11200,7 +11498,7 @@ function renderBigFiveAsianCoachCard(coach) {
   return `
     <article class="story-card">
       <div class="chip-row">
-        <span class="chip">${escapeHtml(formatCountryName(coach.nationality))}</span>
+        <span class="chip">${renderCountryLabel(coach.nationality)}</span>
         <span class="chip">${escapeHtml(getCoachScopeLabel(coach))}</span>
         <span class="chip">${escapeHtml(coach.first_big_five_spell ?? "")}</span>
       </div>

@@ -1,6 +1,6 @@
 # 数据字典
 
-更新时间：2026-12-13
+更新时间：2026-12-17
 
 本文解释仓库中核心 JSON 文件和常用字段。程序化校验范围见 `docs/validation.md`，数据流见 `docs/data-flow.md`，来源状态规则见 `docs/research/data-governance-and-quality-rules.md`。
 
@@ -12,6 +12,7 @@
 | `data/raw/tournaments.json` | 当前页面使用的赛事卡片。 | 是 |
 | `data/raw/tournament-archive.json` | 历史赛事、赛果、中国队档案和来源版本。 | 是 |
 | `data/raw/overseas-history.json` | 中日韩留洋历史、分层 bucket 和 featured records。 | 是 |
+| `data/raw/player-photos.json` | Wikimedia Commons 自由许可球员照片登记表；缩略图在 `assets/photos/`。 | 由 `scripts/collect-player-photos.mjs` 生成，可人工复核 |
 | `data/raw/europe-top-leagues-japan-korea.json` | UEFA 前八协会男子顶级联赛日韩一线队完整赛季快照、协会系数和可核身价。 | 是 |
 | `data/raw/big-five-asian-coaches.json` | 五大联赛亚洲教练主表和边界说明。 | 是 |
 | `data/raw/asian-coaches.json` | 五大联赛之外的亚洲主教练实体、任期、范围和官方来源。 | 是 |
@@ -322,6 +323,8 @@ loader 在内存数据中保留 `name_verification` 供质量统计使用，并�
 全球华裔球员观察与中国归化球员专题相互独立。华裔背景不推导中国国籍、中国队参赛资格或个人身份认同；`representation_status` 区分成年国脚、青年国脚、资格观察、已绑定其他足协和战时非正式代表。`world_cup_2026` 仅用于有 FIFA 名单或比赛证据的本届参赛球员。
 
 海外资助政策不并入当前留洋人数。`status` 只表示数据核查时的计划阶段；符合年龄、注册或赛事条件不等于申报成功，申报也不等于已经公示、签约或获款。`support_items` 保留固定金额、区间和系数说明；`reported_upper_bound` 必须标明理论上限，不得写成保底金额。`non_subsidy_boundaries` 用于明确 FIFA/中国足协培训补偿、联合机制补偿属于培养机构之间的补偿，不是发给球员或家庭的海外生活补贴。
+
+每项政策必须有 `scope_level`（`national` 或 `municipal`），全国与地方政策分开呈现、不合并人数。已公示名单写入 `recipient_list`：`label`、`published_at`、`notice_period`、`ordering_note` 和 `entries`；公示名单只表示进入公示，不推导签约、出境或获款。
 
 出国培训计划不并入当前留洋人数。`model` 区分国字号整队驻外、大赛备战集训、多俱乐部分流和精英学院嵌入；`participant_scope` 必须保留首批、累计或报道冲突口径。项目成员、海外训练、当地注册、正式比赛和成年职业出口不能互相推导。万达逐名专题当前固定 2012—2016 五批；2017 年第六批只作为有官方来源的项目时间线事实，取得完整名单前不修改五批人数契约。
 

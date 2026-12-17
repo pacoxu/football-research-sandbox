@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>数据质量与对比 | 青训球员追踪站</title>
     <meta name="description" content="查看研究样本的数据完整度、来源等级、复核时效、国家青训对比、项目目录与教练目录。" />
-    <link rel="stylesheet" href="./assets/styles.css?v=20260725-friend-links" />
+    <link rel="stylesheet" href="./assets/styles.css?v=20261217-wiki-style" />
   </head>
   <body data-page="data-center">
     <div class="site-shell">
@@ -58,6 +58,7 @@
             <button class="switch-button" type="button" data-view="countries" data-i18n="dataCenter.tabs.countries">国家对比</button>
             <button class="switch-button" type="button" data-view="projects" data-i18n="dataCenter.tabs.projects">青训项目</button>
             <button class="switch-button" type="button" data-view="coaches" data-i18n="dataCenter.tabs.coaches">教练目录</button>
+            <button class="switch-button" type="button" data-view="photos" data-i18n="dataCenter.tabs.photos">图片来源</button>
           </div>
         </section>
 
@@ -139,6 +140,18 @@
           <div id="dataCoachGrid" class="system-card-grid data-directory-grid"></div>
           <div id="dataCoachEmpty" class="empty-state" hidden data-i18n="dataCenter.coaches.empty">没有符合当前筛选的教练记录。</div>
         </section>
+
+        <section id="dataPhotosPanel" class="data-view-panel" data-panel="photos" hidden>
+          <div class="content-panel">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow" data-i18n="dataCenter.photos.eyebrow">Photo Credits</p>
+                <h2 data-i18n="dataCenter.photos.title">球员照片来源与授权</h2>
+              </div>
+            </div>
+            <div id="dataPhotoCredits"></div>
+          </div>
+        </section>
       </main>
 
       <footer class="site-footer">
@@ -153,6 +166,6 @@
         </nav>
       </footer>
     </div>
-    <script type="module" src="./assets/app.js?v=20261004-youth-disputes"></script>
+    <script type="module" src="./assets/app.js?v=20261217-wiki-style"></script>
   </body>
 </html>

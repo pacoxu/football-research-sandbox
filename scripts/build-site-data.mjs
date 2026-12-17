@@ -53,6 +53,7 @@ export async function buildSiteData({ outputDirectory = paths.site } = {}) {
     youth_development_systems: dataset.youthDevelopmentSystems,
     spain_football_system: dataset.spainFootballSystem,
     women_football: dataset.womenFootball,
+    player_photos: dataset.playerPhotos,
     club_name_overrides: dataset.clubNameOverrides,
     tournament_name_overrides: dataset.tournamentNameOverrides
   };
