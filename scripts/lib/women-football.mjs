@@ -1,15 +1,17 @@
-const editionStatuses = new Set(["completed", "cancelled", "in-progress"]);
+const editionStatuses = new Set(["completed", "cancelled", "in-progress", "upcoming"]);
 const chinaStages = new Set([
   "not-in-finals",
   "group-stage",
   "round-of-16",
   "quarter-final-scheduled",
   "quarter-final",
+  "qualifying",
   "not-applicable"
 ]);
 const buckets = new Set(["big-five", "europe-other", "americas", "oceania"]);
 const appearanceStatuses = new Set(["appeared", "registration-reported"]);
 const verificationStatuses = new Set(["verified", "mixed-source", "provisional", "needs-review"]);
+const qualifyingStatuses = new Set(["draw-held", "qualifying", "qualified", "pending"]);
 const expectedEditionIds = [
   "fifa-u17-womens-world-cup-2008",
   "fifa-u17-womens-world-cup-2010",
@@ -21,7 +23,8 @@ const expectedEditionIds = [
   "fifa-u17-womens-world-cup-2022",
   "fifa-u17-womens-world-cup-2024",
   "fifa-u17-womens-world-cup-2025",
-  "fifa-u17-womens-world-cup-2026"
+  "fifa-u17-womens-world-cup-2026",
+  "fifa-u17-womens-world-cup-2027"
 ];
 const expectedChinaStages = {
   "fifa-u17-womens-world-cup-2008": "not-in-finals",
@@ -34,7 +37,8 @@ const expectedChinaStages = {
   "fifa-u17-womens-world-cup-2022": "group-stage",
   "fifa-u17-womens-world-cup-2024": "not-in-finals",
   "fifa-u17-womens-world-cup-2025": "round-of-16",
-  "fifa-u17-womens-world-cup-2026": "quarter-final"
+  "fifa-u17-womens-world-cup-2026": "quarter-final",
+  "fifa-u17-womens-world-cup-2027": "qualifying"
 };
 const expectedChampions = {
   "fifa-u17-womens-world-cup-2008": "Korea DPR",
@@ -48,6 +52,18 @@ const expectedChampions = {
   "fifa-u17-womens-world-cup-2025": "Korea DPR",
   "fifa-u17-womens-world-cup-2026": "Nigeria"
 };
+const expectedAfcGroups = {
+  A: ["China PR", "Korea Republic", "India", "Chinese Taipei"],
+  B: ["Korea DPR", "Thailand", "Philippines", "Myanmar"],
+  C: ["Japan", "Australia", "Vietnam", "Indonesia"]
+};
+const expectedConcacafGroups = {
+  A: ["Canada", "Dominican Republic", "Honduras", "Bermuda"],
+  B: ["United States", "El Salvador", "Nicaragua", "Cuba"],
+  C: ["Costa Rica", "Puerto Rico", "Panama", "Guatemala"],
+  D: ["Mexico", "Haiti", "Jamaica", "Guyana"]
+};
+const expectedQualified2027 = ["Morocco", "New Zealand", "New Caledonia"];
 const expectedBigFiveIds = ["wsl", "liga-f", "frauen-bundesliga", "premiere-ligue", "serie-a-femminile"];
 const expectedPlayerIds = [
   "wang-shuang",
@@ -79,6 +95,20 @@ function validateLocalizedText(value, label) {
 
 function assertHttps(value, label) {
   assert(typeof value === "string" && /^https:\/\//.test(value), `Invalid source URL on ${label}`);
+}
+
+function validateDrawGroups(groups, expected, label) {
+  assert(Array.isArray(groups) && groups.length === Object.keys(expected).length, `Unexpected group count on ${label}`);
+  const seen = new Set();
+  for (const group of groups) {
+    const expectedTeams = expected[group.id];
+    assert(Array.isArray(expectedTeams), `Unexpected group id on ${label}: ${group.id}`);
+    assert(JSON.stringify(group.teams) === JSON.stringify(expectedTeams), `Unexpected teams in ${label} group ${group.id}`);
+    for (const team of group.teams) {
+      assert(!seen.has(team), `Duplicate team in ${label}: ${team}`);
+      seen.add(team);
+    }
+  }
 }
 
 export function validateWomenFootball(payload) {
@@ -134,6 +164,8 @@ export function validateWomenFootball(payload) {
     "2026 quarter-final must record the 1-2 loss to Brazil"
   );
   assert(quarterFinal.opponent === "Brazil" && quarterFinal.date === "2026-11-01", "Unexpected 2026 quarter-final pairing");
+  const upcoming2027 = tournament.editions.find((edition) => edition.id === "fifa-u17-womens-world-cup-2027");
+  assert(upcoming2027.status === "upcoming" && upcoming2027.host === "Morocco", "2027 edition must stay upcoming in Morocco");
   for (const match of china2026.matches) {
     assert(verificationStatuses.has(match.verification_status), `Invalid match verification on ${match.id}`);
     assertHttps(match.source_url, match.id);
@@ -142,6 +174,38 @@ export function validateWomenFootball(payload) {
     if (match.played) {
       assert(typeof match.scoreline === "string" && match.scoreline.length > 0, `Missing scoreline on ${match.id}`);
       assert(Number.isInteger(match.china_goals) && Number.isInteger(match.opponent_goals), `Missing goals on ${match.id}`);
+    }
+  }
+
+  const morocco2027 = tournament.morocco_2027;
+  assert(morocco2027?.finals_draw?.status === "not-held", "2027 finals draw must stay unheld");
+  validateLocalizedText(morocco2027.finals_draw.note, "morocco_2027.finals_draw.note");
+  assert(
+    JSON.stringify(morocco2027.qualified.map((entry) => entry.team)) === JSON.stringify(expectedQualified2027),
+    "2027 qualified teams drifted"
+  );
+  for (const entry of morocco2027.qualified) {
+    validateLocalizedText(entry.note, `morocco_2027.qualified.${entry.team}`);
+    assertHttps(entry.source_url, `morocco_2027.qualified.${entry.team}`);
+  }
+  assert(Array.isArray(morocco2027.qualifying_draws) && morocco2027.qualifying_draws.length === 6, "Expected six 2027 qualifying paths");
+  const afc = morocco2027.qualifying_draws.find((entry) => entry.id === "afc-u17-womens-asian-cup-2027");
+  const concacaf = morocco2027.qualifying_draws.find((entry) => entry.id === "concacaf-womens-u17-qualifiers-2027");
+  assert(afc?.status === "draw-held" && afc.china_group === "A" && afc.slots === 4, "Unexpected AFC 2027 draw");
+  assert(afc.date_range.start === "2027-04-02" && afc.date_range.end === "2027-04-18", "Unexpected AFC 2027 dates");
+  validateDrawGroups(afc.groups, expectedAfcGroups, "AFC 2027");
+  validateLocalizedText(afc.qualification_rule, "afc-u17-womens-asian-cup-2027.qualification_rule");
+  assertHttps(afc.source_url, afc.id);
+  assert(concacaf?.status === "draw-held" && concacaf.slots === 4, "Unexpected Concacaf 2027 draw");
+  validateDrawGroups(concacaf.groups, expectedConcacafGroups, "Concacaf 2027");
+  validateLocalizedText(concacaf.qualification_rule, "concacaf-womens-u17-qualifiers-2027.qualification_rule");
+  assertHttps(concacaf.source_url, concacaf.id);
+  for (const path of morocco2027.qualifying_draws) {
+    assert(qualifyingStatuses.has(path.status), `Invalid qualifying status on ${path.id}`);
+    validateLocalizedText(path.tournament, `${path.id}.tournament`);
+    assertHttps(path.source_url, path.id);
+    if (path.status !== "draw-held") {
+      validateLocalizedText(path.note, `${path.id}.note`);
     }
   }
 

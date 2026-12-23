@@ -4,6 +4,17 @@ All notable project data-model, generation, and documentation changes should be 
 
 This project tracks research data, so changelog entries should separate code changes, data-scope changes, major data additions, and corrections.
 
+## 2026-12-23
+
+### Added
+
+- Recorded the 2027 FIFA U-17 Women's World Cup as upcoming in Morocco. The finals draw is stored as not held.
+- Added the 22 December 2026 AFC U-17 Women's Asian Cup draw and the 18 November 2026 Concacaf Women's U-17 Qualifiers draw. China PR are in Asian Cup Group A with Korea Republic, India and Chinese Taipei.
+
+### Data Scope Notes
+
+- 2027 finals groups are not inferred. Morocco, New Zealand and New Caledonia are the only stored qualified teams. UEFA qualifying remains open; CAF and CONMEBOL draws stay pending. The 2026 edition stays closed with Nigeria champions and China PR's 1-2 quarter-final loss to Brazil.
+
 ## 2026-12-17 (Player photos, flags, Wikipedia-style layout and Zhejiang overseas plans)
 
 ### Added
