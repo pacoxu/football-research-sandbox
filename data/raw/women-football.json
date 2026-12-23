@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-13",
+  "checked_at": "2026-12-23",
   "summary": {
-    "zh": "本页收录国际足联 U17 女足世界杯届次、中国队决赛圈路径，以及中国女足球员旅欧和女子五大联赛样本。2026 年赛事已于 11 月 7 日结束：中国队首次打进八强，八强 1 比 2 负巴西；尼日利亚在决赛 2 比 1 胜日本夺冠。",
-    "en": "This page records FIFA U-17 Women's World Cup editions, China PR's finals path, and Chinese players' European moves alongside the women's big five. The 2026 tournament ended on 7 November: China PR reached a first quarter-final and lost 1-2 to Brazil, and Nigeria beat Japan 2-1 in the final."
+    "zh": "本页收录国际足联 U17 女足世界杯届次、中国队决赛圈路径，以及中国女足球员旅欧和女子五大联赛样本。2026 年赛事已于 11 月 7 日结束：中国队首次打进八强，八强 1 比 2 负巴西；尼日利亚在决赛 2 比 1 胜日本夺冠。2027 年正赛抽签尚未举行；已公布的是亚洲杯和中北美预选赛分组。",
+    "en": "This page records FIFA U-17 Women's World Cup editions, China PR's finals path, and Chinese players' European moves alongside the women's big five. The 2026 tournament ended on 7 November: China PR reached a first quarter-final and lost 1-2 to Brazil, and Nigeria beat Japan 2-1 in the final. The 2027 finals draw has not been held; the published draws are the Asian Cup and Concacaf qualifiers."
   },
   "scope_note": {
     "zh": "这是研究样本，不是中国足协或国际足联的全量名单。女子五大联赛指英格兰女足超级联赛、西班牙 Liga F、德国女足甲级联赛、法国女足超级联赛和意大利女足甲级联赛。美国 NWSL、瑞士女超、葡萄牙女超、苏格兰女足联赛和澳大利亚女足联赛另列。加盟报道不等于出场次数；媒体转述的场次不写入统计字段。",
@@ -31,8 +31,8 @@
         "cadence": "annual",
         "finals_teams": 24,
         "note": {
-          "zh": "2025 年起与男足 U17 世界杯同为每年一届。摩洛哥主办 2025 至 2029 年的连续五届；2026 是其中第二届。",
-          "en": "From 2025 the tournament is annual, alongside the men's U-17 World Cup. Morocco is hosting five straight editions from 2025 through 2029; 2026 is the second of those."
+          "zh": "2025 年起与男足 U17 世界杯同为每年一届。摩洛哥主办 2025 至 2029 年的连续五届；2027 是其中第三届。",
+          "en": "From 2025 the tournament is annual, alongside the men's U-17 World Cup. Morocco is hosting five straight editions from 2025 through 2029; 2027 is the third of those."
         }
       }
     ],
@@ -238,6 +238,24 @@
           "en": "China PR won Group E, beat France on penalties in the round of 16 and lost 1-2 to Brazil in their first quarter-final. Nigeria beat Japan 2-1 in the final; Korea DPR took third place."
         },
         "source_url": "https://www.fifa.com/en/tournaments/womens/u17womensworldcup/morocco-2026"
+      },
+      {
+        "id": "fifa-u17-womens-world-cup-2027",
+        "year": 2027,
+        "host": "Morocco",
+        "status": "upcoming",
+        "finals_teams": 24,
+        "champion": null,
+        "runner_up": null,
+        "third_place": null,
+        "fourth_place": null,
+        "final_score": null,
+        "china_stage": "qualifying",
+        "china_summary": {
+          "zh": "中国队尚未获得 2027 年决赛圈资格。正赛抽签未举行。中国队作为东道主进入 2027 年 U17 女足亚洲杯 A 组，同组为韩国、印度和中国台北；亚洲杯前四名获得世界杯资格。",
+          "en": "China PR have not qualified for the 2027 finals. The finals draw has not been held. As hosts they are in Group A of the 2027 AFC U-17 Women's Asian Cup with Korea Republic, India and Chinese Taipei. The top four at that Asian Cup qualify for the World Cup."
+        },
+        "source_url": "https://www.the-afc.com/en/national/afc_u17_asian_cup.html/news/china-2027-road-to-glory-paved"
       }
     ],
     "china_2026": {
@@ -360,6 +378,179 @@
             "zh": "新华社拉巴特 11 月 1 日电记录中国先入一球后被巴西 1 比 2 逆转，止步八强；进球者出自同一稿件，国际足联比赛中心页面本次未逐条回核。",
             "en": "Xinhua's Rabat report of 1 November records China PR taking the lead before losing 1-2 to Brazil. Scorers come from the same report; the FIFA match-centre page was not checked line by line."
           }
+        }
+      ]
+    },
+    "morocco_2027": {
+      "finals_draw": {
+        "status": "not-held",
+        "note": {
+          "zh": "2027 年摩洛哥 U17 女足世界杯正赛抽签尚未举行。决赛圈分组不能预写。已确定的是主办地摩洛哥、24 队规模，以及部分资格赛抽签和已出线球队。",
+          "en": "The finals draw for the 2027 FIFA U-17 Women's World Cup in Morocco has not been held. Finals groups are not inferred. What is confirmed is the Morocco host, the 24-team field, some qualifying draws, and the teams already qualified."
+        }
+      },
+      "qualified": [
+        {
+          "team": "Morocco",
+          "path": "host",
+          "note": {
+            "zh": "摩洛哥以 2025 至 2029 年连续主办身份进入 2027 年决赛圈。",
+            "en": "Morocco enter the 2027 finals as hosts of the 2025-2029 cycle."
+          },
+          "source_url": "https://inside.fifa.com/organisation/news/morocco-awarded-multi-year-hosting-rights-to-fifa-u-17-womens-world-cup-tm"
+        },
+        {
+          "team": "New Zealand",
+          "path": "ofc",
+          "note": {
+            "zh": "新西兰在 2026 年大洋洲 U16 女足锦标赛半决赛击败巴布亚新几内亚后获得 2027 年世界杯资格。",
+            "en": "New Zealand qualified for the 2027 World Cup after beating Papua New Guinea in the 2026 OFC U-16 Women's Championship semi-final."
+          },
+          "source_url": "https://www.fifa.com/en/tournaments/womens/u17womensworldcup/articles/new-caledonia-new-zealand-qualify-2027"
+        },
+        {
+          "team": "New Caledonia",
+          "path": "ofc",
+          "note": {
+            "zh": "新喀里多尼亚在同一届半决赛击败斐济后首次获得 U17 女足世界杯资格。",
+            "en": "New Caledonia qualified for their first U-17 Women's World Cup after beating Fiji in the same semi-final round."
+          },
+          "source_url": "https://www.fifa.com/en/tournaments/womens/u17womensworldcup/articles/new-caledonia-new-zealand-qualify-2027"
+        }
+      ],
+      "qualifying_draws": [
+        {
+          "id": "afc-u17-womens-asian-cup-2027",
+          "confederation": "AFC",
+          "status": "draw-held",
+          "slots": 4,
+          "draw_date": "2026-12-22",
+          "tournament": {
+            "zh": "2027 年亚足联 U17 女足亚洲杯",
+            "en": "AFC U-17 Women's Asian Cup China 2027"
+          },
+          "host": "China PR",
+          "venue": "Suzhou",
+          "date_range": {
+            "start": "2027-04-02",
+            "end": "2027-04-18"
+          },
+          "china_group": "A",
+          "groups": [
+            {
+              "id": "A",
+              "teams": ["China PR", "Korea Republic", "India", "Chinese Taipei"]
+            },
+            {
+              "id": "B",
+              "teams": ["Korea DPR", "Thailand", "Philippines", "Myanmar"]
+            },
+            {
+              "id": "C",
+              "teams": ["Japan", "Australia", "Vietnam", "Indonesia"]
+            }
+          ],
+          "qualification_rule": {
+            "zh": "12 队分成 3 组。各小组前两名和两个成绩最好的小组第三进入八强。亚洲杯前四名代表亚洲参加 2027 年摩洛哥 U17 女足世界杯。",
+            "en": "Twelve teams are split into three groups. The top two in each group and the two best third-placed teams reach the quarter-finals. The top four at the Asian Cup represent Asia at the 2027 FIFA U-17 Women's World Cup in Morocco."
+          },
+          "source_url": "https://www.the-afc.com/en/national/afc_u17_asian_cup.html/news/china-2027-road-to-glory-paved"
+        },
+        {
+          "id": "concacaf-womens-u17-qualifiers-2027",
+          "confederation": "Concacaf",
+          "status": "draw-held",
+          "slots": 4,
+          "draw_date": "2026-11-18",
+          "tournament": {
+            "zh": "2027 年中北美及加勒比地区 U17 女足预选赛",
+            "en": "2027 Concacaf Women's U-17 Qualifiers"
+          },
+          "host": "Dominican Republic / Costa Rica",
+          "date_range": {
+            "start": "2027-02-01",
+            "end": "2027-02-07"
+          },
+          "groups": [
+            {
+              "id": "A",
+              "teams": ["Canada", "Dominican Republic", "Honduras", "Bermuda"]
+            },
+            {
+              "id": "B",
+              "teams": ["United States", "El Salvador", "Nicaragua", "Cuba"]
+            },
+            {
+              "id": "C",
+              "teams": ["Costa Rica", "Puerto Rico", "Panama", "Guatemala"]
+            },
+            {
+              "id": "D",
+              "teams": ["Mexico", "Haiti", "Jamaica", "Guyana"]
+            }
+          ],
+          "qualification_rule": {
+            "zh": "16 队分成 4 组。四个小组头名获得 2027 年 U17 女足世界杯资格。",
+            "en": "Sixteen teams are split into four groups. The four group winners qualify for the 2027 FIFA U-17 Women's World Cup."
+          },
+          "source_url": "https://www.concacaf.com/competitions/womens-under-17-qualifiers/news/draw-reveals-groups-and-schedule-for-2027-concacaf-women-s-u-17-qualifiers"
+        },
+        {
+          "id": "uefa-womens-u17-2027",
+          "confederation": "UEFA",
+          "status": "qualifying",
+          "tournament": {
+            "zh": "2027 年欧洲 U17 女足锦标赛",
+            "en": "2027 UEFA Women's Under-17 Championship"
+          },
+          "note": {
+            "zh": "欧洲区资格赛仍在进行。2027 年欧洲 U17 女足锦标赛决赛圈定于 2027 年 5 月在芬兰举行，并作为欧洲区世界杯资格赛。决赛圈分组抽签尚未举行。",
+            "en": "UEFA qualifying is still in progress. The 2027 UEFA Women's Under-17 Championship finals are scheduled for May 2027 in Finland and serve as UEFA's World Cup qualifier. The finals draw has not been held."
+          },
+          "source_url": "https://www.uefa.com/womensunder17/news/02ac-224e64903333-2884ca78abb3-1000--women-s-under-17-euro-round-2-starts-26-february/"
+        },
+        {
+          "id": "caf-u17-womens-2027",
+          "confederation": "CAF",
+          "status": "pending",
+          "tournament": {
+            "zh": "非洲区 2027 年 U17 女足世界杯资格赛",
+            "en": "CAF qualification for the 2027 U-17 Women's World Cup"
+          },
+          "note": {
+            "zh": "非洲区除东道主摩洛哥外，其余世界杯席位尚未产生，资格赛分组也未写入本页。",
+            "en": "Apart from hosts Morocco, Africa's remaining World Cup places are still open, and no CAF qualifying draw is stored on this page."
+          },
+          "source_url": "https://inside.fifa.com/organisation/news/morocco-awarded-multi-year-hosting-rights-to-fifa-u-17-womens-world-cup-tm"
+        },
+        {
+          "id": "conmebol-u17-womens-2027",
+          "confederation": "CONMEBOL",
+          "status": "pending",
+          "tournament": {
+            "zh": "南美洲区 2027 年 U17 女足世界杯资格赛",
+            "en": "CONMEBOL qualification for the 2027 U-17 Women's World Cup"
+          },
+          "note": {
+            "zh": "南美洲区 2027 年世界杯资格赛分组尚未公布。",
+            "en": "The CONMEBOL qualifying draw for the 2027 World Cup has not been published."
+          },
+          "source_url": "https://www.fifa.com/en/tournaments/womens/u17womensworldcup"
+        },
+        {
+          "id": "ofc-u16-womens-2026",
+          "confederation": "OFC",
+          "status": "qualified",
+          "slots": 2,
+          "tournament": {
+            "zh": "2026 年大洋洲 U16 女足锦标赛",
+            "en": "2026 OFC U-16 Women's Championship"
+          },
+          "note": {
+            "zh": "大洋洲两个席位已由新西兰和新喀里多尼亚取得。",
+            "en": "Oceania's two places have been taken by New Zealand and New Caledonia."
+          },
+          "source_url": "https://www.fifa.com/en/tournaments/womens/u17womensworldcup/articles/new-caledonia-new-zealand-qualify-2027"
         }
       ]
     }
@@ -906,6 +1097,26 @@
       "label": "FIFA: Nigeria beat Japan 2-1 in the 2026 final",
       "url": "https://inside.fifa.com/news/infantino-history-nigeria-u17-womens-world-japan-dprkorea",
       "checked_at": "2026-11-13"
+    },
+    {
+      "label": "AFC: 2027 U17 Women's Asian Cup draw",
+      "url": "https://www.the-afc.com/en/national/afc_u17_asian_cup.html/news/china-2027-road-to-glory-paved",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "label": "Concacaf: 2027 Women's U-17 Qualifiers draw",
+      "url": "https://www.concacaf.com/competitions/womens-under-17-qualifiers/news/draw-reveals-groups-and-schedule-for-2027-concacaf-women-s-u-17-qualifiers",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "label": "FIFA: New Caledonia and New Zealand qualify for Morocco 2027",
+      "url": "https://www.fifa.com/en/tournaments/womens/u17womensworldcup/articles/new-caledonia-new-zealand-qualify-2027",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "label": "UEFA: Women's Under-17 EURO round 2",
+      "url": "https://www.uefa.com/womensunder17/news/02ac-224e64903333-2884ca78abb3-1000--women-s-under-17-euro-round-2-starts-26-february/",
+      "checked_at": "2026-12-23"
     }
   ]
 }

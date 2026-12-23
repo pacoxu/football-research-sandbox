@@ -169,8 +169,19 @@ const UI_COPY = {
     "women.editions.status": "状态",
     "women.editions.final": "决赛",
     "women.editions.china": "中国队",
+    "women.draw.eyebrow": "Morocco 2027",
+    "women.draw.title": "2027 资格赛抽签",
+    "women.draw.path": "路径",
+    "women.draw.status": "状态",
+    "women.draw.groups": "分组或已出线球队",
+    "women.draw.finals": "正赛抽签未举行",
+    "women.draw.qualified": "已出线",
+    "women.draw.status.draw-held": "已抽签",
+    "women.draw.status.qualifying": "资格赛进行中",
+    "women.draw.status.qualified": "已出线",
+    "women.draw.status.pending": "待公布",
     "women.matches.eyebrow": "Morocco 2026",
-    "women.matches.title": "2026 中国队已赛与待赛",
+    "women.matches.title": "2026 中国队赛果",
     "women.matches.date": "日期",
     "women.matches.stage": "阶段",
     "women.matches.opponent": "对手",
@@ -199,11 +210,13 @@ const UI_COPY = {
     "women.status.completed": "已完赛",
     "women.status.cancelled": "取消",
     "women.status.in-progress": "进行中",
+    "women.status.upcoming": "未开赛",
     "women.china.not-in-finals": "未进决赛圈",
     "women.china.group-stage": "小组赛",
     "women.china.round-of-16": "十六强",
     "women.china.quarter-final-scheduled": "八强待赛",
     "women.china.quarter-final": "八强",
+    "women.china.qualifying": "资格赛",
     "women.china.not-applicable": "不适用",
     "women.stage.group": "小组赛",
     "women.stage.round-of-16": "十六强",
@@ -1488,8 +1501,19 @@ const UI_COPY = {
     "women.editions.status": "Status",
     "women.editions.final": "Final",
     "women.editions.china": "China PR",
+    "women.draw.eyebrow": "Morocco 2027",
+    "women.draw.title": "2027 qualifying draws",
+    "women.draw.path": "Path",
+    "women.draw.status": "Status",
+    "women.draw.groups": "Groups or qualified teams",
+    "women.draw.finals": "Finals draw not held",
+    "women.draw.qualified": "Qualified",
+    "women.draw.status.draw-held": "Draw held",
+    "women.draw.status.qualifying": "Qualifying in progress",
+    "women.draw.status.qualified": "Qualified",
+    "women.draw.status.pending": "Pending",
     "women.matches.eyebrow": "Morocco 2026",
-    "women.matches.title": "China PR in 2026: played and scheduled",
+    "women.matches.title": "China PR 2026 results",
     "women.matches.date": "Date",
     "women.matches.stage": "Stage",
     "women.matches.opponent": "Opponent",
@@ -1518,11 +1542,13 @@ const UI_COPY = {
     "women.status.completed": "Completed",
     "women.status.cancelled": "Cancelled",
     "women.status.in-progress": "In progress",
+    "women.status.upcoming": "Upcoming",
     "women.china.not-in-finals": "Finals not reached",
     "women.china.group-stage": "Group stage",
     "women.china.round-of-16": "Round of 16",
     "women.china.quarter-final-scheduled": "Quarter-final scheduled",
     "women.china.quarter-final": "Quarter-final",
+    "women.china.qualifying": "Qualifying",
     "women.china.not-applicable": "Not applicable",
     "women.stage.group": "Group",
     "women.stage.round-of-16": "Round of 16",
@@ -12422,7 +12448,7 @@ function getWomenFootballPayload() {
       checked_at: null,
       summary: { zh: "", en: "" },
       scope_note: { zh: "", en: "" },
-      u17_world_cup: { editions: [], china_2026: { matches: [] } },
+      u17_world_cup: { editions: [], china_2026: { matches: [] }, morocco_2027: { qualifying_draws: [], qualified: [] } },
       big_five_leagues: [],
       other_leagues: [],
       players: [],
@@ -12494,6 +12520,29 @@ function renderWomenPage() {
           <td>${escapeHtml(t(`women.status.${edition.status}`))}</td>
           <td>${escapeHtml(finalCell)}</td>
           <td>${escapeHtml(t(`women.china.${edition.china_stage}`))} · ${escapeHtml(localizeText(edition.china_summary))}</td>
+        </tr>`;
+      })
+      .join("");
+  }
+
+  const morocco2027 = payload.u17_world_cup?.morocco_2027;
+  const drawNote = document.querySelector("#womenDrawNote");
+  if (drawNote && morocco2027) {
+    const qualified = (morocco2027.qualified ?? []).map((entry) => entry.team).join(" · ");
+    drawNote.textContent = `${t("women.draw.finals")} ${localizeText(morocco2027.finals_draw?.note)} ${t("women.draw.qualified")}: ${qualified}`;
+  }
+  const drawBody = document.querySelector("#womenDrawBody");
+  if (drawBody) {
+    drawBody.innerHTML = (morocco2027?.qualifying_draws ?? [])
+      .map((path) => {
+        const groups = (path.groups ?? [])
+          .map((group) => `${group.id}: ${group.teams.join(", ")}`)
+          .join(" · ");
+        const detail = groups || localizeText(path.note) || localizeText(path.qualification_rule);
+        return `<tr>
+          <td>${escapeHtml(localizeText(path.tournament) || path.confederation)}</td>
+          <td>${escapeHtml(t(`women.draw.status.${path.status}`))}</td>
+          <td>${escapeHtml(detail)}</td>
         </tr>`;
       })
       .join("");

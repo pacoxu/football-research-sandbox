@@ -9,10 +9,13 @@ const page = await readFile(new URL("../women.html", import.meta.url), "utf8");
 
 test("keeps the U17 women's World Cup separate from the men's archive", () => {
   validateWomenFootball(payload);
-  assert.equal(payload.u17_world_cup.editions.at(-1).status, "completed");
-  assert.equal(payload.u17_world_cup.editions.at(-1).champion, "Nigeria");
-  assert.equal(payload.u17_world_cup.editions.at(-1).runner_up, "Japan");
-  assert.equal(payload.u17_world_cup.editions.at(-1).final_score, "2-1");
+  const completed2026 = payload.u17_world_cup.editions.find((edition) => edition.id === "fifa-u17-womens-world-cup-2026");
+  assert.equal(completed2026.status, "completed");
+  assert.equal(completed2026.champion, "Nigeria");
+  assert.equal(completed2026.runner_up, "Japan");
+  assert.equal(completed2026.final_score, "2-1");
+  assert.equal(payload.u17_world_cup.editions.at(-1).status, "upcoming");
+  assert.equal(payload.u17_world_cup.editions.at(-1).champion, null);
   const completedChina = payload.u17_world_cup.editions.filter(
     (edition) => edition.status === "completed" && edition.china_stage !== "not-in-finals"
   );
@@ -36,7 +39,18 @@ test("records the 2026 quarter-final loss to Brazil", () => {
   assert.equal(quarterFinal.scoreline, "1-2");
   assert.equal(quarterFinal.opponent, "Brazil");
   assert.equal(quarterFinal.decided_by, "regulation");
-  assert.equal(payload.u17_world_cup.editions.at(-1).china_stage, "quarter-final");
+  assert.equal(
+    payload.u17_world_cup.editions.find((edition) => edition.id === "fifa-u17-womens-world-cup-2026").china_stage,
+    "quarter-final"
+  );
+});
+
+test("leaves the 2027 finals draw unheld and records the Asian Cup groups", () => {
+  assert.equal(payload.u17_world_cup.morocco_2027.finals_draw.status, "not-held");
+  const afc = payload.u17_world_cup.morocco_2027.qualifying_draws.find(
+    (entry) => entry.id === "afc-u17-womens-asian-cup-2027"
+  );
+  assert.deepEqual(afc.groups[0].teams, ["China PR", "Korea Republic", "India", "Chinese Taipei"]);
 });
 
 test("splits women's big five from Swiss, Portuguese and NWSL spells", () => {
@@ -52,7 +66,8 @@ test("splits women's big five from Swiss, Portuguese and NWSL spells", () => {
 test("publishes a women's page and loads the topic into site data", async () => {
   assert.match(page, /data-page="women"/);
   assert.match(page, /href="\.\/women\.html"/);
+  assert.match(page, /id="womenDrawBody"/);
   const dataset = await loadDataset();
-  assert.equal(dataset.womenFootball.checked_at, "2026-11-13");
+  assert.equal(dataset.womenFootball.checked_at, "2026-12-23");
   assert.equal(dataset.womenFootball.players.length, 9);
 });
